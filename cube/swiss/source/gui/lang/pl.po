@@ -1433,493 +1433,493 @@ msgid "Init network at startup:\n\nDisabled - Do not initialise the BBA even if 
 msgstr "Inicjalizuj sieć przy starcie:\n\nWyłączone - nie inicjalizuj BBA, nawet jeśli jest dostępny (domyślne)\nWłączone - jeśli BBA jest dostępny, zostanie zainicjalizowany przy starcie\n\nPo inicjalizacji otwórz przeglądarkę i przejdź do adresu IP, aby wykonać\nkopię zapasową różnych danych. Dostępne jest też wiiload do iteracyjnego programowania."
 
 msgid "FSP Path MTU:\n\nThe valid range is between 576 and 2030 bytes (default: 1500).\nIncreasing this value may provide a performance enhancement.\n\nThe maximum packet size on the server should be set to at least\nthis value, minus 40 bytes. The Layer 2 MTU on all involved\nnetwork interfaces must be set to at least this value.\n\nMisconfiguration will result in read errors. Users of USB Dolphin\nneed to observe limitations specific to their USB Ethernet adapter."
-msgstr ""
+msgstr "MTU ścieżki FSP:\n\nDozwolony zakres wynosi od 576 do 2030 bajtów (domyślnie: 1500).\nZwiększenie tej wartości może poprawić wydajność.\n\nMaksymalny rozmiar pakietu na serwerze powinien wynosić co najmniej\ntę wartość pomniejszoną o 40 bajtów. MTU warstwy 2 na wszystkich\nużywanych interfejsach sieciowych musi być co najmniej tak duże.\n\nBłędna konfiguracja spowoduje błędy odczytu. Użytkownicy USB Dolphin\nmuszą uwzględnić ograniczenia swojego adaptera USB Ethernet."
 
 msgid "IPv4 Address:\n\nThe console's address when DHCP is off. With DHCP on, the address\nyour router hands out is shown here instead.\n\nTakes effect the next time the network starts."
-msgstr ""
+msgstr "Adres IPv4:\n\nAdres konsoli używany, gdy DHCP jest wyłączone. Przy włączonym DHCP\nwyświetlany jest adres przydzielony przez router.\n\nZmiany zaczną obowiązywać przy następnym uruchomieniu sieci."
 
 msgid "IPv4 Netmask:\n\nThe network's prefix length when DHCP is off, such as 24 on a\ntypical home network."
-msgstr ""
+msgstr "Maska IPv4:\n\nDługość prefiksu sieci, gdy DHCP jest wyłączone, np. 24\ndla typowej sieci domowej."
 
 msgid "IPv4 Gateway:\n\nYour router's address when DHCP is off."
-msgstr ""
+msgstr "Brama IPv4:\n\nAdres routera, gdy DHCP jest wyłączone."
 
 msgid "IPv4 uses DHCP:\n\nYes - Your router assigns the address, netmask and gateway (default)\nNo - Use the address, netmask and gateway set above"
-msgstr ""
+msgstr "IPv4 korzysta z DHCP:\n\nTak - router przydziela adres, maskę i bramę (domyślne)\nNie - użyj adresu, maski i bramy ustawionych powyżej"
 
 msgid "Clock Mode:\n\nManual - Set the date and time yourself, even offline.\nAuto - Sync with a time server when the network starts.\n\nOffline, the console keeps time. Left/Right switches modes.\nPress A for options."
-msgstr ""
+msgstr "Tryb zegara:\n\nRęczny - ustaw datę i godzinę samodzielnie, także bez sieci.\nAutomatyczny - synchronizuj z serwerem czasu po uruchomieniu sieci.\n\nBez połączenia konsola zachowuje czas. Lewo/Prawo zmienia tryb.\nNaciśnij A, aby otworzyć opcje."
 
 msgid "NTP Server IP:\n\nEnter the time server's IPv4 address. Leave blank to use\nCloudflare (162.159.200.123)."
-msgstr ""
+msgstr "Adres IP serwera NTP:\n\nWprowadź adres IPv4 serwera czasu. Pozostaw puste, aby użyć\nCloudflare (162.159.200.123)."
 
 msgid "Time Zone:\n\nEnter a location such as Europe/London or a POSIX TZ rule.\nLeave blank to keep the current UTC offset without DST."
-msgstr ""
+msgstr "Strefa czasowa:\n\nWprowadź lokalizację, np. Europe/Warsaw, lub regułę POSIX TZ.\nPozostaw puste, aby zachować bieżące przesunięcie UTC bez zmiany czasu."
 
 msgid "FSP Host IP:\n\nAddress of the computer running the FSP server with your games."
-msgstr ""
+msgstr "Adres IP hosta FSP:\n\nAdres komputera, na którym działa serwer FSP z grami."
 
 msgid "FSP Port:\n\nPort of the FSP server (21 by default)."
-msgstr ""
+msgstr "Port FSP:\n\nPort serwera FSP (domyślnie 21)."
 
 msgid "FSP Password:\n\nPassword for the FSP server, if it has one. It is stored as plain\ntext in global.ini."
-msgstr ""
+msgstr "Hasło FSP:\n\nHasło serwera FSP, jeśli jest wymagane. Jest przechowywane jako zwykły\ntekst w pliku global.ini."
 
 msgid "FTP Host IP:\n\nAddress of the FTP server with your games."
-msgstr ""
+msgstr "Adres IP hosta FTP:\n\nAdres serwera FTP z grami."
 
 msgid "FTP Port:\n\nPort of the FTP server (21 by default)."
-msgstr ""
+msgstr "Port FTP:\n\nPort serwera FTP (domyślnie 21)."
 
 msgid "FTP Username:\n\nUser name for the FTP server."
-msgstr ""
+msgstr "Nazwa użytkownika FTP:\n\nNazwa użytkownika serwera FTP."
 
 msgid "FTP Password:\n\nPassword for the FTP server. It is stored as plain text in\nglobal.ini."
-msgstr ""
+msgstr "Hasło FTP:\n\nHasło serwera FTP. Jest przechowywane jako zwykły tekst\nw pliku global.ini."
 
 msgid "FTP PASV Mode:\n\nUse passive mode, where the console opens the data connection.\nTry it if listings stall behind a firewall or router."
-msgstr ""
+msgstr "Tryb pasywny FTP:\n\nUżywa trybu pasywnego, w którym konsola otwiera połączenie danych.\nWypróbuj go, jeśli lista plików nie ładuje się za zaporą lub routerem."
 
 msgid "SMB Host IP:\n\nAddress of the computer sharing your games over SMB."
-msgstr ""
+msgstr "Adres IP hosta SMB:\n\nAdres komputera udostępniającego gry przez SMB."
 
 msgid "SMB Share:\n\nName of the shared folder on that computer."
-msgstr ""
+msgstr "Udział SMB:\n\nNazwa folderu udostępnionego na tym komputerze."
 
 msgid "SMB Username:\n\nUser name for the share."
-msgstr ""
+msgstr "Nazwa użytkownika SMB:\n\nNazwa użytkownika udziału sieciowego."
 
 msgid "SMB Password:\n\nPassword for the share. It is stored as plain text in global.ini."
-msgstr ""
+msgstr "Hasło SMB:\n\nHasło do udziału. Jest przechowywane jako zwykły tekst w global.ini."
 
 msgid "RetroTINK-4K Host IP:\n\nAddress of a RetroTINK-4K on your network. Indigo switches it to\neach game's RetroTINK-4K profile."
-msgstr ""
+msgstr "Adres IP hosta RetroTINK-4K:\n\nAdres urządzenia RetroTINK-4K w sieci. Indigo przełącza je na\nprofil RetroTINK-4K przypisany do uruchamianej gry."
 
 msgid "RetroTINK-4K Port:\n\nPort of the RetroTINK-4K's network control."
-msgstr ""
+msgstr "Port RetroTINK-4K:\n\nPort sterowania sieciowego urządzenia RetroTINK-4K."
 
 msgid "In-Game Reset: (A + Z + Start)\n\nReboot - Perform hot reset with a compatible device\nApploader - Requires /swiss/patches/apploader.img"
-msgstr ""
+msgstr "Reset w grze: (A + Z + Start)\n\nUruchom ponownie - wykonaj miękki reset za pomocą zgodnego urządzenia\nApploader - wymaga pliku /swiss/patches/apploader.img"
 
 msgid "Load GameCube Main Menu:\n\nWhen enabled, games will be booted with the GameCube logo\nscreen and Main Menu accessible with patches applied.\n\nRequires /swiss/patches/ipl.bin on Wii."
-msgstr ""
+msgstr "Załaduj menu główne GameCube:\n\nPo włączeniu gry będą uruchamiane z ekranem logo GameCube\ni dostępnym Menu głównym, po zastosowaniu odpowiednich poprawek.\n\nNa Wii wymaga pliku /swiss/patches/ipl.bin."
 
 msgid "Force Video Active:\n\nA workaround for GCVideo-DVI firmware version series 3.0,\nrendered obsolete by 3.1 and later."
-msgstr ""
+msgstr "Wymuś aktywne wideo:\n\nObejście dla serii oprogramowania GCVideo-DVI 3.0,\nniepotrzebne w wersji 3.1 i nowszych."
 
 msgid "Pause for resolution change:\n\nWhen enabled, a change in active video resolution will pause the\ngame for 2 seconds."
-msgstr ""
+msgstr "Pauza przy zmianie rozdzielczości:\n\nPo zmianie aktywnej rozdzielczości obrazu gra zostanie wstrzymana\nna 2 sekundy."
 
 msgid "Auto-load cheats:\n\nIf enabled, and a cheats file for a particular game is found\ne.g. /swiss/cheats/GPOP8D.txt (on a compatible device)\nthen all previously enabled cheats will be re-enabled"
-msgstr ""
+msgstr "Automatycznie ładuj kody:\n\nJeśli ta opcja jest włączona i znaleziono plik kodów dla danej gry,\nnp. /swiss/cheats/GPOP8D.txt (na zgodnym urządzeniu),\nwszystkie wcześniej włączone kody zostaną ponownie aktywowane."
 
 msgid "WiiRD debugging:\n\nDisabled - Boot as normal (default)\nEnabled - This will start a game with the WiiRD debugger enabled\n& paused\n\nThe WiiRD debugger takes up more memory and can cause issues."
-msgstr ""
+msgstr "Debugowanie WiiRD:\n\nWyłączone - uruchamiaj normalnie (domyślne)\nWłączone - uruchamia grę z włączonym i wstrzymanym debugerem WiiRD\n\nDebuger WiiRD zajmuje więcej pamięci i może powodować problemy."
 
 msgid "Emulate Memory Card:\n\nGames save to a memory card image on the device they start from\ninstead of a real memory card. Needs a device that supports it."
-msgstr ""
+msgstr "Emuluj kartę pamięci:\n\nGry zapisują dane na obrazie karty pamięci na urządzeniu, z którego\nzostały uruchomione, zamiast na prawdziwej karcie pamięci. Wymaga urządzenia,\nktóre obsługuje tę funkcję."
 
 msgid "Disable MemCard PRO GameID:\n\nStops Indigo telling a MemCard PRO or compatible card in that\nslot which game is starting, so it stays on its current card."
-msgstr ""
+msgstr "Wyłącz GameID MemCard PRO:\n\nPrzestaje przekazywać MemCard PRO lub zgodnej karcie w tym gnieździe\ninformację o uruchamianej grze, dzięki czemu pozostaje ona na bieżącej karcie."
 
 msgid "Disable Video Patches:\n\nNone - Apply Swiss's video patches, including fixes for\nparticular games (default)\nGame - Skip only the fixes for particular games\nAll - Patch no video at all. Forced video modes and the other\npicture settings then have no effect."
-msgstr ""
+msgstr "Wyłącz poprawki wideo:\n\nBrak - zastosuj poprawki wideo Swiss, w tym poprawki dla konkretnych gier (domyślne)\nGra - pomiń tylko poprawki dla konkretnych gier\nWszystkie - nie stosuj żadnych poprawek wideo. Wymuszone tryby obrazu\ni pozostałe ustawienia obrazu nie będą wtedy działać."
 
 msgid "Force Vertical Offset:\n\n+0 - Standard value (default)\n-2 - GCVideo-DVI compatible (480i)\n-3 - GCVideo-DVI compatible\n-4 - GCVideo-DVI compatible (240p)\n-12 - Datapath VisionRGB (480p)"
-msgstr ""
+msgstr "Wymuś przesunięcie pionowe:\n\n+0 - wartość standardowa (domyślna)\n-2 - zgodność z GCVideo-DVI (480i)\n-3 - zgodność z GCVideo-DVI\n-4 - zgodność z GCVideo-DVI (240p)\n-12 - Datapath VisionRGB (480p)"
 
 msgid "Force Vertical Filter:\n\nFor 480i & 576i:\n Auto - Do nothing (default)\n\nFor 240p & 288p:\n Auto - Equivalent to 0 (default)\n 0 - 50%/50% blend with lower lines\n 1 - 50%/50% blend with upper lines\n 2 - Discard even lines\n\nFor other video modes:\n Auto - Equivalent to 0 (default)\n 0 - 3×MSAA resolve only\n 1 - 18.75%/62.5%/18.75% blend\n 2 - 25%/50%/25% blend (deflicker)"
-msgstr ""
+msgstr "Wymuś filtr pionowy:\n\nDla 480i i 576i:\n Auto - bez zmian (domyślne)\n\nDla 240p i 288p:\n Auto - odpowiednik 0 (domyślne)\n 0 - mieszanie 50%/50% z niższymi liniami\n 1 - mieszanie 50%/50% z wyższymi liniami\n 2 - odrzucanie parzystych linii\n\nDla pozostałych trybów wideo:\n Auto - odpowiednik 0 (domyślne)\n 0 - tylko rozwiązywanie 3×MSAA\n 1 - mieszanie 18,75%/62,5%/18,75%\n 2 - mieszanie 25%/50%/25% (redukcja migotania)"
 
 msgid "Fix Pixel Center:\n\nNot to be confused with the \223480p Pixel Fix\224 on Wii."
-msgstr ""
+msgstr "Popraw środek piksela:\n\nNie mylić z opcją \"480p Pixel Fix\" na Wii."
 
 msgid "Force Anisotropic Filter:\n\nThe GameCube's texture sampling hardware is optimised for the\ntrilinear filtering of 16 bpp textures and the bilinear filtering of\n32 bpp textures.\n\nIt is not unusual for the performance to randomly plummet once\nanisotropic filtering is enabled, so do so sparingly."
-msgstr ""
+msgstr "Wymuś filtrowanie anizotropowe:\n\nUkład próbkowania tekstur GameCube jest zoptymalizowany pod kątem\nfiltrowania trójliniowego tekstur 16 bpp i dwuliniowego tekstur 32 bpp.\n\nPo włączeniu filtrowania anizotropowego wydajność może gwałtownie spaść,\ndlatego używaj tej opcji ostrożnie."
 
 msgid "Force Polling Rate:\n\nVSync - Highest compatibility\n1000Hz - Lowest input latency"
-msgstr ""
+msgstr "Wymuś częstotliwość odpytywania:\n\nVSync - najwyższa zgodność\n1000Hz - najmniejsze opóźnienie wejścia"
 
 msgid "Invert Camera Stick:\n\nNo - Leave C Stick as-is (default)\nX - Invert X-axis of the C Stick\nY - Invert Y-axis of the C Stick\nX&Y - Invert both axes of the C Stick"
-msgstr ""
+msgstr "Odwróć drążek kamery:\n\nNie - pozostaw drążek C bez zmian (domyślne)\nX - odwróć oś X drążka C\nY - odwróć oś Y drążka C\nX&Y - odwróć obie osie drążka C"
 
 msgid "Swap Camera Stick:\n\nNo - Leave C Stick as-is (default)\nX - Swap X-axis of the C Stick with the Control Stick\nY - Swap Y-axis of the C Stick with the Control Stick\nX&Y - Swap both axes of the C Stick with the Control Stick"
-msgstr ""
+msgstr "Zamień drążek kamery:\n\nNie - pozostaw drążek C bez zmian (domyślne)\nX - zamień oś X drążka C z drążkiem sterowania\nY - zamień oś Y drążka C z drążkiem sterowania\nX&Y - zamień obie osie drążka C z drążkiem sterowania"
 
 msgid "Digital Trigger Level:\n\nSets the threshold where the L/R Button is fully pressed."
-msgstr ""
+msgstr "Poziom wyzwalacza cyfrowego:\n\nUstawia próg, przy którym przycisk L/R jest uznawany za wciśnięty do końca."
 
 msgid "Emulate Audio Streaming:\n\nAudio streaming is a hardware feature that allows a compressed\naudio track to be played in the background by the disc drive.\n\nEmulation is necessary for devices not attached to the\nDVD Interface, or for those not implementing it regardless."
-msgstr ""
+msgstr "Emuluj strumieniowanie audio:\n\nStrumieniowanie audio to funkcja sprzętowa, która pozwala napędowi\nodtwarzać w tle skompresowaną ścieżkę dźwiękową.\n\nEmulacja jest konieczna dla urządzeń niepodłączonych do interfejsu DVD\nlub takich, które nie obsługują tej funkcji."
 
 msgid "Emulate Read Speed:\n\nNo - Start transfer immediately (default)\nYes - Delay transfer to simulate the GameCube disc drive\nWii - Delay transfer to simulate the Wii disc drive\n\nThis is necessary to avoid programming mistakes obfuscated by\nthe original medium, or for speedrunning."
-msgstr ""
+msgstr "Emuluj prędkość odczytu:\n\nNie - rozpocznij transfer natychmiast (domyślne)\nTak - opóźnij transfer, aby symulować napęd GameCube\nWii - opóźnij transfer, aby symulować napęd Wii\n\nJest to konieczne, aby uniknąć błędów programistycznych ukrytych przez\noryginalny nośnik, a także w speedrunach."
 
 msgid "Emulate Broadband Adapter:\n\nOnly available with the File Service Protocol or an initialised\nETH2GC/GCNET module, where memory constraints permit.\n\nPackets not destined for the hypervisor are forwarded to the\nvirtual MAC. The virtual MAC address is the same as the\nphysical MAC. The physical MAC/PHY retain their configuration\nfrom Swiss, including link speed."
-msgstr ""
+msgstr "Emuluj adapter szerokopasmowy:\n\nDostępne tylko dla protokołu FSP lub zainicjalizowanego modułu\nETH2GC/GCNET, o ile pozwalają na to ograniczenia pamięci.\n\nPakiety nieprzeznaczone dla hiperwizora są przekazywane do wirtualnego MAC.\nWirtualny adres MAC jest taki sam jak fizyczny. Fizyczny MAC/PHY\nzachowuje konfigurację Swiss, w tym szybkość łącza."
 
 msgid "Disable Memory Card:\n\nSome games misbehave when unexpected devices are present in\nthe memory card slots. When selected, the device will be hidden\nfrom the game if present at boot time."
-msgstr ""
+msgstr "Wyłącz kartę pamięci:\n\nNiektóre gry działają nieprawidłowo, gdy w gniazdach karty pamięci\nznajdują się nieoczekiwane urządzenia. Po wybraniu urządzenie zostanie\nukryte przed grą, jeśli było podłączone podczas uruchamiania."
 
 msgid "Hypervisor:\n\nOn - Features and bugfixes that rely on the hypervisor work,\nalong with prepatching and patch persistence (default)\nOff - Turns all of them off\n\nOnly available to devices attached to the DVD Interface."
-msgstr ""
+msgstr "Hiperwizor:\n\nWł. - działają funkcje i poprawki błędów wymagające hiperwizora,\na także wstępne poprawianie i trwałość poprawek (domyślne)\nWył. - wyłącza wszystkie te funkcje\n\nDostępne tylko dla urządzeń podłączonych do interfejsu DVD."
 
 msgid "Prefer Clean Boot:\n\nWhen enabled, the GameCube will be reset and the game booted\nthrough normal processes with no changes applied.\nRegion restrictions may be applicable.\n\nOnly available to devices attached to the DVD Interface."
-msgstr ""
+msgstr "Preferuj czysty rozruch:\n\nPo włączeniu GameCube zostanie zresetowany, a gra uruchomiona\nstandardową procedurą bez wprowadzania zmian.\nMogą obowiązywać ograniczenia regionu.\n\nDostępne tylko dla urządzeń podłączonych do interfejsu DVD."
 
 msgid "RetroTINK-4K Profile:\n\nPresses a profile button through a configured ser2net TCP\nconnection to the RetroTINK-4K's serial port."
-msgstr ""
+msgstr "Profil RetroTINK-4K:\n\nWysyła polecenie przycisku profilu przez skonfigurowane połączenie\nTCP ser2net z portem szeregowym urządzenia RetroTINK-4K."
 
 msgid "Game Language:\n\nThe language this game uses. Default follows System Language.\nMostly matters for PAL games that include several languages."
-msgstr ""
+msgstr "Język gry:\n\nJęzyk używany przez tę grę. Domyślnie zgodny z Językiem systemu.\nMa znaczenie głównie dla gier PAL zawierających kilka wersji językowych."
 
 msgid "Force Video Mode:\n\nThe video mode this game starts in. Auto keeps the game's own\nmode. Some modes only appear with a component or digital cable."
-msgstr ""
+msgstr "Wymuś tryb wideo:\n\nTryb wideo, w którym rozpocznie się ta gra. Auto zachowuje własny tryb gry.\nNiektóre tryby są dostępne tylko z przewodem komponentowym lub cyfrowym."
 
 msgid "Force Horizontal Scale:\n\nHow the video output scales the picture across.\nAuto - Keep the game's own scaling (default)\n1:1 - No horizontal scaling\n11:10, 9:8 - Fixed ratios\n640px to 720px - A fixed output width"
-msgstr ""
+msgstr "Wymuś skalę poziomą:\n\nOkreśla poziome skalowanie obrazu.\nAuto - zachowaj skalowanie gry (domyślne)\n1:1 - bez skalowania poziomego\n11:10, 9:8 - stałe proporcje\n640px do 720px - stała szerokość wyjściowa"
 
 msgid "Force Field Rendering:\n\nAuto - Keep the game's own choice (default)\nOn - Draw each field of an interlaced picture separately\nOff - Draw whole frames\nTAA - The jittered rendering some games use for anti-aliasing"
-msgstr ""
+msgstr "Wymuś renderowanie pól:\n\nAuto - zachowaj wybór gry (domyślne)\nWł. - rysuj osobno każde pole obrazu z przeplotem\nWył. - rysuj całe klatki\nTAA - renderowanie z przesunięciem używane przez niektóre gry do antyaliasingu"
 
 msgid "Alpha Dithering:\n\nOn - The dithering the GameCube adds to blended effects stays\n(default)\nOff - Turns it off. It can show as a fine dot pattern on digital\nvideo."
-msgstr ""
+msgstr "Rozpraszanie alfa:\n\nWł. - zachowaj dithering dodawany przez GameCube do mieszanych efektów\n(dom yślne)\nWył. - wyłącz go. W obrazie cyfrowym może być widoczny jako drobny wzór kropek."
 
 msgid "Force Widescreen:\n\nStretches games made for 4:3 to fill a 16:9 screen.\n3D - Widen the 3D view only\n2D+3D - Also widen 2D menus and on-screen displays\nSet your TV to 16:9. Edges can look wrong in some games."
-msgstr ""
+msgstr "Wymuś obraz panoramiczny:\n\nRozciąga gry przygotowane dla 4:3, aby wypełniały ekran 16:9.\n3D - poszerza tylko widok 3D\n2D+3D - poszerza także menu 2D i elementy ekranowe\nUstaw telewizor na 16:9. Krawędzie w niektórych grach mogą wyglądać nieprawidłowo."
 
 msgid "Reset to defaults:\n\nPuts every setting on this screen back to its default.\nIt asks first, and Discard & Exit still undoes it."
-msgstr ""
+msgstr "Przywróć ustawienia domyślne:\n\nPrzywraca wartości domyślne wszystkich ustawień na tym ekranie.\nNajpierw wyświetli się pytanie, a opcja Odrzuć i wyjdź nadal cofnie zmiany."
 
 msgid "Auto (Progressive)"
-msgstr ""
+msgstr "Auto (progresywny)"
 
 msgid "Auto (Interlaced)"
-msgstr ""
+msgstr "Auto (z przeplotem)"
 
 msgid "Force NTSC Video Mode:\n\nThe video mode games that aren't PAL start in, unless a game's\nown settings say otherwise. Auto keeps each game's own mode."
-msgstr ""
+msgstr "Wymuś tryb wideo NTSC:\n\nTryb wideo, w którym uruchamiają się gry inne niż PAL, chyba że własne\nustawienia gry określają inaczej. Auto zachowuje tryb gry."
 
 msgid "Force PAL Video Mode:\n\nThe video mode PAL games start in, unless a game's own settings\nsay otherwise. Auto keeps each game's own mode."
-msgstr ""
+msgstr "Wymuś tryb wideo PAL:\n\nTryb wideo, w którym uruchamiają się gry PAL, chyba że własne ustawienia\ngry określają inaczej. Auto zachowuje tryb gry."
 
 msgid "Not set"
-msgstr ""
+msgstr "Nie ustawiono"
 
 msgid "Save & Exit"
-msgstr ""
+msgstr "Zapisz i wyjdź"
 
 msgid "Discard & Exit"
-msgstr ""
+msgstr "Odrzuć i wyjdź"
 
 msgid "%d custom"
-msgstr ""
+msgstr "%d własnych"
 
 msgid "No custom settings"
-msgstr ""
+msgstr "Brak własnych ustawień"
 
 msgid "SETUP  »  "
-msgstr ""
+msgstr "USTAWIENIA  »  "
 
 msgid "Video mode, cable, TV"
-msgstr ""
+msgstr "Tryb obrazu, przewód, TV"
 
 msgid "Color, icons, language"
-msgstr ""
+msgstr "Kolory, ikony, język"
 
 msgid "Settings file, SD, disc"
-msgstr ""
+msgstr "Plik ustawień, SD, płyta"
 
 msgid "Adapter, file servers"
-msgstr ""
+msgstr "Adapter, serwery plików"
 
 msgid "Browser, recent, look"
-msgstr ""
+msgstr "Przeglądarka, ostatnie, wygląd"
 
 msgid "USB Gecko, memory, debug"
-msgstr ""
+msgstr "USB Gecko, pamięć, debugowanie"
 
 msgid "System Boot Mode:"
-msgstr ""
+msgstr "Tryb uruchamiania systemu:"
 
 msgid "Production"
-msgstr ""
+msgstr "Produkcyjny"
 
 msgid "System Sound:"
-msgstr ""
+msgstr "Dźwięk systemu:"
 
 msgid "Stereo"
-msgstr ""
+msgstr "Stereo"
 
 msgid "Mono"
-msgstr ""
+msgstr "Mono"
 
 msgid "System Video:"
-msgstr ""
+msgstr "Wideo systemu:"
 
 msgid "Screen Position:"
-msgstr ""
+msgstr "Pozycja obrazu:"
 
 msgid "System Language:"
-msgstr ""
+msgstr "Język systemu:"
 
 msgid "Configuration Device:"
-msgstr ""
+msgstr "Urządzenie konfiguracji:"
 
 msgid "Library Path:"
-msgstr ""
+msgstr "Ścieżka biblioteki:"
 
 msgid "Save Folder:"
-msgstr ""
+msgstr "Folder zapisów:"
 
 msgid " (Auto) "
-msgstr ""
+msgstr " (Automatycznie) "
 
 msgid "Swiss Video Mode:"
-msgstr ""
+msgstr "Tryb wideo Swiss:"
 
 msgid "Apps Video Mode:"
-msgstr ""
+msgstr "Tryb wideo aplikacji:"
 
 msgid "Init DVD Drive at startup:"
-msgstr ""
+msgstr "Inicjalizuj napęd DVD przy starcie:"
 
 msgid "Stop DVD Drive motor:"
-msgstr ""
+msgstr "Zatrzymaj silnik napędu DVD:"
 
 msgid "Configure Audio Buffer:"
-msgstr ""
+msgstr "Konfiguruj bufor audio:"
 
 msgid "SD/IDE-EXI Speed:"
-msgstr ""
+msgstr "Szybkość SD/IDE-EXI:"
 
 msgid "AVE Compatibility:"
-msgstr ""
+msgstr "Zgodność AVE:"
 
 msgid "Force DTV Status:"
-msgstr ""
+msgstr "Wymuś stan DTV:"
 
 msgid "RetroTINK-4K HDMI Input:"
-msgstr ""
+msgstr "Wejście HDMI RetroTINK-4K:"
 
 msgid "Controller Recalibration:"
-msgstr ""
+msgstr "Ponowna kalibracja kontrolera:"
 
 msgid "Controller Rumble:"
-msgstr ""
+msgstr "Wibracje kontrolera:"
 
 msgid "Enable USB Gecko:"
-msgstr ""
+msgstr "Włącz USB Gecko:"
 
 msgid "Wait for USB Gecko:"
-msgstr ""
+msgstr "Czekaj na USB Gecko:"
 
 msgid "Simulated MRAM Size:"
-msgstr ""
+msgstr "Symulowany rozmiar MRAM:"
 
 msgid "CPU Temperature Calibration:"
-msgstr ""
+msgstr "Kalibracja temperatury CPU:"
 
 msgid "File Management:"
-msgstr ""
+msgstr "Zarządzanie plikami:"
 
 msgid "Recent List:"
-msgstr ""
+msgstr "Lista ostatnich:"
 
 msgid "Show hidden files:"
-msgstr ""
+msgstr "Pokaż ukryte pliki:"
 
 msgid "Hide unknown file types:"
-msgstr ""
+msgstr "Ukrywaj nieznane typy plików:"
 
 msgid "UI Motion:"
-msgstr ""
+msgstr "Ruch interfejsu:"
 
 msgid "Menu Color:"
-msgstr ""
+msgstr "Kolor menu:"
 
 msgid "Backdrop Color:"
-msgstr ""
+msgstr "Kolor tła:"
 
 msgid "Wave Color:"
-msgstr ""
+msgstr "Kolor fal:"
 
 msgid "Library Icon:"
-msgstr ""
+msgstr "Ikona Biblioteki:"
 
 msgid "Source Icon:"
-msgstr ""
+msgstr "Ikona Źródła:"
 
 msgid "Settings Icon:"
-msgstr ""
+msgstr "Ikona Ustawień:"
 
 msgid "System Icon:"
-msgstr ""
+msgstr "Ikona Systemu:"
 
 msgid "Up Face:"
-msgstr ""
+msgstr "Górna ściana:"
 
 msgid "Left Face:"
-msgstr ""
+msgstr "Lewa ściana:"
 
 msgid "Right Face:"
-msgstr ""
+msgstr "Prawa ściana:"
 
 msgid "Down Face:"
-msgstr ""
+msgstr "Dolna ściana:"
 
 msgid "Cube:"
-msgstr ""
+msgstr "Sześcian:"
 
 msgid "Classic"
-msgstr ""
+msgstr "Klasyczny"
 
 msgid "Infinite"
-msgstr ""
+msgstr "Nieskończony"
 
 msgid "Idle Animation:"
-msgstr ""
+msgstr "Animacja bezczynności:"
 
 msgid "Sway"
-msgstr ""
+msgstr "Kołysanie"
 
 msgid "Calm"
-msgstr ""
+msgstr "Spokojna"
 
 msgid "Waves:"
-msgstr ""
+msgstr "Fale:"
 
 msgid "On-screen Controls:"
-msgstr ""
+msgstr "Elementy sterujące na ekranie:"
 
 msgid "Face Labels:"
-msgstr ""
+msgstr "Etykiety ścian:"
 
 msgid "Clock Position:"
-msgstr ""
+msgstr "Położenie zegara:"
 
 msgid "Temperature:"
-msgstr ""
+msgstr "Temperatura:"
 
 msgid "Wave Speed:"
-msgstr ""
+msgstr "Szybkość fal:"
 
 msgid "Panel Transparency:"
-msgstr ""
+msgstr "Przezroczystość paneli:"
 
 msgid "Animated Backdrop:"
-msgstr ""
+msgstr "Animowane tło:"
 
 msgid "Menu Music:"
-msgstr ""
+msgstr "Muzyka menu:"
 
 msgid "Menu Sounds:"
-msgstr ""
+msgstr "Dźwięki menu:"
 
 msgid "Boot without prompts:"
-msgstr ""
+msgstr "Uruchamiaj bez pytań:"
 
 msgid "Load at startup:"
-msgstr ""
+msgstr "Ładuj przy starcie:"
 
 msgid "Flatten directory:"
-msgstr ""
+msgstr "Spłaszcz katalog:"
 
 msgid "Library Layout:"
-msgstr ""
+msgstr "Układ biblioteki:"
 
 msgid "Library Folders:"
-msgstr ""
+msgstr "Foldery biblioteki:"
 
 msgid "Saves on Details:"
-msgstr ""
+msgstr "Zapisy w szczegółach:"
 
 msgid "Always"
-msgstr ""
+msgstr "Zawsze"
 
 msgid "Menu Widescreen:"
-msgstr ""
+msgstr "Panoramiczne menu:"
 
 msgid "Menu Language:"
-msgstr ""
+msgstr "Język menu:"
 
 msgid "Init network at startup:"
-msgstr ""
+msgstr "Inicjalizuj sieć przy starcie:"
 
 msgid "IPv4 Address:"
-msgstr ""
+msgstr "Adres IPv4:"
 
 msgid "IPv4 Netmask:"
-msgstr ""
+msgstr "Maska IPv4:"
 
 msgid "IPv4 Gateway:"
-msgstr ""
+msgstr "Brama IPv4:"
 
 msgid "IPv4 uses DHCP:"
-msgstr ""
+msgstr "IPv4 korzysta z DHCP:"
 
 msgid "Clock Mode:"
-msgstr ""
+msgstr "Tryb zegara:"
 
 msgid "NTP Server IP:"
-msgstr ""
+msgstr "Adres IP serwera NTP:"
 
 msgid "Time Zone:"
-msgstr ""
+msgstr "Strefa czasowa:"
 
 msgid "Keep offset (no DST)"
-msgstr ""
+msgstr "Zachowaj przesunięcie (bez zmiany czasu)"
 
 msgid "FSP Host IP:"
-msgstr ""
+msgstr "Adres IP hosta FSP:"
 
 msgid "FSP Port:"
-msgstr ""
+msgstr "Port FSP:"
 
 msgid "FSP Password:"
-msgstr ""
+msgstr "Hasło FSP:"
 
 msgid "FSP Path MTU:"
-msgstr ""
+msgstr "MTU ścieżki FSP:"
 
 msgid "FTP Host IP:"
-msgstr ""
+msgstr "Adres IP hosta FTP:"
 
 msgid "FTP Port:"
-msgstr ""
+msgstr "Port FTP:"
 
 msgid "FTP Username:"
-msgstr ""
+msgstr "Nazwa użytkownika FTP:"
 
 msgid "FTP Password:"
-msgstr ""
+msgstr "Hasło FTP:"
 
 msgid "FTP PASV Mode:"
-msgstr ""
+msgstr "Tryb pasywny FTP:"
 
 msgid "SMB Host IP:"
-msgstr ""
+msgstr "Adres IP hosta SMB:"
 
 msgid "SMB Share:"
-msgstr ""
+msgstr "Udział SMB:"
 
 msgid "SMB Username:"
-msgstr ""
+msgstr "Nazwa użytkownika SMB:"
 
 msgid "SMB Password:"
-msgstr ""
+msgstr "Hasło SMB:"
 
 msgid "RetroTINK-4K Host IP:"
-msgstr ""
+msgstr "Adres IP hosta RetroTINK-4K:"
 
 msgid "RetroTINK-4K Port:"
-msgstr ""
+msgstr "Port RetroTINK-4K:"
 
 msgid "In-Game Reset:"
-msgstr ""
+msgstr "Reset w grze:"
 
 msgid "Load GameCube Main Menu:"
-msgstr ""
+msgstr "Załaduj menu główne GameCube:"
 
 msgid "Emulate Memory Card:"
 msgstr ""
