@@ -3,9 +3,9 @@
 #include <string.h>
 #include "ui_lang.h"
 
-const char *uiLangKeys[UI_LANG_MAX] = {"English", "Ukrainian"};
-const char *uiLangNames[UI_LANG_MAX] = {"English", "Українська"};
-const char *uiLangFiles[UI_LANG_MAX] = {NULL, "uk.po"};
+const char *uiLangKeys[UI_LANG_MAX] = {"English", "Ukrainian", "Polish"};
+const char *uiLangNames[UI_LANG_MAX] = {"English", "Українська", "Polski"};
+const char *uiLangFiles[UI_LANG_MAX] = {NULL, "uk.po", "pl.po"};
 
 /* A language's table, allocated as it loads and never written again: its
  * entries with their strings packed behind them, and an index of open
