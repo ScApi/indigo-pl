@@ -177,7 +177,7 @@ static char *tooltips_interface[PAGE_INTERFACE_MAX+1] = {
 	[SET_WAVES] = "Waves:\n\nOn - Waves drift behind the cube (default)\nOff - No waves: the backdrop and its rings only\n\nWave Color and Wave Speed apply while they are on.",
 	[SET_HOME_CONTROLS] = "On-screen Controls:\n\nOn - Home shows its button hints under the cube (default)\nOff - Home shows none\n\nOther screens, and Restart's question, keep theirs.\nY on Home always opens Settings.",
 	[SET_FACE_LABELS] = "Face Labels:\n\nOn - Home names the face in front under the cube (default)\nOff - The cube shows only its icons.",
-	[SET_MENU_LANGUAGE] = "Menu Language:\n\nThe language Indigo's menus are in: English (default) or\nUkrainian. Ukrainian's words come from swiss/indigo/uk.po on\nthe settings device; without that file the menus stay English.\n\nGames, their titles and System Language don't change, and\nthe settings files stay in English.",
+	[SET_MENU_LANGUAGE] = "Menu Language:\n\nThe language Indigo's menus are in: English (default), Ukrainian or\nPolish. The words come from swiss/indigo/uk.po or pl.po on the\nsettings device; without the chosen file the menus stay English.\n\nGames, their titles and System Language don't change, and\nthe settings files stay in English.",
 	[SET_WAVE_SPEED] = "Wave Speed:\n\nHow fast the waves behind the cube drift.\nSlow - Half as fast\nNormal - As they always have (default)\nFast - Three times as fast\n\nUI Motion Off or Reduced, or Animated Backdrop off (Setup >\nLibrary), still stops them.",
 	[SET_CLOCK_POSITION] = "Clock Position:\n\nRight - Show the time at the top right.\nLeft - Show the time at the top left.\nOff - Hide the time.",
 	[SET_TEMPERATURE_POSITION] = "Temperature:\n\nRight - The CPU temperature dial sits in the top right\ncorner (default)\nLeft - It sits in the top left corner instead\nOff - It is not shown\n\nIn the clock's corner, the dial sits nearer the edge.",
@@ -271,7 +271,7 @@ char* getAutoLoadDeviceName(SwissSettings *settings) {
 }
 
 /* The end of a path too long for a value: its last max bytes, or one fewer
- * where the cut would start inside a Cyrillic letter. */
+ * where the cut would start inside a Polish or Cyrillic letter. */
 static const char *pathTail(const char *path, size_t length, size_t max)
 {
 	size_t start = length - max;
