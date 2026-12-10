@@ -1529,7 +1529,7 @@ msgid "Force Vertical Offset:\n\n+0 - Standard value (default)\n-2 - GCVideo-DVI
 msgstr "Wymuś przesunięcie pionowe:\n\n+0 - wartość standardowa (domyślna)\n-2 - zgodność z GCVideo-DVI (480i)\n-3 - zgodność z GCVideo-DVI\n-4 - zgodność z GCVideo-DVI (240p)\n-12 - Datapath VisionRGB (480p)"
 
 msgid "Force Vertical Filter:\n\nFor 480i & 576i:\n Auto - Do nothing (default)\n\nFor 240p & 288p:\n Auto - Equivalent to 0 (default)\n 0 - 50%/50% blend with lower lines\n 1 - 50%/50% blend with upper lines\n 2 - Discard even lines\n\nFor other video modes:\n Auto - Equivalent to 0 (default)\n 0 - 3×MSAA resolve only\n 1 - 18.75%/62.5%/18.75% blend\n 2 - 25%/50%/25% blend (deflicker)"
-msgstr "Wymuś filtr pionowy:\n\nDla 480i i 576i:\n Auto - bez zmian (domyślne)\n\nDla 240p i 288p:\n Auto - odpowiednik 0 (domyślne)\n 0 - mieszanie 50%/50% z niższymi liniami\n 1 - mieszanie 50%/50% z wyższymi liniami\n 2 - odrzucanie parzystych linii\n\nDla pozostałych trybów wideo:\n Auto - odpowiednik 0 (domyślne)\n 0 - tylko rozwiązywanie 3×MSAA\n 1 - mieszanie 18,75%/62,5%/18,75%\n 2 - mieszanie 25%/50%/25% (redukcja migotania)"
+msgstr "Wymuś filtr pionowy:\n\nDla 480i i 576i:\n Auto - bez zmian (domyślne)\n\nDla 240p i 288p:\n Auto - odpowiednik 0 (domyślne)\n 0 - mieszanie 50%/50% z niższymi liniami\n 1 - mieszanie 50%/50% z wyższymi liniami\n 2 - odrzucanie parzystych linii\n\nDla pozostałych trybów wideo:\n Auto - odpowiednik 0 (domyślne)\n 0 - tylko rozwiązywanie 3xMSAA\n 1 - mieszanie 18,75%/62,5%/18,75%\n 2 - mieszanie 25%/50%/25% (redukcja migotania)"
 
 msgid "Fix Pixel Center:\n\nNot to be confused with the \223480p Pixel Fix\224 on Wii."
 msgstr "Popraw środek piksela:\n\nNie mylić z opcją \"480p Pixel Fix\" na Wii."
@@ -1583,7 +1583,7 @@ msgid "Force Field Rendering:\n\nAuto - Keep the game's own choice (default)\nOn
 msgstr "Wymuś renderowanie pól:\n\nAuto - zachowaj wybór gry (domyślne)\nWł. - rysuj osobno każde pole obrazu z przeplotem\nWył. - rysuj całe klatki\nTAA - renderowanie z przesunięciem używane przez niektóre gry do antyaliasingu"
 
 msgid "Alpha Dithering:\n\nOn - The dithering the GameCube adds to blended effects stays\n(default)\nOff - Turns it off. It can show as a fine dot pattern on digital\nvideo."
-msgstr "Rozpraszanie alfa:\n\nWł. - zachowaj dithering dodawany przez GameCube do mieszanych efektów\n(dom yślne)\nWył. - wyłącz go. W obrazie cyfrowym może być widoczny jako drobny wzór kropek."
+msgstr "Rozpraszanie alfa:\n\nWł. - zachowaj dithering dodawany przez GameCube do mieszanych efektów\n(domyślne)\nWył. - wyłącz go. W obrazie cyfrowym może być widoczny jako drobny wzór kropek."
 
 msgid "Force Widescreen:\n\nStretches games made for 4:3 to fill a 16:9 screen.\n3D - Widen the 3D view only\n2D+3D - Also widen 2D menus and on-screen displays\nSet your TV to 16:9. Edges can look wrong in some games."
 msgstr "Wymuś obraz panoramiczny:\n\nRozciąga gry przygotowane dla 4:3, aby wypełniały ekran 16:9.\n3D - poszerza tylko widok 3D\n2D+3D - poszerza także menu 2D i elementy ekranowe\nUstaw telewizor na 16:9. Krawędzie w niektórych grach mogą wyglądać nieprawidłowo."
@@ -1922,97 +1922,97 @@ msgid "Load GameCube Main Menu:"
 msgstr "Załaduj menu główne GameCube:"
 
 msgid "Emulate Memory Card:"
-msgstr "Emuluj kartę pamięci:\n\nGry zapisują dane na obrazie karty pamięci na urządzeniu, z którego\nzostały uruchomione, zamiast na prawdziwej karcie pamięci. Wymaga urządzenia,\nktóre obsługuje tę funkcję."
+msgstr "Emuluj kartę pamięci:"
 
 msgid "Disable MemCard PRO GameID:"
-msgstr "Wyłącz GameID MemCard PRO:\n\nPrzestaje przekazywać MemCard PRO lub zgodnej karcie w tym gnieździe\ninformację o uruchamianej grze, dzięki czemu pozostaje ona na bieżącej karcie."
+msgstr "Wyłącz GameID MemCard PRO:"
 
 msgid "Disable Video Patches:"
-msgstr "Wyłącz poprawki wideo:\n\nBrak - zastosuj poprawki wideo Swiss, w tym poprawki dla konkretnych gier (domyślne)\nGra - pomiń tylko poprawki dla konkretnych gier\nWszystkie - nie stosuj żadnych poprawek wideo. Wymuszone tryby obrazu\ni pozostałe ustawienia obrazu nie będą wtedy działać."
+msgstr "Wyłącz poprawki wideo:"
 
 msgid "Force Video Active:"
-msgstr "Wymuś aktywne wideo:\n\nObejście dla serii oprogramowania GCVideo-DVI 3.0,\nniepotrzebne w wersji 3.1 i nowszych."
+msgstr "Wymuś aktywne wideo:"
 
 msgid "Pause for resolution change:"
-msgstr "Pauza przy zmianie rozdzielczości:\n\nPo zmianie aktywnej rozdzielczości obrazu gra zostanie wstrzymana\nna 2 sekundy."
+msgstr "Pauza przy zmianie rozdzielczości:"
 
 msgid "Auto-load cheats:"
-msgstr "Automatycznie ładuj kody:\n\nJeśli ta opcja jest włączona i znaleziono plik kodów dla danej gry,\nnp. /swiss/cheats/GPOP8D.txt (na zgodnym urządzeniu),\nwszystkie wcześniej włączone kody zostaną ponownie aktywowane."
+msgstr "Automatycznie ładuj kody:"
 
 msgid "WiiRD debugging:"
-msgstr "Debugowanie WiiRD:\n\nWyłączone - uruchamiaj normalnie (domyślne)\nWłączone - uruchamia grę z włączonym i wstrzymanym debugerem WiiRD\n\nDebuger WiiRD zajmuje więcej pamięci i może powodować problemy."
+msgstr "Debugowanie WiiRD:"
 
 msgid "Reset to defaults"
 msgstr "Przywróć ustawienia domyślne"
 
 msgid "Force NTSC Video Mode:"
-msgstr "Wymuś tryb wideo NTSC:\n\nTryb wideo, w którym uruchamiają się gry inne niż PAL, chyba że własne\nustawienia gry określają inaczej. Auto zachowuje tryb gry."
+msgstr "Wymuś tryb wideo NTSC:"
 
 msgid "Force PAL Video Mode:"
-msgstr "Wymuś tryb wideo PAL:\n\nTryb wideo, w którym uruchamiają się gry PAL, chyba że własne ustawienia\ngry określają inaczej. Auto zachowuje tryb gry."
+msgstr "Wymuś tryb wideo PAL:"
 
 msgid "Force Horizontal Scale:"
-msgstr "Wymuś skalę poziomą:\n\nOkreśla poziome skalowanie obrazu.\nAuto - zachowaj skalowanie gry (domyślne)\n1:1 - bez skalowania poziomego\n11:10, 9:8 - stałe proporcje\n640px do 720px - stała szerokość wyjściowa"
+msgstr "Wymuś skalę poziomą:"
 
 msgid "Force Vertical Offset:"
-msgstr "Wymuś przesunięcie pionowe:\n\n+0 - wartość standardowa (domyślna)\n-2 - zgodność z GCVideo-DVI (480i)\n-3 - zgodność z GCVideo-DVI\n-4 - zgodność z GCVideo-DVI (240p)\n-12 - Datapath VisionRGB (480p)"
+msgstr "Wymuś przesunięcie pionowe:"
 
 msgid "Force Vertical Filter:"
-msgstr "Wymuś filtr pionowy:\n\nDla 480i i 576i:\n Auto - bez zmian (domyślne)\n\nDla 240p i 288p:\n Auto - odpowiednik 0 (domyślne)\n 0 - mieszanie 50%/50% z niższymi liniami\n 1 - mieszanie 50%/50% z wyższymi liniami\n 2 - odrzucanie parzystych linii\n\nDla pozostałych trybów wideo:\n Auto - odpowiednik 0 (domyślne)\n 0 - tylko rozwiązywanie 3×MSAA\n 1 - mieszanie 18,75%/62,5%/18,75%\n 2 - mieszanie 25%/50%/25% (redukcja migotania)"
+msgstr "Wymuś filtr pionowy:"
 
 msgid "Force Field Rendering:"
-msgstr "Wymuś renderowanie pól:\n\nAuto - zachowaj wybór gry (domyślne)\nWł. - rysuj osobno każde pole obrazu z przeplotem\nWył. - rysuj całe klatki\nTAA - renderowanie z przesunięciem używane przez niektóre gry do antyaliasingu"
+msgstr "Wymuś renderowanie pól:"
 
 msgid "Fix Pixel Center:"
-msgstr "Popraw środek piksela:\n\nNie mylić z opcją \"480p Pixel Fix\" na Wii."
+msgstr "Popraw środek piksela:"
 
 msgid "Alpha Dithering:"
-msgstr "Rozpraszanie alfa:\n\nWł. - zachowaj dithering dodawany przez GameCube do mieszanych efektów\n(dom yślne)\nWył. - wyłącz go. W obrazie cyfrowym może być widoczny jako drobny wzór kropek."
+msgstr "Rozpraszanie alfa:"
 
 msgid "Force Anisotropic Filter:"
-msgstr "Wymuś filtrowanie anizotropowe:\n\nUkład próbkowania tekstur GameCube jest zoptymalizowany pod kątem\nfiltrowania trójliniowego tekstur 16 bpp i dwuliniowego tekstur 32 bpp.\n\nPo włączeniu filtrowania anizotropowego wydajność może gwałtownie spaść,\ndlatego używaj tej opcji ostrożnie."
+msgstr "Wymuś filtrowanie anizotropowe:"
 
 msgid "Force Widescreen:"
-msgstr "Wymuś obraz panoramiczny:\n\nRozciąga gry przygotowane dla 4:3, aby wypełniały ekran 16:9.\n3D - poszerza tylko widok 3D\n2D+3D - poszerza także menu 2D i elementy ekranowe\nUstaw telewizor na 16:9. Krawędzie w niektórych grach mogą wyglądać nieprawidłowo."
+msgstr "Wymuś obraz panoramiczny:"
 
 msgid "Force Polling Rate:"
-msgstr "Wymuś częstotliwość odpytywania:\n\nVSync - najwyższa zgodność\n1000Hz - najmniejsze opóźnienie wejścia"
+msgstr "Wymuś częstotliwość odpytywania:"
 
 msgid "Invert Camera Stick:"
-msgstr "Odwróć drążek kamery:\n\nNie - pozostaw drążek C bez zmian (domyślne)\nX - odwróć oś X drążka C\nY - odwróć oś Y drążka C\nX&Y - odwróć obie osie drążka C"
+msgstr "Odwróć drążek kamery:"
 
 msgid "Swap Camera Stick:"
-msgstr "Zamień drążek kamery:\n\nNie - pozostaw drążek C bez zmian (domyślne)\nX - zamień oś X drążka C z drążkiem sterowania\nY - zamień oś Y drążka C z drążkiem sterowania\nX&Y - zamień obie osie drążka C z drążkiem sterowania"
+msgstr "Zamień drążek kamery:"
 
 msgid "Digital Trigger Level:"
-msgstr "Poziom wyzwalacza cyfrowego:\n\nUstawia próg, przy którym przycisk L/R jest uznawany za wciśnięty do końca."
+msgstr "Poziom wyzwalacza cyfrowego:"
 
 msgid "Emulate Audio Streaming:"
-msgstr "Emuluj strumieniowanie audio:\n\nStrumieniowanie audio to funkcja sprzętowa, która pozwala napędowi\nodtwarzać w tle skompresowaną ścieżkę dźwiękową.\n\nEmulacja jest konieczna dla urządzeń niepodłączonych do interfejsu DVD\nlub takich, które nie obsługują tej funkcji."
+msgstr "Emuluj strumieniowanie audio:"
 
 msgid "Emulate Read Speed:"
-msgstr "Emuluj prędkość odczytu:\n\nNie - rozpocznij transfer natychmiast (domyślne)\nTak - opóźnij transfer, aby symulować napęd GameCube\nWii - opóźnij transfer, aby symulować napęd Wii\n\nJest to konieczne, aby uniknąć błędów programistycznych ukrytych przez\noryginalny nośnik, a także w speedrunach."
+msgstr "Emuluj prędkość odczytu:"
 
 msgid "Emulate Broadband Adapter:"
-msgstr "Emuluj adapter szerokopasmowy:\n\nDostępne tylko dla protokołu FSP lub zainicjalizowanego modułu\nETH2GC/GCNET, o ile pozwalają na to ograniczenia pamięci.\n\nPakiety nieprzeznaczone dla hiperwizora są przekazywane do wirtualnego MAC.\nWirtualny adres MAC jest taki sam jak fizyczny. Fizyczny MAC/PHY\nzachowuje konfigurację Swiss, w tym szybkość łącza."
+msgstr "Emuluj adapter szerokopasmowy:"
 
 msgid "Disable Memory Card:"
-msgstr "Wyłącz kartę pamięci:\n\nNiektóre gry działają nieprawidłowo, gdy w gniazdach karty pamięci\nznajdują się nieoczekiwane urządzenia. Po wybraniu urządzenie zostanie\nukryte przed grą, jeśli było podłączone podczas uruchamiania."
+msgstr "Wyłącz kartę pamięci:"
 
 msgid "Hypervisor:"
-msgstr "Hiperwizor:\n\nWł. - działają funkcje i poprawki błędów wymagające hiperwizora,\na także wstępne poprawianie i trwałość poprawek (domyślne)\nWył. - wyłącza wszystkie te funkcje\n\nDostępne tylko dla urządzeń podłączonych do interfejsu DVD."
+msgstr "Hiperwizor:"
 
 msgid "Prefer Clean Boot:"
-msgstr "Preferuj czysty rozruch:\n\nPo włączeniu GameCube zostanie zresetowany, a gra uruchomiona\nstandardową procedurą bez wprowadzania zmian.\nMogą obowiązywać ograniczenia regionu.\n\nDostępne tylko dla urządzeń podłączonych do interfejsu DVD."
+msgstr "Preferuj czysty rozruch:"
 
 msgid "RetroTINK-4K Profile:"
-msgstr "Profil RetroTINK-4K:\n\nWysyła polecenie przycisku profilu przez skonfigurowane połączenie\nTCP ser2net z portem szeregowym urządzenia RetroTINK-4K."
+msgstr "Profil RetroTINK-4K:"
 
 msgid "Game Language:"
-msgstr "Język gry:\n\nJęzyk używany przez tę grę. Domyślnie zgodny z Językiem systemu.\nMa znaczenie głównie dla gier PAL zawierających kilka wersji językowych."
+msgstr "Język gry:"
 
 msgid "Force Video Mode:"
-msgstr "Wymuś tryb wideo:\n\nTryb wideo, w którym rozpocznie się ta gra. Auto zachowuje własny tryb gry.\nNiektóre tryby są dostępne tylko z przewodem komponentowym lub cyfrowym."
+msgstr "Wymuś tryb wideo:"
 
 msgid "A  Open"
 msgstr "A  Otwórz"
@@ -2660,7 +2660,7 @@ msgid "RESTART INDIGO"
 msgstr "URUCHOM PONOWNIE INDIGO"
 
 msgid "CHANGE SOURCE"
-msgstr "ZMIEN ŹRÓDŁO"
+msgstr "ZMIEŃ ŹRÓDŁO"
 
 msgid "REFRESH LIBRARY"
 msgstr "ODŚWIEŻ BIBLIOTEKĘ"
@@ -3269,13 +3269,13 @@ msgid "Cheat engine safety check failed.\nNo code list was installed."
 msgstr "Kontrola bezpieczeństwa silnika kodów nie powiodła się.\nNie zainstalowano listy kodów."
 
 msgid "DOL is too big. Press A."
-msgstr "DOL jest za duży. Naciśnij A."
+msgstr "DOL jest za duży. Press A."
 
 msgid "Failed to read DOL. Press A."
-msgstr "Nie udało się odczytać DOL. Naciśnij A."
+msgstr "Nie udało się odczytać DOL. Press A."
 
 msgid "DOL is corrupted. Press A."
-msgstr "DOL jest uszkodzony. Naciśnij A."
+msgstr "DOL jest uszkodzony. Press A."
 
 msgid "Saving recent list\205"
 msgstr "Zapisywanie listy ostatnich\205"
