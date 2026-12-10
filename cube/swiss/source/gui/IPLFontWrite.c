@@ -18,6 +18,7 @@
 #include "ui_540p.h"
 #include "ui_stage.h"
 #include "ui_font_cyrillic.inc"
+#include "ui_font_polish.inc"
 
 static u8 fontData[SYS_FONTSIZE_ANSI] ATTRIBUTE_ALIGN (32);
 static sys_fontheader *font = (sys_fontheader *)fontData;
@@ -25,6 +26,7 @@ static bool fontReady;
 /* The Cyrillic sheet stands in for an IPL sheet, so it needs the IPL's
  * layout: I4, as wide, and cells as tall. */
 static bool cyrillicReady;
+static bool polishReady;
 #if UI_EXPERIMENTAL_540P
 #define FONT_I8_L0_BYTES (512 * 512)
 static u8 fontSheetI8[FONT_I8_L0_BYTES] ATTRIBUTE_ALIGN (32);
@@ -116,7 +118,11 @@ void init_font(void)
 		cyrillicReady = font->sheet_format == GX_TF_I4 &&
 			font->sheet_width == UI_FONT_CYRILLIC_SHEET_WIDTH &&
 			font->cell_height == UI_FONT_CYRILLIC_CELL;
+		polishReady = font->sheet_format == GX_TF_I4 &&
+			font->sheet_width == UI_FONT_POLISH_SHEET_WIDTH &&
+			font->cell_height == UI_FONT_POLISH_CELL;
 		DCFlushRange(uiFontCyrillicSheet, sizeof(uiFontCyrillicSheet));
+		DCFlushRange(uiFontPolishSheet, sizeof(uiFontPolishSheet));
 		/* DrawInit publishes the immutable sheets before video starts. */
 		GX_InvalidateTexAll();
 	}
@@ -132,21 +138,37 @@ static int fontCharacter(const char *text, void **sheet, int *s0, int *t0,
 	unsigned code = UILang_Character(text, &bytes);
 
 	if(bytes == 2) {
-		int glyph = code >= 0x410u && code <= 0x44fu ? (int)code - 0x410 : 64;
+		if(UILang_PolishLetter(code)) {
+			int glyph = 0;
 
-		while(glyph < UI_FONT_CYRILLIC_GLYPHS && uiFontCyrillicCodes[glyph] != code) {
-			glyph++;
+			while(glyph < UI_FONT_POLISH_GLYPHS && uiFontPolishCodes[glyph] != code) {
+				glyph++;
+			}
+			if(polishReady && glyph < UI_FONT_POLISH_GLYPHS) {
+				*sheet = uiFontPolishSheet;
+				*s0 = glyph % UI_FONT_POLISH_COLUMNS * UI_FONT_POLISH_CELL;
+				*t0 = glyph / UI_FONT_POLISH_COLUMNS * UI_FONT_POLISH_CELL;
+				*width = uiFontPolishWidths[glyph];
+				return bytes;
+			}
 		}
-		if(cyrillicReady && glyph < UI_FONT_CYRILLIC_GLYPHS) {
-			*sheet = uiFontCyrillicSheet;
-			*s0 = glyph % UI_FONT_CYRILLIC_COLUMNS * UI_FONT_CYRILLIC_CELL;
-			*t0 = glyph / UI_FONT_CYRILLIC_COLUMNS * UI_FONT_CYRILLIC_CELL;
-			*width = uiFontCyrillicWidths[glyph];
-			return bytes;
+		else {
+			int glyph = code >= 0x410u && code <= 0x44fu ? (int)code - 0x410 : 64;
+
+			while(glyph < UI_FONT_CYRILLIC_GLYPHS && uiFontCyrillicCodes[glyph] != code) {
+				glyph++;
+			}
+			if(cyrillicReady && glyph < UI_FONT_CYRILLIC_GLYPHS) {
+				*sheet = uiFontCyrillicSheet;
+				*s0 = glyph % UI_FONT_CYRILLIC_COLUMNS * UI_FONT_CYRILLIC_CELL;
+				*t0 = glyph / UI_FONT_CYRILLIC_COLUMNS * UI_FONT_CYRILLIC_CELL;
+				*width = uiFontCyrillicWidths[glyph];
+				return bytes;
+			}
 		}
 		code = '?';
 	}
-	else if(code >= 0xd0u && code <= 0xd2u && text[1] == '\0') {
+	else if(UILang_SheetLead(code) && text[1] == '\0') {
 		/* Half a letter, where a byte budget (snprintf's) cut the text at
 		 * its end: nothing, not an IPL letter. Cuts before an ellipsis
 		 * keep whole letters (UILang_Head). */
@@ -176,11 +198,10 @@ static int fontCharacterWidth(const char *text, int *bytes)
 {
 	void *sheet;
 	int s0, t0, width;
-	unsigned char c = (unsigned char)*text;
+	unsigned code = UILang_Character(text, bytes);
 
-	if(c < 0xd0u || c > 0xd2u) {
-		*bytes = c ? 1 : 0;
-		return SYS_GetFontWidth(c);
+	if(*bytes != 2) {
+		return SYS_GetFontWidth((unsigned char)code);
 	}
 	*bytes = fontCharacter(text, &sheet, &s0, &t0, &width);
 	return width;
@@ -419,12 +440,11 @@ void drawStringWithCaret(int x, int y, const char *string, float scale, int alig
 	int strHeight = font->cell_height;
 	if(align)
 	{
-		const char* string_work = string;
-		while(*string_work)
-		{
-			unsigned char c = *string_work;
-			strWidth += SYS_GetFontWidth(c) - 1;
-			string_work++;
+		const char *string_work = string;
+		while(*string_work) {
+			int bytes;
+			strWidth += fontCharacterWidth(string_work, &bytes) - 1;
+			string_work += bytes;
 		}
 	}
 	guMtxTrans(GXmodelView2D, -(align*strWidth)/2, -strHeight/2, 0);
@@ -434,16 +454,21 @@ void drawStringWithCaret(int x, int y, const char *string, float scale, int alig
 	x = 0; y = 0;
 
 	int pos = 0;
-	while (*string || pos <= caretPosition)
+	while(*string || pos <= caretPosition)
 	{
-		unsigned char c = *string;
-		if(pos == caretPosition) { 
-			c = '|';
-		}
-		if(c == '\n') break;
+		bool caret = pos == caretPosition;
 		void *image;
 		int s0, t0, width;
-		SYS_GetFontTexture(c, &image, &s0, &t0, &width);
+		int bytes = 1;
+
+		if(caret) {
+			SYS_GetFontTexture('|', &image, &s0, &t0, &width);
+		}
+		else {
+			if(*string == '\n') break;
+			bytes = fontCharacter(string, &image, &s0, &t0, &width);
+			if(bytes < 1) break;
+		}
 #if UI_EXPERIMENTAL_540P
 		if(UI540_Active()) {
 			if(!fontSheetI8Attempted) {
@@ -471,7 +496,7 @@ void drawStringWithCaret(int x, int y, const char *string, float scale, int alig
 			int s = (i & 1) ^ ((i & 2) >> 1) ? width : 0;
 			int t = (i & 2) ? font->cell_height : 0;
 			GX_Position2s16(x + s, y + t);
-			if(pos == caretPosition)
+			if(caret)
 				GX_Color4u8(caretColor.r, caretColor.g, caretColor.b, caretColor.a);
 			else
 				GX_Color4u8(fontColor.r, fontColor.g, fontColor.b, fontColor.a);
@@ -480,8 +505,9 @@ void drawStringWithCaret(int x, int y, const char *string, float scale, int alig
 		GX_End();
 
 		x += width - 1;
-		if(pos != caretPosition)
-			string++;
+		if(!caret) {
+			string += bytes;
+		}
 		pos++;
 	}
 }
