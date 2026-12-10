@@ -18,8 +18,8 @@
  *
  * Only the interface changes: what Indigo writes to the card (the settings
  * files' keys and values), System Language and the games' own text stay as
- * they are. The IPL font has no Cyrillic, so drawString draws Ukrainian
- * letters from a sheet of its own (gui/ui_font_cyrillic.inc).
+ * they are. The IPL font has no Cyrillic or Polish diacritics, so drawString draws
+ * those letters from additional sheets in the GUI source.
  *
  * A lookup allocates nothing and never blocks, so a draw function may make
  * one a frame.
@@ -137,7 +137,7 @@ static inline unsigned UILang_Character(const char *text, int *bytes)
 
 /* The most of text's first length bytes that ends on a whole character
  * and that the IPL ellipsis (0x85) can follow: length, or less where a cut
- * there would split a Cyrillic letter, or leave IPL bytes (Ñ, 0xd1) that
+ * there would split a Polish or Cyrillic letter, or leave IPL bytes that
  * the ellipsis would turn into a letter ("х"). text must go on past length
  * (a cut, not the end). */
 static inline size_t UILang_Head(const char *text, size_t length)
