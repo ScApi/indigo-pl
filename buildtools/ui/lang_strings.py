@@ -8,7 +8,8 @@ arguments of debug prints, file writes, comparisons and path builders, and
 strings without a word in them.
 
 usage: lang_strings.py            the strings, one JSON object per line
-       lang_strings.py --missing  those that cube/swiss/source/gui/lang/uk.po lacks
+       lang_strings.py --missing [--language=uk|pl]
+                                  those that the selected catalog lacks
 """
 import json
 import re
@@ -19,7 +20,6 @@ ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / 'cube/swiss/source'
 FILES = sorted((SOURCE / 'gui').glob('*.c')) + [SOURCE / 'swiss.c', SOURCE / 'main.c',
                                                 SOURCE / 'config/config.c']
-PO = SOURCE / 'gui/lang/uk.po'
 
 # Calls whose strings never reach the screen.
 HIDDEN = {
@@ -157,8 +157,17 @@ def po_ids(path):
 def main():
     sys.stdout.reconfigure(encoding='utf-8', newline='\n')
     found = strings()
+    language = 'uk'
+    for index, argument in enumerate(sys.argv[1:]):
+        if argument.startswith('--language='):
+            language = argument.split('=', 1)[1]
+        elif argument == '--language' and index + 2 <= len(sys.argv[1:]):
+            language = sys.argv[index + 2]
+    if language not in {'uk', 'pl'}:
+        raise SystemExit('--language must be uk or pl')
     if '--missing' in sys.argv:
-        have = po_ids(PO) if PO.exists() else set()
+        po = SOURCE / f'gui/lang/{language}.po'
+        have = po_ids(po) if po.exists() else set()
         found = {k: v for k, v in found.items() if k not in have}
     for text, where in found.items():
         print(json.dumps({'english': text, 'where': where[:3]}, ensure_ascii=False))
