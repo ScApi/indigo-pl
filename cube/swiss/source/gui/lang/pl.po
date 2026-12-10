@@ -3362,325 +3362,325 @@ msgid "File exists:"
 msgstr "Plik istnieje:"
 
 msgid "A  Rename    Z  Overwrite"
-msgstr ""
+msgstr "A  Zmień nazwę    Z  Nadpisz"
 
 msgid "Overwrite"
-msgstr ""
+msgstr "Nadpisz"
 
 msgid "Can't overwrite a file with itself!"
-msgstr ""
+msgstr "Nie można nadpisać pliku samym sobą!"
 
 msgid "That's the same file."
-msgstr ""
+msgstr "To ten sam plik."
 
 msgid "Failed to delete the existing file!\nPress A to continue."
-msgstr ""
+msgstr "Nie udało się usunąć istniejącego pliku!\nPress A to continue."
 
 msgid "Couldn't replace it."
-msgstr ""
+msgstr "Nie udało się go zastąpić."
 
 msgid "The file there couldn't be removed."
-msgstr ""
+msgstr "Nie udało się usunąć istniejącego pliku."
 
 msgid "File name too long!"
-msgstr ""
+msgstr "Nazwa pliku jest za długa!"
 
 msgid "Its name is too long for another copy."
-msgstr ""
+msgstr "Nazwa pliku jest za długa na kolejną kopię."
 
 msgid "Too many copies!"
-msgstr ""
+msgstr "Zbyt wiele kopii!"
 
 msgid "There are 99 copies of it there already."
-msgstr ""
+msgstr "Istnieje już 99 kopii tego pliku."
 
 msgid "File moved! Press A to continue"
-msgstr ""
+msgstr "Plik przeniesiono! Press A to continue"
 
 msgid "Couldn't move it."
-msgstr ""
+msgstr "Nie udało się przenieść pliku."
 
 msgid "The file that was there is gone already."
-msgstr ""
+msgstr "Plik, który tam był, już nie istnieje."
 
 msgid "Copying to: %s"
-msgstr ""
+msgstr "Kopiowanie do: %s"
 
 msgid "Failed to Read! (%d %d)\n%s"
-msgstr ""
+msgstr "Nie udało się odczytać! (%d %d)\n%s"
 
 msgid "Failed to Write! (%d %d)\n%s"
-msgstr ""
+msgstr "Nie udało się zapisać! (%d %d)\n%s"
 
 msgid "Failed to Write! (%d)\n%s"
-msgstr ""
+msgstr "Nie udało się zapisać! (%d)\n%s"
 
 msgid "Move Complete!"
-msgstr ""
+msgstr "Przenoszenie zakończone!"
 
 msgid "Copy Complete.\nPress A to continue"
-msgstr ""
+msgstr "Kopiowanie zakończone.\nPress A to continue"
 
 msgid "%s cancelled.\nPress A to continue"
-msgstr ""
+msgstr "Anulowano: %s.\nPress A to continue"
 
 msgid "Verifying\205"
-msgstr ""
+msgstr "Weryfikowanie\205"
 
 msgid "Passed verification!\nPress A to continue."
-msgstr ""
+msgstr "Weryfikacja zakończona pomyślnie!\nPress A to continue."
 
 msgid "Failed verification!\nPress A to continue."
-msgstr ""
+msgstr "Weryfikacja nie powiodła się!\nPress A to continue."
 
 msgid "Setup base offset please Wait\205"
-msgstr ""
+msgstr "Ustawianie przesunięcia bazowego, proszę czekać\205"
 
 msgid "Invalid or Corrupt File!"
-msgstr ""
+msgstr "Nieprawidłowy lub uszkodzony plik!"
 
 msgid "Invalid or Corrupt File! (Fake SD Card?)"
-msgstr ""
+msgstr "Nieprawidłowy lub uszkodzony plik! (Podrobiona karta SD?)"
 
 msgid "Please reconvert to NKit.iso using\nNKit bundled with this Swiss release."
-msgstr ""
+msgstr "Przekonwertuj ponownie do NKit.iso za pomocą\nNKit dołączonego do tej wersji Swiss."
 
 msgid "File is not playable in NKit.iso format.\nPlease convert back to ISO using NKit."
-msgstr ""
+msgstr "Plik w formacie NKit.iso nie nadaje się do odtwarzania.\nPrzekonwertuj go ponownie do ISO za pomocą NKit."
 
 msgid "File is a bad dump and is not playable.\nPlease attempt recovery using NKit."
-msgstr ""
+msgstr "Plik jest nieprawidłowym zrzutem i nie nadaje się do odtwarzania.\nSpróbuj odzyskać go za pomocą NKit."
 
 msgid "File is a bad dump, but may be playable.\nPlease attempt recovery using NKit."
-msgstr ""
+msgstr "Plik jest nieprawidłowym zrzutem, ale może działać.\nSpróbuj odzyskać go za pomocą NKit."
 
 msgid "Device does not support audio streaming.\nThis may impact playability."
-msgstr ""
+msgstr "Urządzenie nie obsługuje strumieniowania audio.\nMoże to wpłynąć na możliwość uruchomienia gry."
 
 msgid "Device is operating in a degraded state.\nThis may impact playability."
-msgstr ""
+msgstr "Urządzenie działa w trybie ograniczonej sprawności.\nMoże to wpłynąć na możliwość uruchomienia gry."
 
 msgid "Device does not support clean boot."
-msgstr ""
+msgstr "Urządzenie nie obsługuje czystego rozruchu."
 
 msgid "Failed to setup the file (too fragmented?)"
-msgstr ""
+msgstr "Nie udało się przygotować pliku (zbyt duża fragmentacja?)"
 
 msgid "Applied %i cheats"
-msgstr ""
+msgstr "Zastosowano kody: %i"
 
 msgid "Selected cheats exceed WiiRD capacity.\nNo cheats will be applied."
-msgstr ""
+msgstr "Wybrane kody przekraczają pojemność WiiRD.\nNie zostaną zastosowane."
 
 msgid "Invalid DOL"
-msgstr ""
+msgstr "Nieprawidłowy DOL"
 
 msgid "Update the FlippyDrive with this file?\nA  UPDATE    B  CANCEL"
-msgstr ""
+msgstr "Zaktualizować FlippyDrive tym plikiem?\nA  AKTUALIZUJ    B  ANULUJ"
 
 msgid "File Size must be 0x1D0000 bytes!"
-msgstr ""
+msgstr "Rozmiar pliku musi wynosić 0x1D0000 bajtów!"
 
 msgid "Write this file to the WiiKey's flash?\nA  FLASH    B  CANCEL"
-msgstr ""
+msgstr "Zapisać ten plik w pamięci flash WiiKey?\nA  ZAPISZ    B  ANULUJ"
 
 msgid "Reading Flash File\205"
-msgstr ""
+msgstr "Odczytywanie pliku flash\205"
 
 msgid "Didn't find a firmware file, flashing menu only."
-msgstr ""
+msgstr "Nie znaleziono pliku firmware; zostanie zapisane tylko menu."
 
 msgid "Found firmware file, this will be flashed too."
-msgstr ""
+msgstr "Znaleziono plik firmware; on również zostanie zapisany."
 
 msgid "Flashing Complete !!"
-msgstr ""
+msgstr "Zapisywanie zakończone!!"
 
 msgid "Device does not support disc images."
-msgstr ""
+msgstr "Urządzenie nie obsługuje obrazów płyt."
 
 msgid "Compressed disc images must be\ndecompressed using NKit or Dolphin."
-msgstr ""
+msgstr "Skompresowane obrazy płyt należy zdekompresować\nza pomocą NKit lub Dolphin."
 
 msgid "Unknown File Type!"
-msgstr ""
+msgstr "Nieznany typ pliku!"
 
 msgid "Checking Game\205"
-msgstr ""
+msgstr "Sprawdzanie gry\205"
 
 msgid "Size: "
-msgstr ""
+msgstr "Rozmiar: "
 
 msgid "Position on Flash: %08X"
-msgstr ""
+msgstr "Pozycja w pamięci flash: %08X"
 
 msgid "Partition: %i, ISO: %i"
-msgstr ""
+msgstr "Partycja: %i, ISO: %i"
 
 msgid "Position on Card: %08X"
-msgstr ""
+msgstr "Pozycja na karcie: %08X"
 
 msgid "(R) Verify data integrity"
-msgstr ""
+msgstr "(R) Sprawdź integralność danych"
 
 msgid "Game ID: [%.6s] Audio Streaming: [%s]"
-msgstr ""
+msgstr "ID gry: [%.6s] Strumieniowanie audio: [%s]"
 
 msgid "Enabled"
-msgstr ""
+msgstr "Włączone"
 
 msgid "Unused"
-msgstr ""
+msgstr "Nieużywane"
 
 msgid "A firmware update is required."
-msgstr ""
+msgstr "Wymagana jest aktualizacja firmware."
 
 msgid "Disc %i/%i [Found: %s]"
-msgstr ""
+msgstr "Płyta %i/%i [Znaleziono: %s]"
 
 msgid "Revision %X"
-msgstr ""
+msgstr "Rewizja %X"
 
 msgid "Z  Load at startup [Current: %s]"
-msgstr ""
+msgstr "Z  Ładuj przy starcie [Bieżące: %s]"
 
 msgid "Load at startup [Current: %s]"
-msgstr ""
+msgstr "Ładuj przy starcie [Bieżące: %s]"
 
 msgid "L+A  Clean Boot"
-msgstr ""
+msgstr "L+A  Czysty rozruch"
 
 msgid "Clean Boot"
-msgstr ""
+msgstr "Czysty rozruch"
 
 msgid "    L+A  Clean Boot"
-msgstr ""
+msgstr "    L+A  Czysty rozruch"
 
 msgid "X  Settings    Y  Cheats"
-msgstr ""
+msgstr "X  Ustawienia    Y  Kody"
 
 msgid "    B  Exit"
-msgstr ""
+msgstr "    B  Wyjdź"
 
 msgid "Exit"
-msgstr ""
+msgstr "Wyjdź"
 
 msgid "    A  Clean Boot"
-msgstr ""
+msgstr "    A  Czysty rozruch"
 
 msgid "    A  Boot"
-msgstr ""
+msgstr "    A  Uruchom"
 
 msgid "Boot"
-msgstr ""
+msgstr "Uruchom"
 
 msgid "Save Folder"
-msgstr ""
+msgstr "Folder zapisów"
 
 msgid "Waiting for the memory card\205"
-msgstr ""
+msgstr "Oczekiwanie na kartę pamięci\205"
 
 msgid "The memory card is still changing to this game's\ncard. Try again in a moment.\nA  OK"
-msgstr ""
+msgstr "Karta pamięci nadal przełącza się na kartę tej gry.\nSpróbuj ponownie za chwilę.\nA  OK"
 
 msgid "the save"
-msgstr ""
+msgstr "zapis"
 
 msgid "Start with %s from %s?\n%s's own copy of it goes to the Save Folder first.\nA  LOAD    B  KEEP"
-msgstr ""
+msgstr "Rozpocząć grę %s z %s?\nWłasna kopia %s zostanie najpierw przeniesiona do Folderu zapisów.\nA  URUCHOM    B  ZACHOWAJ"
 
 msgid "Start with %s from %s?\nIt goes on the memory card in %s.\nA  LOAD    B  KEEP"
-msgstr ""
+msgstr "Rozpocząć grę %s z %s?\nZapis zostanie umieszczony na karcie pamięci w %s.\nA  URUCHOM    B  ZACHOWAJ"
 
 msgid "A memory card changed while the question was up.\nLook at the saves again, then launch.\nA  OK"
-msgstr ""
+msgstr "Karta pamięci zmieniła się podczas wyświetlania pytania.\nSprawdź ponownie zapisy, a następnie uruchom grę.\nA  OK"
 
 msgid "Loading save\205"
-msgstr ""
+msgstr "Wczytywanie zapisu\205"
 
 msgid "The save didn't go on the card.\n%s\nA  OK"
-msgstr ""
+msgstr "Zapis nie został umieszczony na karcie.\n%s\nA  OK"
 
 msgid "%.6s  |  %s  |  DISC %u/%u  |  REGION %c"
-msgstr ""
+msgstr "%.6s  |  %s  |  PŁYTA %u/%u  |  REGION %c"
 
 msgid "Can't load device while HTTP is processing!"
-msgstr ""
+msgstr "Nie można załadować urządzenia podczas przetwarzania HTTP!"
 
 msgid "Setting up device"
-msgstr ""
+msgstr "Konfigurowanie urządzenia"
 
 msgid "You can set \223System Boot Mode\224 to Production\nto restore the GameCube logo screen."
-msgstr ""
+msgstr "Możesz ustawić \"Tryb uruchamiania systemu\" na Produkcyjny,\naby przywrócić ekran z logo GameCube."
 
 msgid "A firmware update is required.\nflippydrive.com/updates"
-msgstr ""
+msgstr "Wymagana jest aktualizacja firmware.\nflippydrive.com/updates"
 
 msgid "A firmware update is available.\nflippydrive.com/updates"
-msgstr ""
+msgstr "Dostępna jest aktualizacja firmware.\nflippydrive.com/updates"
 
 msgid "A firmware update is available.\ngc-loader.com/firmware-updates"
-msgstr ""
+msgstr "Dostępna jest aktualizacja firmware.\ngc-loader.com/firmware-updates"
 
 msgid "A firmware update is available.\ngc-loader.com/firmware-updates-hw2"
-msgstr ""
+msgstr "Dostępna jest aktualizacja firmware.\ngc-loader.com/firmware-updates-hw2"
 
 msgid "Detecting devices\205\nThis can be skipped by holding B next time"
-msgstr ""
+msgstr "Wykrywanie urządzeń\205\nMożesz pominąć ten etap następnym razem, przytrzymując B."
 
 msgid "Please move %s to Slot B"
-msgstr ""
+msgstr "Przenieś %s do gniazda B"
 
 msgid "Migrating settings to new format."
-msgstr ""
+msgstr "Przenoszenie ustawień do nowego formatu."
 
 msgid "Loading settings"
-msgstr ""
+msgstr "Wczytywanie ustawień"
 
 msgid "Time Zone not recognized.\nCheck the location name and capitalization,\nor leave it blank to keep the current offset."
-msgstr ""
+msgstr "Nie rozpoznano strefy czasowej.\nSprawdź nazwę lokalizacji i wielkość liter\nlub pozostaw pole puste, aby zachować bieżące przesunięcie."
 
 msgid "System Date:"
-msgstr ""
+msgstr "Data systemowa:"
 
 msgid "System Time:"
-msgstr ""
+msgstr "Godzina systemowa:"
 
 msgid "System Date (YYYY-MM-DD)"
-msgstr ""
+msgstr "Data systemowa (RRRR-MM-DD)"
 
 msgid "System Time (HH:MM:SS)"
-msgstr ""
+msgstr "Godzina systemowa (GG:MM:SS)"
 
 msgid "L/R  Cursor    START  Set clock    B  Discard"
-msgstr ""
+msgstr "L/R  Kursor    START  Ustaw zegar    B  Odrzuć"
 
 msgid "Enter a valid console date as YYYY-MM-DD."
-msgstr ""
+msgstr "Wprowadź prawidłową datę konsoli w formacie RRRR-MM-DD."
 
 msgid "Enter a valid console time as HH:MM:SS."
-msgstr ""
+msgstr "Wprowadź prawidłowy czas konsoli w formacie GG:MM:SS."
 
 msgid "Could not set the console clock. Try again."
-msgstr ""
+msgstr "Nie udało się ustawić zegara konsoli. Spróbuj ponownie."
 
 msgid "System Date:\n\nEnter the local date as YYYY-MM-DD.\nThe time of day keeps running."
-msgstr ""
+msgstr "Data systemowa:\n\nWprowadź datę lokalną w formacie RRRR-MM-DD.\nGodzina będzie nadal odliczana."
 
 msgid "System Time:\n\nEnter the local time as HH:MM:SS in 24-hour format.\nThe date stays the same."
-msgstr ""
+msgstr "Godzina systemowa:\n\nWprowadź czas lokalny w formacie GG:MM:SS (24-godzinnym).\nData pozostanie bez zmian."
 
 msgid "Manual"
-msgstr ""
+msgstr "Ręcznie"
 
 msgid "Manual Clock"
-msgstr ""
+msgstr "Zegar ręczny"
 
 msgid "Choose the date or time to edit."
-msgstr ""
+msgstr "Wybierz datę lub godzinę do edycji."
 
 msgid "Auto Clock"
-msgstr ""
+msgstr "Zegar automatyczny"
 
 msgid "Choose the time zone and time server."
-msgstr ""
+msgstr "Wybierz strefę czasową i serwer czasu."
