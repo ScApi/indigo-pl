@@ -1,16 +1,8 @@
 #!/usr/bin/env python3
-"""Menu Language's Ukrainian file (gui/lang/uk.po) against the code.
+"""Check either Menu Language catalog against the source and console parser.
 
-The console reads it with UILang_Parse, which drops an entry it can't trust,
-so every entry here must come through: the real parser, built for the host,
-reads the file and must keep them all and look each one up. Beyond what the
-parser can tell, each entry's English must still be a string the interface
-draws (buildtools/ui/lang_strings.py), and its Ukrainian must keep what the
-code relies on: its trailing colon (settings labels lose it to the layout),
-Swiss's English button prompt at its end (drawn as icons), a hint line's
-controls with their spacing, capitals where the English is in capitals, a
-settings help's title and blank line, and nothing the Cyrillic sheet and
-the IPL font can't draw. A control's own name is never translated.
+Run without arguments for Ukrainian, or with --polish for Polish. The host
+build uses the same parser as Indigo and also checks both UTF-8 glyph sheets.
 """
 import os
 from pathlib import Path
@@ -22,11 +14,15 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[3]
 GUI = ROOT / "cube/swiss/source/gui"
-PO = GUI / "lang/uk.po"
+POLISH_MODE = "--polish" in sys.argv
+PO = GUI / ("lang/pl.po" if POLISH_MODE else "lang/uk.po")
+LANGUAGE_ENUM = "UI_LANG_POLISH" if POLISH_MODE else "UI_LANG_UKRAINIAN"
+LANGUAGE_LABEL = PO.name
 sys.path.insert(0, str(ROOT / "buildtools/ui"))
 import lang_strings  # noqa: E402
 
-UKRAINIAN = set("АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯабвгґдеєжзиіїйклмнопрстуфхцчшщьюя")
+ALLOWED = set("ĄąĆćĘęŁłŃńÓóŚśŹźŻż") if POLISH_MODE else set(
+    "АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯабвгґдеєжзиіїйклмнопрстуфхцчшщьюя")
 # The bytes Ukrainian's table may hold on the console: its strings, entries and
 # index, about 140 KB in all, with room for the strings still in English.
 RAM_BUDGET = 192 * 1024
@@ -68,7 +64,7 @@ def entries():
 def problems(english, text):
     found = []
     for ch in text:
-        if ch in "\n\t" or 0x20 <= ord(ch) <= 0x7e or ch in UKRAINIAN:
+        if ch in "\n\t" or 0x20 <= ord(ch) <= 0x7e or ch in ALLOWED:
             continue
         if 0x80 <= ord(ch) <= 0xff and ch in english:
             continue
@@ -134,10 +130,36 @@ int main(int argc, char **argv) {
         if(strcmp(found, entries[i].text)) { printf("lookup %zu\n", i); return 4; }
     }
     if(strcmp(UILang_Text("No such string"), "No such string")) return 5;
+    {
+        static const char *glyphs[] = {
+            "\xC4\x84", "\xC4\x85", "\xC4\x86", "\xC4\x87",
+            "\xC4\x98", "\xC4\x99", "\xC5\x81", "\xC5\x82",
+            "\xC5\x83", "\xC5\x84", "\xC3\x93", "\xC3\xB3",
+            "\xC5\x9A", "\xC5\x9B", "\xC5\xB9", "\xC5\xBA",
+            "\xC5\xBB", "\xC5\xBC"
+        };
+        static const unsigned codes[] = {
+            0x104,0x105,0x106,0x107,0x118,0x119,0x141,0x142,0x143,
+            0x144,0x0d3,0x0f3,0x15a,0x15b,0x179,0x17a,0x17b,0x17c
+        };
+        for(size_t i=0;i<sizeof(codes)/sizeof(codes[0]);i++) {
+            int bytes=0;
+            if(UILang_Character(glyphs[i], &bytes) != codes[i] || bytes != 2) {
+                printf("polish glyph %zu\n", i); return 6;
+            }
+        }
+        {
+            int bytes=0;
+            if(UILang_Character("\xD1\x91", &bytes) != 0x451 || bytes != 2) return 7;
+            if(UILang_Head("\xC4\x85x", 1) != 0 ||
+                UILang_Head("\xC4\x85x", 2) != 2) return 8;
+        }
+    }
     printf("%zu %zu %zu\n", count, UILang_MemoryFootprint(), sizeof(uiLangEntry_t));
     return 0;
 }
 '''
+    driver = driver.replace("UI_LANG_UKRAINIAN", LANGUAGE_ENUM)
     with tempfile.TemporaryDirectory() as tmp:
         source = Path(tmp) / "driver.c"
         source.write_text(driver)
@@ -157,18 +179,18 @@ int main(int argc, char **argv) {
     # What the console keeps in RAM with the language on: an entry there is two
     # 4-byte pointers. The file itself is let go once it is read.
     held -= kept * (entry - 8)
-    assert held <= RAM_BUDGET, f"uk.po's table holds {held} bytes, over {RAM_BUDGET}"
+    assert held <= RAM_BUDGET, f"{LANGUAGE_LABEL}'s table holds {held} bytes, over {RAM_BUDGET}"
     return held
 
 
 def main():
     found = entries()
-    assert len(found) > 500, "uk.po looks empty"
+    assert len(found) > 500, f"{LANGUAGE_LABEL} looks empty"
     drawn = lang_strings.strings()
     failures = []
     seen = set()
     for line, english, text in found:
-        where = f"uk.po:{line}"
+        where = f"{LANGUAGE_LABEL}:{line}"
         if english in seen:
             failures.append(f"{where}: {english!r} twice")
         seen.add(english)
@@ -177,10 +199,10 @@ def main():
         failures += [f"{where}: {english[:40]!r}: {p}" for p in problems(english, text)]
     for failure in failures:
         print(failure)
-    assert not failures, f"{len(failures)} problems in uk.po"
+    assert not failures, f"{len(failures)} problems in {LANGUAGE_LABEL}"
     held = parse_on_host(len(found))
     missing = [t for t in drawn if t not in seen]
-    print(f"Menu Language: uk.po's {len(found)} entries hold, and the console's parser keeps "
+    print(f"Menu Language: {LANGUAGE_LABEL}'s {len(found)} entries hold, and the console's parser keeps "
           f"them all ({len(missing)} drawn strings stay English) in {held:,} bytes of RAM PASS")
 
 
