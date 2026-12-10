@@ -74,9 +74,6 @@ jobs:
           python3 buildtools/ui/prepare_polish_font.py
           test "$(sha256sum "$atlas" | awk '{print $1}')" = "$digest"
 
-      - name: Pull pinned toolchain for host tests
-        run: docker pull "$TOOLCHAIN"
-
       - name: Run host test suite
         run: bash buildtools/ui/tests/run_tests.sh all
 
