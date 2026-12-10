@@ -2402,484 +2402,484 @@ msgid "The unfinished copy was removed."
 msgstr "Niedokończona kopia została usunięta."
 
 msgid " Nothing was moved."
-msgstr ""
+msgstr " Niczego nie przeniesiono."
 
 msgid "Copied, but couldn't take it off %s."
-msgstr ""
+msgstr "Skopiowano, ale nie udało się usunąć oryginału z %s."
 
 msgid "It is in both places now."
-msgstr ""
+msgstr "Plik znajduje się teraz w obu miejscach."
 
 msgid "Jan"
-msgstr ""
+msgstr "Sty"
 
 msgid "Feb"
-msgstr ""
+msgstr "Lut"
 
 msgid "Mar"
-msgstr ""
+msgstr "Mar"
 
 msgid "Apr"
-msgstr ""
+msgstr "Kwi"
 
 msgid "May"
-msgstr ""
+msgstr "Maj"
 
 msgid "Jun"
-msgstr ""
+msgstr "Cze"
 
 msgid "Jul"
-msgstr ""
+msgstr "Lip"
 
 msgid "Aug"
-msgstr ""
+msgstr "Sie"
 
 msgid "Sep"
-msgstr ""
+msgstr "Wrz"
 
 msgid "Oct"
-msgstr ""
+msgstr "Paź"
 
 msgid "Nov"
-msgstr ""
+msgstr "Lis"
 
 msgid "Dec"
-msgstr ""
+msgstr "Gru"
 
 msgid "History unavailable"
-msgstr ""
+msgstr "Historia niedostępna"
 
 msgid "No play recorded"
-msgstr ""
+msgstr "Nie zarejestrowano uruchomienia"
 
 msgid "Date unavailable"
-msgstr ""
+msgstr "Data niedostępna"
 
 msgid "Save data found"
-msgstr ""
+msgstr "Znaleziono dane zapisu"
 
 msgid "No save found"
-msgstr ""
+msgstr "Nie znaleziono zapisu"
 
 msgid "Check in game"
-msgstr ""
+msgstr "Sprawdź w grze"
 
 msgid "Status unavailable"
-msgstr ""
+msgstr "Stan niedostępny"
 
 msgid "AUDIO STREAMING"
-msgstr ""
+msgstr "STRUMIENIOWANIE AUDIO"
 
 msgid "DISC 2 READY"
-msgstr ""
+msgstr "PŁYTA 2 GOTOWA"
 
 msgid "STATUS UNAVAILABLE"
-msgstr ""
+msgstr "STAN NIEDOSTĘPNY"
 
 msgid "NO CHEATS FOUND"
-msgstr ""
+msgstr "NIE ZNALEZIONO KODÓW"
 
 msgid "%lu of %lu enabled"
-msgstr ""
+msgstr "%lu z %lu włączonych"
 
 msgid "Y  Choose cheats"
-msgstr ""
+msgstr "Y  Wybierz kody"
 
 msgid "Choose cheats"
-msgstr ""
+msgstr "Wybierz kody"
 
 msgid "%s  +%lu MORE"
-msgstr ""
+msgstr "%s  +%lu WIĘCEJ"
 
 msgid "CLEAN BOOT"
-msgstr ""
+msgstr "CZYSTY ROZRUCH"
 
 msgid "LAUNCH GAME"
-msgstr ""
+msgstr "URUCHOM GRĘ"
 
 msgid "D-PAD  MOVE"
-msgstr ""
+msgstr "D-PAD  RUCH"
 
 msgid "MOVE"
-msgstr ""
+msgstr "RUCH"
 
 msgid "A  SELECT"
-msgstr ""
+msgstr "A  WYBIERZ"
 
 msgid "B  BACK"
-msgstr ""
+msgstr "B  WSTECZ"
 
 msgid "B  LIBRARY"
-msgstr ""
+msgstr "B  BIBLIOTEKA"
 
 msgid "LIBRARY"
-msgstr ""
+msgstr "BIBLIOTEKA"
 
 msgid "X  SETTINGS"
-msgstr ""
+msgstr "X  USTAWIENIA"
 
 msgid "Y  CHEATS"
-msgstr ""
+msgstr "Y  KODY"
 
 msgid "Z  AUTOLOAD ON"
-msgstr ""
+msgstr "Z  AUTOSTART WŁ."
 
 msgid "AUTOLOAD ON"
-msgstr ""
+msgstr "AUTOSTART WŁ."
 
 msgid "Z  AUTOLOAD"
-msgstr ""
+msgstr "Z  AUTOSTART"
 
 msgid "R  VERIFY"
-msgstr ""
+msgstr "R  WERYFIKUJ"
 
 msgid "VERIFY"
-msgstr ""
+msgstr "WERYFIKUJ"
 
 msgid "L+A  CLEAN BOOT"
-msgstr ""
+msgstr "L+A  CZYSTY ROZRUCH"
 
 msgid "Custom settings"
-msgstr ""
+msgstr "Własne ustawienia"
 
 msgid "Game Defaults"
-msgstr ""
+msgstr "Domyślne gry"
 
 msgid "X  Change for this game"
-msgstr ""
+msgstr "X  Zmień dla tej gry"
 
 msgid "Change for this game"
-msgstr ""
+msgstr "Zmień dla tej gry"
 
 msgid "%lu custom"
-msgstr ""
+msgstr "%lu własnych"
 
 msgid "Memory card loading"
-msgstr ""
+msgstr "Wczytywanie karty pamięci"
 
 msgid "Memory card didn't load"
-msgstr ""
+msgstr "Nie udało się wczytać karty pamięci"
 
 msgid "Reading it when it's ready"
-msgstr ""
+msgstr "Odczyt po jej przygotowaniu"
 
 msgid "Its saves weren't read"
-msgstr ""
+msgstr "Nie udało się odczytać zapisów"
 
 msgid "Save scan incomplete"
-msgstr ""
+msgstr "Skan zapisów niekompletny"
 
 msgid "No save copies found"
-msgstr ""
+msgstr "Nie znaleziono kopii zapisów"
 
 msgid "1 save | %lu %s"
-msgstr ""
+msgstr "1 zapis | %lu %s"
 
 msgid "%lu copies | %lu %s"
-msgstr ""
+msgstr "%lu kopii | %lu %s"
 
 msgid "%lu files | %lu %s"
-msgstr ""
+msgstr "%lu plików | %lu %s"
 
 msgid "%lu files, %lu copies | %lu %s"
-msgstr ""
+msgstr "%lu plików, %lu kopii | %lu %s"
 
 msgid "%sUpdated %s%s%s"
-msgstr ""
+msgstr "%sZaktualizowano %s%s%s"
 
 msgid "Partial scan | "
-msgstr ""
+msgstr "Częściowe skanowanie | "
 
 msgid "Partial scan | Update date unavailable"
-msgstr ""
+msgstr "Częściowe skanowanie | Data aktualizacji niedostępna"
 
 msgid "Update date unavailable"
-msgstr ""
+msgstr "Data aktualizacji niedostępna"
 
 msgid "Copy %lu of %lu | %s"
-msgstr ""
+msgstr "Kopia %lu z %lu | %s"
 
 msgid "%s %lu of %lu | %s"
-msgstr ""
+msgstr "%s %lu z %lu | %s"
 
 msgid "In use"
-msgstr ""
+msgstr "W użyciu"
 
 msgid "Loads at launch"
-msgstr ""
+msgstr "Ładuje się przy uruchomieniu"
 
 msgid "%s | Date unavailable%s%s"
-msgstr ""
+msgstr "%s | Data niedostępna%s%s"
 
 msgid "CAN'T BE READ"
-msgstr ""
+msgstr "NIE MOŻNA ODCZYTAĆ"
 
 msgid "PAGE"
-msgstr ""
+msgstr "STRONA"
 
 msgid "PAGES"
-msgstr ""
+msgstr "STRONY"
 
 msgid "REGION FREE"
-msgstr ""
+msgstr "BEZ BLOKAD REGIONU"
 
 msgid "L+A  CONTINUE    B  CANCEL"
-msgstr ""
+msgstr "L+A  KONTYNUUJ    B  ANULUJ"
 
 msgid "CONTINUE"
-msgstr ""
+msgstr "KONTYNUUJ"
 
 msgid "A  CONTINUE"
-msgstr ""
+msgstr "A  KONTYNUUJ"
 
 msgid "SYSTEM"
-msgstr ""
+msgstr "SYSTEM"
 
 msgid "MEMORY CARDS"
-msgstr ""
+msgstr "KARTY PAMIĘCI"
 
 msgid "FILE BROWSER"
-msgstr ""
+msgstr "PRZEGLĄDARKA PLIKÓW"
 
 msgid "A  OPEN"
-msgstr ""
+msgstr "A  OTWÓRZ"
 
 msgid "A  SELECT SOURCE"
-msgstr ""
+msgstr "A  WYBIERZ ŹRÓDŁO"
 
 msgid "SELECT SOURCE"
-msgstr ""
+msgstr "WYBIERZ ŹRÓDŁO"
 
 msgid "A  ENTER"
-msgstr ""
+msgstr "A  WEJDŹ"
 
 msgid "ENTER"
-msgstr ""
+msgstr "WEJDŹ"
 
 msgid "RESTART INDIGO"
-msgstr ""
+msgstr "URUCHOM PONOWNIE INDIGO"
 
 msgid "CHANGE SOURCE"
-msgstr ""
+msgstr "ZMIEN ŹRÓDŁO"
 
 msgid "REFRESH LIBRARY"
-msgstr ""
+msgstr "ODŚWIEŻ BIBLIOTEKĘ"
 
 msgid "RESTART"
-msgstr ""
+msgstr "URUCHOM PONOWNIE"
 
 msgid "Starting game"
-msgstr ""
+msgstr "Uruchamianie gry"
 
 msgid "Saving recent games"
-msgstr ""
+msgstr "Zapisywanie ostatnio uruchomionych gier"
 
 msgid "Setting the video mode"
-msgstr ""
+msgstr "Ustawianie trybu wideo"
 
 msgid "Applying cheats"
-msgstr ""
+msgstr "Stosowanie kodów"
 
 msgid "Checking game"
-msgstr ""
+msgstr "Sprawdzanie gry"
 
 msgid "Preparing game files"
-msgstr ""
+msgstr "Przygotowywanie plików gry"
 
 msgid "Setting up audio streaming"
-msgstr ""
+msgstr "Konfigurowanie strumieniowania audio"
 
 msgid "Loading game"
-msgstr ""
+msgstr "Wczytywanie gry"
 
 msgid "Saving recent list"
-msgstr ""
+msgstr "Zapisywanie listy ostatnich"
 
 msgid "Checking Game"
-msgstr ""
+msgstr "Sprawdzanie gry"
 
 msgid "Loading DOL"
-msgstr ""
+msgstr "Wczytywanie DOL"
 
 msgid "Loading BS2"
-msgstr ""
+msgstr "Wczytywanie BS2"
 
 msgid "One moment, setting up audio streaming"
-msgstr ""
+msgstr "Chwila, trwa konfiguracja strumieniowania audio"
 
 msgid "Starting app"
-msgstr ""
+msgstr "Uruchamianie aplikacji"
 
 msgid "Loading app"
-msgstr ""
+msgstr "Wczytywanie aplikacji"
 
 msgid "NOTHING HERE YET"
-msgstr ""
+msgstr "JESZCZE NIC TU NIE MA"
 
 msgid "WORKING"
-msgstr ""
+msgstr "PRACA W TOKU"
 
 msgid "NEEDS ATTENTION"
-msgstr ""
+msgstr "WYMAGA UWAGI"
 
 msgid "INFORMATION"
-msgstr ""
+msgstr "INFORMACJE"
 
 msgid "This game doesn't let its save move"
-msgstr ""
+msgstr "Ta gra nie pozwala przenieść zapisu"
 
 msgid "No memory card in %s"
-msgstr ""
+msgstr "Brak karty pamięci w %s"
 
 msgid "%s can't be written"
-msgstr ""
+msgstr "Nie można zapisać na %s"
 
 msgid "%s already has this save"
-msgstr ""
+msgstr "%s ma już ten zapis"
 
 msgid "%s has %u saves"
-msgstr ""
+msgstr "%s ma %u zapisów"
 
 msgid "%s has %d free block; this needs %u"
-msgstr ""
+msgstr "%s ma %d wolny blok; wymagane jest %u"
 
 msgid "%s has %d free blocks; this needs %u"
-msgstr ""
+msgstr "%s ma %d wolnych bloków; wymagane jest %u"
 
 msgid "Unavailable"
-msgstr ""
+msgstr "Niedostępne"
 
 msgid "None stored"
-msgstr ""
+msgstr "Nie zapisano"
 
 msgid "Paused: UI Motion Off"
-msgstr ""
+msgstr "Wstrzymano: ruch interfejsu wyłączony"
 
 msgid "Animated"
-msgstr ""
+msgstr "Animowany"
 
 msgid "Static"
-msgstr ""
+msgstr "Statyczny"
 
 msgid "Card image ready"
-msgstr ""
+msgstr "Obraz karty gotowy"
 
 msgid "This card image has not been formatted"
-msgstr ""
+msgstr "Ten obraz karty nie został sformatowany"
 
 msgid "This is not a supported card image"
-msgstr ""
+msgstr "To nie jest obsługiwany obraz karty"
 
 msgid "This card image's header is invalid"
-msgstr ""
+msgstr "Nagłówek obrazu karty jest nieprawidłowy"
 
 msgid "This card image's directory or block map is invalid"
-msgstr ""
+msgstr "Katalog lub mapa bloków obrazu karty jest nieprawidłowa"
 
 msgid "This card image's saves do not match its block map"
-msgstr ""
+msgstr "Zapisy na obrazie karty nie pasują do mapy bloków"
 
 msgid "This card image could not be read"
-msgstr ""
+msgstr "Nie udało się odczytać obrazu karty"
 
 msgid "The card image already has this save"
-msgstr ""
+msgstr "Ten obraz karty zawiera już ten zapis"
 
 msgid "The card image has 127 saves"
-msgstr ""
+msgstr "Obraz karty zawiera 127 zapisów"
 
 msgid "The card image has too few free blocks"
-msgstr ""
+msgstr "Na obrazie karty jest za mało wolnych bloków"
 
 msgid "The save is no longer on the card image"
-msgstr ""
+msgstr "Tego zapisu nie ma już na obrazie karty"
 
 msgid "Card images on this device can't be changed"
-msgstr ""
+msgstr "Obrazów kart na tym urządzeniu nie można zmieniać"
 
 msgid "The card image couldn't be written"
-msgstr ""
+msgstr "Nie udało się zapisać obrazu karty"
 
 msgid "The card image didn't read back the same"
-msgstr ""
+msgstr "Zapis na obrazie karty różni się od oryginału"
 
 msgid "This card image could not be opened"
-msgstr ""
+msgstr "Nie udało się otworzyć obrazu karty"
 
 msgid "Quick"
-msgstr ""
+msgstr "Szybkie"
 
 msgid "Quick Settings"
-msgstr ""
+msgstr "Szybkie ustawienia"
 
 msgid "What you change between games."
-msgstr ""
+msgstr "Opcje zmieniane między grami."
 
 msgid "Defaults"
-msgstr ""
+msgstr "Domyślne"
 
 msgid "What every game starts with, unless it has its own."
-msgstr ""
+msgstr "Ustawienia używane przez każdą grę, jeśli nie ma własnych."
 
 msgid "Setup"
-msgstr ""
+msgstr "Konfiguracja"
 
 msgid "Set once. Press A to open a section."
-msgstr ""
+msgstr "Skonfiguruj raz. Naciśnij A, aby otworzyć sekcję."
 
 msgid "Display"
-msgstr ""
+msgstr "Obraz"
 
 msgid "Video mode, cable, and TV."
-msgstr ""
+msgstr "Tryb wideo, przewód i telewizor."
 
 msgid "Console"
-msgstr ""
+msgstr "Konsola"
 
 msgid "Colors, cube icons, sound, language, and system."
-msgstr ""
+msgstr "Kolory, ikony sześcianu, dźwięk, język i system."
 
 msgid "Storage"
-msgstr ""
+msgstr "Pamięć"
 
 msgid "Settings device, SD cards, and the disc drive."
-msgstr ""
+msgstr "Urządzenie ustawień, karty SD i napęd płyt."
 
 msgid "Network"
-msgstr ""
+msgstr "Sieć"
 
 msgid "Adapter, file servers, and RetroTINK-4K."
-msgstr ""
+msgstr "Adapter, serwery plików i RetroTINK-4K."
 
 msgid "Library"
-msgstr ""
+msgstr "Biblioteka"
 
 msgid "Layout and folders, the recent list, and files."
-msgstr ""
+msgstr "Układ i foldery, lista ostatnich oraz pliki."
 
 msgid "Developer"
-msgstr ""
+msgstr "Deweloper"
 
 msgid "USB Gecko, memory, and debugging."
-msgstr ""
+msgstr "USB Gecko, pamięć i debugowanie."
 
 msgid "Game Settings"
-msgstr ""
+msgstr "Ustawienia gry"
 
 msgid "Saved for this game only."
-msgstr ""
+msgstr "Zapisywane tylko dla tej gry."
 
 msgid "Settings are saved in swiss/settings/global.ini."
-msgstr ""
+msgstr "Ustawienia są zapisywane w swiss/settings/global.ini."
 
 msgid "No swiss/settings/global.ini yet: using defaults."
-msgstr ""
+msgstr "Brak pliku swiss/settings/global.ini: używane są wartości domyślne."
 
 msgid "No device to save settings to."
-msgstr ""
+msgstr "Brak urządzenia do zapisania ustawień."
 
 msgid "OVERVIEW"
-msgstr ""
+msgstr "PRZEGLĄD"
 
 msgid "Live console, source, output, and build summary."
 msgstr ""
