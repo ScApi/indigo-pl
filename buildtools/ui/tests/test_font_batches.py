@@ -116,7 +116,7 @@ DRIVER = r'''
 int main(void) {
     char longText[600];memset(longText,'m',599);longText[599]=0;
     const char *texts[]={NULL,"","hello world","aaaBBBcccDDD","a\nnot drawn",
-        "\xE9\x81" "aaBbb",longText,"\\xC4\\x85\\xC5\\x82\\xC5\\x9B"};
+        "\xE9\x81" "aaBbb",longText,"\xC4\x85\xC5\x82\xC5\x9B"};
     unsigned totalBefore=0,totalAfter=0;
     for(unsigned text=0;text<sizeof(texts)/sizeof(texts[0]);text++)
     for(int align=0;align<3;align++)for(int medium=0;medium<2;medium++)
