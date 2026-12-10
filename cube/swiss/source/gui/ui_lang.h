@@ -28,6 +28,7 @@
 enum {
 	UI_LANG_ENGLISH,
 	UI_LANG_UKRAINIAN,
+	UI_LANG_POLISH,
 	UI_LANG_MAX
 };
 
@@ -89,13 +90,28 @@ const char *UILang_Text(const char *english) __attribute__((format_arg(1)));
 /* The character helpers are inline: a module that only cuts text on whole
  * characters needs this header, not ui_lang.c. */
 
+/* Polish letters in ui_font_polish.inc: ą ć ę ł ń ó ś ź ż and capitals. */
+static inline bool UILang_PolishLetter(unsigned code)
+{
+	return code == 0x104u || code == 0x105u || code == 0x106u || code == 0x107u ||
+		code == 0x118u || code == 0x119u || code == 0x141u || code == 0x142u ||
+		code == 0x143u || code == 0x144u || code == 0xd3u || code == 0xf3u ||
+		code == 0x15au || code == 0x15bu || code == 0x179u || code == 0x17au ||
+		code == 0x17bu || code == 0x17cu;
+}
+
 /* The Cyrillic sheet's letters (ui_font_cyrillic.inc): А..я, Є, І, Ї, є, і,
  * ї, Ґ and ґ. */
 static inline bool UILang_SheetLetter(unsigned code)
 {
-	return (code >= 0x410u && code <= 0x44fu) || code == 0x404u || code == 0x406u ||
-		code == 0x407u || code == 0x454u || code == 0x456u || code == 0x457u ||
-		code == 0x490u || code == 0x491u;
+	return UILang_PolishLetter(code) || (code >= 0x410u && code <= 0x44fu) ||
+		code == 0x404u || code == 0x406u || code == 0x407u || code == 0x454u ||
+		code == 0x456u || code == 0x457u || code == 0x490u || code == 0x491u;
+}
+
+static inline bool UILang_SheetLead(unsigned byte)
+{
+	return (byte >= 0xc3u && byte <= 0xc5u) || (byte >= 0xd0u && byte <= 0xd2u);
 }
 
 /* The first character of text: its Unicode code point, and how many bytes
@@ -107,7 +123,7 @@ static inline unsigned UILang_Character(const char *text, int *bytes)
 {
 	const uint8_t *c = (const uint8_t *)text;
 
-	if(c[0] >= 0xd0u && c[0] <= 0xd2u && (c[1] & 0xc0u) == 0x80u) {
+	if(UILang_SheetLead(c[0]) && (c[1] & 0xc0u) == 0x80u) {
 		unsigned code = ((c[0] & 0x1fu) << 6) | (c[1] & 0x3fu);
 
 		if(UILang_SheetLetter(code)) {
