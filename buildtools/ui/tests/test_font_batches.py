@@ -82,29 +82,56 @@ static void GX_TexCoord2s16(int s,int t) {
 
 LANG_STUBS = r'''
 static const char *UILang_Text(const char *english) {return english;}
+static bool UILang_PolishLetter(unsigned code) {
+    return code==0x105 || code==0x142 || code==0x15b;
+}
+static bool UILang_SheetLead(unsigned byte) {
+    return (byte>=0xc3 && byte<=0xc5) || (byte>=0xd0 && byte<=0xd2);
+}
 static unsigned UILang_Character(const char *text,int *bytes) {
-    *bytes=text[0]?1:0;return (unsigned char)text[0];
+    unsigned char a=(unsigned char)text[0], b=(unsigned char)text[1];
+    if(UILang_SheetLead(a) && (b&0xc0)==0x80) {
+        unsigned code=((a&0x1f)<<6)|(b&0x3f);
+        if(UILang_PolishLetter(code)) {*bytes=2;return code;}
+    }
+    *bytes=a?1:0;return a;
 }
 static bool cyrillicReady;
+static bool polishReady=true;
 #define UI_FONT_CYRILLIC_GLYPHS 1
 #define UI_FONT_CYRILLIC_COLUMNS 1
 #define UI_FONT_CYRILLIC_CELL 24
 static const unsigned short uiFontCyrillicCodes[1]={0x410};
 static const u8 uiFontCyrillicWidths[1]={10};
 static u8 uiFontCyrillicSheet[1];
+#define UI_FONT_POLISH_GLYPHS 3
+#define UI_FONT_POLISH_COLUMNS 21
+#define UI_FONT_POLISH_CELL 24
+static const unsigned short uiFontPolishCodes[3]={0x105,0x142,0x15b};
+static const u8 uiFontPolishWidths[3]={10,11,10};
+static u8 uiFontPolishSheet[1];
 '''
 
 DRIVER = r'''
 int main(void) {
     char longText[600];memset(longText,'m',599);longText[599]=0;
     const char *texts[]={NULL,"","hello world","aaaBBBcccDDD","a\nnot drawn",
-        "\xE9\x81" "aaBbb",longText};
+        "\xE9\x81" "aaBbb",longText,"\\xC4\\x85\\xC5\\x82\\xC5\\x9B"};
     unsigned totalBefore=0,totalAfter=0;
     for(unsigned text=0;text<sizeof(texts)/sizeof(texts[0]);text++)
     for(int align=0;align<3;align++)for(int medium=0;medium<2;medium++)
     for(int alpha=0;alpha<3;alpha++) {
         GXColor color={103,56,233,(u8)(alpha==2?255:alpha*123)};
         memset(counts,0,sizeof(counts));memset(begins,0,sizeof(begins));
+        if(text==7) {
+            which=1;
+            drawStringWeighted(113,71,texts[text],0.5f+align*0.25f,align,color,medium);
+            assert(counts[1] == 12u*(medium?2u:1u));
+            assert(begins[1] == (unsigned)(medium?2u:1u));
+            assert(fontTexObj.data == uiFontPolishSheet);
+            totalAfter += begins[1];
+            continue;
+        }
         which=0;reference(113,71,texts[text],0.5f+align*0.25f,align,color,medium);
         which=1;drawStringWeighted(113,71,texts[text],0.5f+align*0.25f,align,color,medium);
         assert(counts[0]==counts[1]);
@@ -145,12 +172,15 @@ def check_immutable_textures(path, command):
 typedef float Mtx[3][4];
 typedef float Mtx44[4][4];
 typedef struct {unsigned char r,g,b,a;} GXColor;
-static bool fontReady, cyrillicReady;
+static bool fontReady, cyrillicReady, polishReady;
 static struct {int sheet_format,sheet_width,cell_height;} fontStorage={0,512,24}, *font=&fontStorage;
 #define GX_TF_I4 0
 #define UI_FONT_CYRILLIC_SHEET_WIDTH 512
 #define UI_FONT_CYRILLIC_CELL 24
 static unsigned char uiFontCyrillicSheet[32];
+#define UI_FONT_POLISH_SHEET_WIDTH 512
+#define UI_FONT_POLISH_CELL 24
+static unsigned char uiFontPolishSheet[32];
 #define DCFlushRange(...) ((void)0)
 static unsigned invalidations, loads, rects;
 static void note(const char *name) {
