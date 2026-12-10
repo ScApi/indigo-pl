@@ -1,0 +1,3686 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: pl\nPlural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgid "No apps in /apps on this device"
+msgstr ""
+
+msgid "EMULATORS"
+msgstr ""
+
+msgid "No emulators in /emulators on this device"
+msgstr ""
+
+msgid "This app couldn't start"
+msgstr ""
+
+msgid "D-PAD  SELECT    A  OPEN    B  BACK"
+msgstr ""
+
+msgid "SELECT"
+msgstr ""
+
+msgid "OPEN"
+msgstr ""
+
+msgid "BACK"
+msgstr ""
+
+msgid "\213  \233  CHOOSE    A  SELECT    B  CANCEL"
+msgstr ""
+
+msgid "CHOOSE"
+msgstr ""
+
+msgid "CANCEL"
+msgstr ""
+
+msgid "RELOADS INDIGO AND ENDS THIS SESSION"
+msgstr ""
+
+msgid "Game Disc"
+msgstr ""
+
+msgid "Loading\205"
+msgstr ""
+
+msgid "B  Stop"
+msgstr ""
+
+msgid "Stop"
+msgstr ""
+
+msgid "Elapsed: %02i:%02i:%02i"
+msgstr ""
+
+msgid "Remain: %02i:%02i:%02i"
+msgstr ""
+
+msgid "SAVE DETAILS"
+msgstr ""
+
+msgid "Estimated size"
+msgstr ""
+
+msgid "Blocks"
+msgstr ""
+
+msgid "KiB"
+msgstr ""
+
+msgid "Source"
+msgstr ""
+
+msgid "Last updated"
+msgstr ""
+
+msgid "Save icon"
+msgstr ""
+
+msgid "A  Actions"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "B  Back"
+msgstr ""
+
+msgid "Back"
+msgstr ""
+
+msgid "RETURN"
+msgstr ""
+
+msgid "GAME DISC"
+msgstr ""
+
+msgid "GAME LIBRARY"
+msgstr ""
+
+msgid "FOLDER"
+msgstr ""
+
+msgid "APP"
+msgstr ""
+
+msgid "LAUNCHING"
+msgstr ""
+
+msgid "GAME DETAIL"
+msgstr ""
+
+msgid "LAST PLAYED"
+msgstr ""
+
+msgid "« SAVES »"
+msgstr ""
+
+msgid "SAVES"
+msgstr ""
+
+msgid "MANUAL"
+msgstr ""
+
+msgid "A  Read the manual"
+msgstr ""
+
+msgid "Read the manual"
+msgstr ""
+
+msgid "SETTINGS"
+msgstr ""
+
+msgid "CHEATS"
+msgstr ""
+
+msgid "STARTING GAME..."
+msgstr ""
+
+msgid "SHORTCUTS"
+msgstr ""
+
+msgid "APPS"
+msgstr ""
+
+msgid "D-PAD  BROWSE   A  START   B  HOME"
+msgstr ""
+
+msgid "BROWSE"
+msgstr ""
+
+msgid "HOME"
+msgstr ""
+
+msgid "D-PAD  BROWSE   A  OPEN   B  BACK"
+msgstr ""
+
+msgid "D-PAD  BROWSE   A  OPEN   X  BACK   B  HOME"
+msgstr ""
+
+msgid "D-PAD  BROWSE   A  OPEN   Y  SETTINGS   B  BACK"
+msgstr ""
+
+msgid "D-PAD  BROWSE   A  OPEN   Y  SETTINGS   X  BACK   B  HOME"
+msgstr ""
+
+msgid "RESTART INDIGO?"
+msgstr ""
+
+msgid "DESTINATION"
+msgstr ""
+
+msgid "SOURCE"
+msgstr ""
+
+msgid "SLOT A"
+msgstr ""
+
+msgid "SLOT B"
+msgstr ""
+
+msgid "SERIAL PORT 1"
+msgstr ""
+
+msgid "SERIAL PORT 2"
+msgstr ""
+
+msgid "HI-SPEED PORT"
+msgstr ""
+
+msgid "DISC DRIVE"
+msgstr ""
+
+msgid "CONSOLE"
+msgstr ""
+
+msgid "FILES"
+msgstr ""
+
+msgid "BOOT + STREAM"
+msgstr ""
+
+msgid "BOOT"
+msgstr ""
+
+msgid "DETECTED"
+msgstr ""
+
+msgid "NOT DETECTED"
+msgstr ""
+
+msgid "  ·  CURRENT"
+msgstr ""
+
+msgid "  ·  SETTINGS"
+msgstr ""
+
+msgid "STICK / D-PAD  SPEED   A  DONE   B  BACK"
+msgstr ""
+
+msgid "SPEED"
+msgstr ""
+
+msgid "DONE"
+msgstr ""
+
+msgid "%sA  %s%s%s   Z  %s   B  BACK"
+msgstr ""
+
+msgid "%s"
+msgstr ""
+
+msgid "STICK / D-PAD  CHANGE   "
+msgstr ""
+
+msgid "CHANGE"
+msgstr ""
+
+msgid "TRY"
+msgstr ""
+
+msgid "   Y  INFO"
+msgstr ""
+
+msgid "INFO"
+msgstr ""
+
+msgid "ALL"
+msgstr ""
+
+msgid "STICK / D-PAD  TURN    "
+msgstr ""
+
+msgid "TURN"
+msgstr ""
+
+msgid "    START  RECENT"
+msgstr ""
+
+msgid "RECENT"
+msgstr ""
+
+msgid "    Y  SETTINGS"
+msgstr ""
+
+msgid "SOURCE   %s"
+msgstr ""
+
+msgid "SOURCE   NO SOURCE"
+msgstr ""
+
+msgid "%s Parameters:"
+msgstr ""
+
+msgid "Default values will be used by the DOL being loaded if a"
+msgstr ""
+
+msgid "parameter is not enabled. Please check the documentation"
+msgstr ""
+
+msgid "for this DOL if you are unsure of the default values."
+msgstr ""
+
+msgid "A  Toggle Param    START  Load the DOL"
+msgstr ""
+
+msgid "Toggle Param"
+msgstr ""
+
+msgid "Load the DOL"
+msgstr ""
+
+msgid "Game"
+msgstr ""
+
+msgid "%d enabled"
+msgstr ""
+
+msgid "Cheat memory   %d of %d bytes"
+msgstr ""
+
+msgid "Unnamed cheat"
+msgstr ""
+
+msgid "No cheat selected"
+msgstr ""
+
+msgid "ON"
+msgstr ""
+
+msgid "OFF"
+msgstr ""
+
+msgid "ADVANCED"
+msgstr ""
+
+msgid "Selected cheat"
+msgstr ""
+
+msgid "WiiRD Debug"
+msgstr ""
+
+msgid "For compatible debugging tools."
+msgstr ""
+
+msgid "ENABLED ONLY"
+msgstr ""
+
+msgid "ALL CHEATS"
+msgstr ""
+
+msgid "No cheats enabled"
+msgstr ""
+
+msgid "No cheats available"
+msgstr ""
+
+msgid "X  Browse all cheats"
+msgstr ""
+
+msgid "Browse all cheats"
+msgstr ""
+
+msgid "B  Return to your game"
+msgstr ""
+
+msgid "Return to your game"
+msgstr ""
+
+msgid "A  Toggle debug"
+msgstr ""
+
+msgid "Toggle debug"
+msgstr ""
+
+msgid "A  Toggle"
+msgstr ""
+
+msgid "Toggle"
+msgstr ""
+
+msgid "B  Done"
+msgstr ""
+
+msgid "Done"
+msgstr ""
+
+msgid "X  Show all"
+msgstr ""
+
+msgid "Show all"
+msgstr ""
+
+msgid "X  Enabled only"
+msgstr ""
+
+msgid "Enabled only"
+msgstr ""
+
+msgid "Z  Advanced"
+msgstr ""
+
+msgid "Advanced"
+msgstr ""
+
+msgid "Turn off a cheat to make room for debugging."
+msgstr ""
+
+msgid "Not enough room. Turn off another cheat first."
+msgstr ""
+
+msgid "CUSTOM"
+msgstr ""
+
+msgid "CURRENT"
+msgstr ""
+
+msgid "B  Close"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "FULL PATH"
+msgstr ""
+
+msgid "%u-%u of %u"
+msgstr ""
+
+msgid "UP/DOWN  Scroll path"
+msgstr ""
+
+msgid "COLOR"
+msgstr ""
+
+msgid "Left/Right previews a color; Default keeps the original folder cube."
+msgstr ""
+
+msgid "LEFT/RIGHT  Color   Y  Reset   A  Save   B  Cancel"
+msgstr ""
+
+msgid "Reset"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Open "
+msgstr ""
+
+msgid "AUTOLOAD"
+msgstr ""
+
+msgid "Reading\205"
+msgstr ""
+
+msgid "UPPERCASE"
+msgstr ""
+
+msgid "%s - Please enter a value"
+msgstr ""
+
+msgid "L/R  Cursor    START  Accept    B  Discard"
+msgstr ""
+
+msgid "Cursor"
+msgstr ""
+
+msgid "Accept"
+msgstr ""
+
+msgid "Discard"
+msgstr ""
+
+msgid "X  Change to [%s], current mode is [%s]"
+msgstr ""
+
+msgid "Change to [%s], current mode is [%s]"
+msgstr ""
+
+msgid "Space"
+msgstr ""
+
+msgid "Y  Back"
+msgstr ""
+
+msgid "UNAVAILABLE"
+msgstr ""
+
+msgid "Unknown (0x%08X)"
+msgstr ""
+
+msgid "NOT CONNECTED"
+msgstr ""
+
+msgid "TARUKONGA CONTROLLER"
+msgstr ""
+
+msgid "%.*s (%s MODE)"
+msgstr ""
+
+msgid "PRODUCTION"
+msgstr ""
+
+msgid "DEVELOPMENT"
+msgstr ""
+
+msgid "DUMMY IPL"
+msgstr ""
+
+msgid "UNKNOWN (0x%08X)"
+msgstr ""
+
+msgid "LOCAL TIME"
+msgstr ""
+
+msgid "CPU THERMAL / MINUTE SAMPLE"
+msgstr ""
+
+msgid "CALIBRATION"
+msgstr ""
+
+msgid "ADJUST IN SETUP / CONSOLE"
+msgstr ""
+
+msgid "ACTIVE SESSION"
+msgstr ""
+
+msgid "NONE"
+msgstr ""
+
+msgid "SOURCE STATUS"
+msgstr ""
+
+msgid "VIDEO"
+msgstr ""
+
+msgid "REGION"
+msgstr ""
+
+msgid "BUILD"
+msgstr ""
+
+msgid "MODEL"
+msgstr ""
+
+msgid "IPL VERSION"
+msgstr ""
+
+msgid "SYSTEM-ON-CHIP"
+msgstr ""
+
+msgid "EXTERNAL PORTS"
+msgstr ""
+
+msgid "SLOT-A"
+msgstr ""
+
+msgid "SLOT-B"
+msgstr ""
+
+msgid "DVD INTERFACE"
+msgstr ""
+
+msgid "HIGH SPEED PORT"
+msgstr ""
+
+msgid "LIVE SNAPSHOT"
+msgstr ""
+
+msgid "SLOT-A HOTPLUG"
+msgstr ""
+
+msgid "SLOT-B HOTPLUG"
+msgstr ""
+
+msgid "CURRENT SOURCE"
+msgstr ""
+
+msgid "CONFIGURATION"
+msgstr ""
+
+msgid "REOPEN PAGE TO REFRESH"
+msgstr ""
+
+msgid "CONTROLLERS"
+msgstr ""
+
+msgid "SOCKET 1"
+msgstr ""
+
+msgid "SOCKET 2"
+msgstr ""
+
+msgid "SOCKET 3"
+msgstr ""
+
+msgid "SOCKET 4"
+msgstr ""
+
+msgid "VIDEO & REGION"
+msgstr ""
+
+msgid "VIDEO MODE"
+msgstr ""
+
+msgid "PROGRESSIVE"
+msgstr ""
+
+msgid "ENABLED"
+msgstr ""
+
+msgid "FORCED"
+msgstr ""
+
+msgid "DISABLED"
+msgstr ""
+
+msgid "AUDIO"
+msgstr ""
+
+msgid "STEREO"
+msgstr ""
+
+msgid "MONO"
+msgstr ""
+
+msgid "LANGUAGE"
+msgstr ""
+
+msgid "COMMIT %s  /  REVISION %s"
+msgstr ""
+
+msgid "BUILT WITH %s"
+msgstr ""
+
+msgid "BY EMU_KIDID & EXTREMS, 2026"
+msgstr ""
+
+msgid "INDIGO - UNOFFICIAL SWISS FORK"
+msgstr ""
+
+msgid "SOURCE / UPDATES"
+msgstr ""
+
+msgid "CURRENT PATREON SUPPORTERS"
+msgstr ""
+
+msgid "HISTORICAL PATREON SUPPORTERS"
+msgstr ""
+
+msgid "LIBRARY DESIGNS"
+msgstr ""
+
+msgid "GAMEPLAY SPOTLIGHT BY MVIZENSK"
+msgstr ""
+
+msgid "JEWEL CASE BY PORTLANDHODL, AFTER CD CASE BY ANN NGUYEN"
+msgstr ""
+
+msgid "EXTRA GREETZ: FIX94, MEGALOMANIAC, SEPP256, NOVENARY"
+msgstr ""
+
+msgid "AND A BIG THANKS TO YOU, FOR USING SWISS!"
+msgstr ""
+
+msgid "SYSTEM INFORMATION"
+msgstr ""
+
+msgid "%d OF %d"
+msgstr ""
+
+msgid "STICK / D-PAD  SCROLL   \213 \233  PAGE   L/R  FIRST, LAST   Y  WHOLE PAGE   B  BACK"
+msgstr ""
+
+msgid "SCROLL"
+msgstr ""
+
+msgid "FIRST, LAST"
+msgstr ""
+
+msgid "WHOLE PAGE"
+msgstr ""
+
+msgid "\213 \233  PAGE   L/R  FIRST, LAST   Y  FULL WIDTH   B  BACK"
+msgstr ""
+
+msgid "FULL WIDTH"
+msgstr ""
+
+msgid "This game's manual isn't on the card any more.\nPress A to continue."
+msgstr ""
+
+msgid "This game's manual can't be read.\nConvert it again.\nPress A to continue."
+msgstr ""
+
+msgid "Not enough memory to open the manual.\nPress A to continue."
+msgstr ""
+
+msgid "PAGE %u / %u"
+msgstr ""
+
+msgid "Page %u can't be read."
+msgstr ""
+
+msgid "Reading page %u\205"
+msgstr ""
+
+msgid "Slot B"
+msgstr ""
+
+msgid "Slot A"
+msgstr ""
+
+msgid "Unnamed save"
+msgstr ""
+
+msgid "%u saves. %s"
+msgstr ""
+
+msgid "Card image."
+msgstr ""
+
+msgid "Read-only card image."
+msgstr ""
+
+msgid "This card image has no saves."
+msgstr ""
+
+msgid "Card image. Contents unavailable."
+msgstr ""
+
+msgid "Color is saved in Indigo settings, not in the card image."
+msgstr ""
+
+msgid "This folder's contents could not be read."
+msgstr ""
+
+msgid "%u save files, %u card images, %u folders%s"
+msgstr ""
+
+msgid " (preview limit)"
+msgstr ""
+
+msgid "Open a card image to browse its saves."
+msgstr ""
+
+msgid "No save files in this folder."
+msgstr ""
+
+msgid "%s holds the %s"
+msgstr ""
+
+msgid "It's in use, so Memory Cards leaves it alone."
+msgstr ""
+
+msgid "Nothing is inserted in %s."
+msgstr ""
+
+msgid "Choose storage above to browse virtual cards."
+msgstr ""
+
+msgid "%s holds something else"
+msgstr ""
+
+msgid "It isn't a Memory Card."
+msgstr ""
+
+msgid "The Memory Card in %s can't be read"
+msgstr ""
+
+msgid "It may need checking on the console's own screen."
+msgstr ""
+
+msgid "No device for settings and saves"
+msgstr ""
+
+msgid "Choose one in Settings, Storage."
+msgstr ""
+
+msgid "This folder can't be read"
+msgstr ""
+
+msgid "No folders in here"
+msgstr ""
+
+msgid "No saves in this folder"
+msgstr ""
+
+msgid "B  Back to the SD folder"
+msgstr ""
+
+msgid "Back to the SD folder"
+msgstr ""
+
+msgid "Not enough memory to list saves"
+msgstr ""
+
+msgid "Folder"
+msgstr ""
+
+msgid "A  Open virtual memory card"
+msgstr ""
+
+msgid "Open virtual memory card"
+msgstr ""
+
+msgid "Read-only card image. Copy exports a .gci save."
+msgstr ""
+
+msgid "%c  Choose storage"
+msgstr ""
+
+msgid "Accessing. Do not touch the Memory Card or the POWER Button."
+msgstr ""
+
+msgid "B  Cancel"
+msgstr ""
+
+msgid "B  Cancel   A  Confirm"
+msgstr ""
+
+msgid "Confirm"
+msgstr ""
+
+msgid "STICK / D-PAD  Select   B  %s   A  %s"
+msgstr ""
+
+msgid "Select"
+msgstr ""
+
+msgid "Up"
+msgstr ""
+
+msgid "Finish"
+msgstr ""
+
+msgid "Open"
+msgstr ""
+
+msgid "Y  Folder"
+msgstr ""
+
+msgid "L  Left storage   R  Right storage"
+msgstr ""
+
+msgid "Left storage"
+msgstr ""
+
+msgid "Right storage"
+msgstr ""
+
+msgid "Could not save. Check the Configuration Device or the 32-folder limit."
+msgstr ""
+
+msgid "not enough free blocks"
+msgstr ""
+
+msgid "no room for another save"
+msgstr ""
+
+msgid "it already has this save"
+msgstr ""
+
+msgid "the card was taken out"
+msgstr ""
+
+msgid "the card didn't take it"
+msgstr ""
+
+msgid "This save's game or maker code can't be written."
+msgstr ""
+
+msgid "%s has no memory card."
+msgstr ""
+
+msgid "The card in %s changed, so nothing was written."
+msgstr ""
+
+msgid "The memory card in %s can't be read."
+msgstr ""
+
+msgid "%s already has this save."
+msgstr ""
+
+msgid "%s has no room for another save."
+msgstr ""
+
+msgid "%s has %d free block; this needs %u."
+msgstr ""
+
+msgid "%s has %d free blocks; this needs %u."
+msgstr ""
+
+msgid "the card changed meanwhile"
+msgstr ""
+
+msgid "The card in %s changed while the save was written."
+msgstr ""
+
+msgid "The copy on %s didn't read back the same."
+msgstr ""
+
+msgid "That folder has 99 copies of this save."
+msgstr ""
+
+msgid "The SD card didn't take the save."
+msgstr ""
+
+msgid "The copy didn't read back the same."
+msgstr ""
+
+msgid "The card in %s changed, so nothing was replaced."
+msgstr ""
+
+msgid "%s's own copy couldn't be read again."
+msgstr ""
+
+msgid "%s's own copy couldn't be replaced."
+msgstr ""
+
+msgid "%s\n%s's own copy went back."
+msgstr ""
+
+msgid "%s\n%s's own copy is in the Save Folder."
+msgstr ""
+
+msgid "There's no save to put on a card."
+msgstr ""
+
+msgid "There's no SD card to keep the card's own copy on."
+msgstr ""
+
+msgid "The chosen save couldn't be read."
+msgstr ""
+
+msgid "%s's own copy couldn't be read."
+msgstr ""
+
+msgid "This game doesn't let its save move.\nCopy it instead.\nPress A to continue."
+msgstr ""
+
+msgid "The save couldn't be read."
+msgstr ""
+
+msgid "This file isn't a GameCube save."
+msgstr ""
+
+msgid "Finished %s."
+msgstr ""
+
+msgid "moving"
+msgstr ""
+
+msgid "copying"
+msgstr ""
+
+msgid "Finished %s to %s."
+msgstr ""
+
+msgid "Copied, but the original couldn't be removed.\nPress A to continue."
+msgstr ""
+
+msgid "%s\nNothing was %s.\nPress A to continue."
+msgstr ""
+
+msgid "moved"
+msgstr ""
+
+msgid "changed"
+msgstr ""
+
+msgid "Up to %s"
+msgstr ""
+
+msgid "Choose a Folder"
+msgstr ""
+
+msgid "%sX  Choose this folder"
+msgstr ""
+
+msgid "A  Open   "
+msgstr ""
+
+msgid "There's no device for settings and saves.\nPress A to continue."
+msgstr ""
+
+msgid "The card image"
+msgstr ""
+
+msgid "The SD card"
+msgstr ""
+
+msgid "Card image"
+msgstr ""
+
+msgid "Read-only card image"
+msgstr ""
+
+msgid "SD save"
+msgstr ""
+
+msgid "Unable to read metadata"
+msgstr ""
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Preview unavailable"
+msgstr ""
+
+msgid "Save details couldn't be opened.\nPress A to continue."
+msgstr ""
+
+msgid "Move"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Erase"
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "This folder lists 256 already; the save may not show"
+msgstr ""
+
+msgid "Another folder\205"
+msgstr ""
+
+msgid "This card image is read-only here. Use Copy to export a save."
+msgstr ""
+
+msgid "This card image is read-only here. Saves cannot be erased."
+msgstr ""
+
+msgid "Erase this save?"
+msgstr ""
+
+msgid "The data was erased."
+msgstr ""
+
+msgid "The save couldn't be deleted.\nPress A to continue."
+msgstr ""
+
+msgid "%s to %s?"
+msgstr ""
+
+msgid "%s to the card image?"
+msgstr ""
+
+msgid "Move to"
+msgstr ""
+
+msgid "Copy to"
+msgstr ""
+
+msgid "%s to the SD card?"
+msgstr ""
+
+msgid "SD card"
+msgstr ""
+
+msgid "This slot is displayed in the other column."
+msgstr ""
+
+msgid "Choose a device for settings and saves in Settings, Storage."
+msgstr ""
+
+msgid "Serial Port 2"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "Auto"
+msgstr ""
+
+msgid "On"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "Slot A&B"
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "Region Switch"
+msgstr ""
+
+msgid "English"
+msgstr ""
+
+msgid "German"
+msgstr ""
+
+msgid "French"
+msgstr ""
+
+msgid "Spanish"
+msgstr ""
+
+msgid "Italian"
+msgstr ""
+
+msgid "Dutch"
+msgstr ""
+
+msgid "Japanese"
+msgstr ""
+
+msgid "English (US)"
+msgstr ""
+
+msgid "Default"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Reboot"
+msgstr ""
+
+msgid "Standard"
+msgstr ""
+
+msgid "Fullwidth"
+msgstr ""
+
+msgid "Carousel"
+msgstr ""
+
+msgid "Sound 1"
+msgstr ""
+
+msgid "Sound 2"
+msgstr ""
+
+msgid "Lazy"
+msgstr ""
+
+msgid "Indigo"
+msgstr ""
+
+msgid "Azure"
+msgstr ""
+
+msgid "Emerald"
+msgstr ""
+
+msgid "Gold"
+msgstr ""
+
+msgid "Spice"
+msgstr ""
+
+msgid "Crimson"
+msgstr ""
+
+msgid "Rose"
+msgstr ""
+
+msgid "Jet Black"
+msgstr ""
+
+msgid "Menu Color"
+msgstr ""
+
+msgid "Right"
+msgstr ""
+
+msgid "Left"
+msgstr ""
+
+msgid "Normal"
+msgstr ""
+
+msgid "Fast"
+msgstr ""
+
+msgid "Slow"
+msgstr ""
+
+msgid "Controller"
+msgstr ""
+
+msgid "Books"
+msgstr ""
+
+msgid "Covers"
+msgstr ""
+
+msgid "Play"
+msgstr ""
+
+msgid "Hub"
+msgstr ""
+
+msgid "Disc"
+msgstr ""
+
+msgid "SD Card"
+msgstr ""
+
+msgid "Sliders"
+msgstr ""
+
+msgid "Gear"
+msgstr ""
+
+msgid "Toggles"
+msgstr ""
+
+msgid "Dial"
+msgstr ""
+
+msgid "Clock"
+msgstr ""
+
+msgid "Info"
+msgstr ""
+
+msgid "Power"
+msgstr ""
+
+msgid "Chip"
+msgstr ""
+
+msgid "System"
+msgstr ""
+
+msgid "Apps"
+msgstr ""
+
+msgid "Memory Cards"
+msgstr ""
+
+msgid "Emulators"
+msgstr ""
+
+msgid "File Browser"
+msgstr ""
+
+msgid "Vertical"
+msgstr ""
+
+msgid "Grid"
+msgstr ""
+
+msgid "Spotlight"
+msgstr ""
+
+msgid "Jewel Case"
+msgstr ""
+
+msgid "3D Boxes"
+msgstr ""
+
+msgid "Full"
+msgstr ""
+
+msgid "Reduced"
+msgstr ""
+
+msgid "System Boot Mode:\n\nSets development or production mode on development hardware.\nOn retail hardware with GC Loader or PicoLoader, the default\nskips the GameCube logo screen."
+msgstr ""
+
+msgid "Apps Video Mode:\n\nSets the video mode passed to homebrew apps. Auto keeps Indigo's\nmode. Applies to libogc2 apps; other apps may choose their own.\nA program sent over the network keeps Indigo's mode."
+msgstr ""
+
+msgid "System Sound:\n\nSets the default audio output type used by most games"
+msgstr ""
+
+msgid "System Video:\n\nIntended to select between NTSC and PAL-M on DOL-002(BRA)"
+msgstr ""
+
+msgid "Screen Position:\n\nAdjusts the horizontal screen position in games"
+msgstr ""
+
+msgid "System Language:\n\nSystem language used in games, primarily multi-5 PAL games"
+msgstr ""
+
+msgid "Configuration Device:\n\nThe device Indigo loads settings from and saves them to, in\nswiss/settings/global.ini. The choice is stored in SRAM, and it\nchanges only once Save & Exit has written the settings there.\nThe line under the Storage title says whether that file loaded."
+msgstr ""
+
+msgid "Library Path:\n\nWhere the Library finds your games. Auto looks for a /games\nfolder on the boot device, then on the other storage connected,\nand starts on the first it finds. Or choose a folder, such as\nsdc:/games: Left and Right step through devices, A opens the\nfolder chooser, where X chooses a folder and Y switches devices."
+msgstr ""
+
+msgid "Save Folder:\n\nThe folder Memory Cards (Home > System) opens on the SD\ncard: saves copied off a memory card go there, unless you\nopen or pick another. It's a folder on the Configuration\nDevice; swiss/saves until you choose another.\n\nA opens its folders: A goes into one, X chooses the one open."
+msgstr ""
+
+msgid "Init DVD Drive at startup:\n\nDisabled - Leave it as-is (default)\nEnabled - Deassert reset signal when Swiss starts\n\nThis is necessary for the eject button to function on the\nPanasonic Q when Swiss is used as IPL replacement."
+msgstr ""
+
+msgid "Stop DVD Drive motor:\n\nDisabled - Leave it as-is (default)\nEnabled - Stop the disc from spinning when Swiss starts\n\nThis option is mostly for users booting from game save exploits\nwhere the disc will already be spinning."
+msgstr ""
+
+msgid "Configure Audio Buffer:\n\nOff - Disable audio streaming\nAuto - Enable audio streaming if the disc is known to use it\nOn - Enable audio streaming if the disc asks for it (default)\n\nThe audio buffer consumes a large portion of the GameCube\ndisc drive's read-ahead cache, lengthening load times."
+msgstr ""
+
+msgid "SD/IDE-EXI Speed:\n\nThe clock speed to try using on the EXI bus for SD cards and\nIDE-EXI devices. 27 MHz may not work with some SD cards or\nSD card adapters."
+msgstr ""
+
+msgid "AVE Compatibility:\n\nSets the compatibility mode for the used audio/video encoder.\n\nAVE N-DOL - Output PAL as NTSC 50\nAVE P-DOL - Disable progressive scan mode\nCMPV-DOL - Enable 1080i & 540p\nGCDigital - Apply input filtering in OSD\nGCVideo - Apply general workarounds for GCVideo (default)\nAVE-RVL - Support 960i & 1152i without WiiVideo"
+msgstr ""
+
+msgid "Force DTV Status:\n\nDisabled - Use detect signal from the Digital AV Out (default)\nEnabled - Force detection in the case of a hardware fault\nRegion Switch - Ease transition between SD/ED TV setups"
+msgstr ""
+
+msgid "RetroTINK-4K HDMI Input:\n\nFor GCDigital compatibility mode:\n Requires FX-Framework firmware version 3.9.46.178 or later\n and RetroTINK-4K firmware version 1.9.4 or later, and using\n DV1-Direct mode.\n\nFor GCVideo compatibility mode:\n Requires GCVideo-DVI firmware version 3.0 or later."
+msgstr ""
+
+msgid "Controller Recalibration:\n\nOn - Controllers are recalibrated as usual (default)\nOff - Skips recalibration. This avoids problems with\nnon-compliant GameCube Controller implementations."
+msgstr ""
+
+msgid "Enable USB Gecko:\n\nIf a USB Gecko is present, messages output to the debug UART\nwill be redirected. When the USB host isn't actively reading from\nthe USB Gecko, it may cause the system to hang.\n\nwiiload is also made available for iterative development."
+msgstr ""
+
+msgid "Wait for USB Gecko:\n\nWait for the transmit buffer to be read by the USB host when full."
+msgstr ""
+
+msgid "Simulated MRAM Size:\n\nLimits the amount of memory available on development hardware."
+msgstr ""
+
+msgid "CPU Temperature Calibration:\n\nOn a cold boot, adjust this value so that the CPU temperature\nreading in the title bar is around room temperature.\n\nThere is no factory calibration."
+msgstr ""
+
+msgid "Swiss Video Mode:\n\nThe video mode Indigo's own screens use. Auto picks 480p with a\ndigital cable and otherwise follows the console's region.\n\nLeft and Right choose a mode and A switches to it. Press A\nagain within 10 seconds to keep it; otherwise it changes back\nby itself."
+msgstr ""
+
+msgid "Controller Rumble:\n\nOn - Controllers can rumble in games (default)\nOff - Rumble is turned off in games"
+msgstr ""
+
+msgid "File Management:\n\nWhen enabled, pressing Z on an entry in the file browser will\nallow it to be managed."
+msgstr ""
+
+msgid "Recent List:\n\n(On) - Press Start while browsing to show a recent list.\n(Lazy) - Same as On but list updates only for new entries.\n(Off) - Recent list is completely disabled.\n\nThe lazy/off options exist to minimise SD card writes."
+msgstr ""
+
+msgid "Hide unknown file types:\n\nDisabled - Show all files (default)\nEnabled - Hide unknown file types from being displayed\n\nKnown file types are:\n GameCube Executables (.bin/.dol/.elf)\n Disc images (.gcm/.iso/.nkit.iso/.tgc)\n MP3 Music (.mp3)\n WASP/WKF Flash files (.fzn)\n GameCube Memory Card files (.gci/.gcs/.sav)\n GameCube Executables with parameters appended (.dol+cli)"
+msgstr ""
+
+msgid "UI Motion:\n\nFull - Calm spatial motion and ambient detail (default)\nReduced - Faster transitions without decorative travel\nOff - Menu elements move instantly\n\nMotion never delays input or changes the destination."
+msgstr ""
+
+msgid "Menu Color:\n\nColors the cube, its light, the panels and the text, and\nthe backdrop and waves while they follow it.\nIndigo (default) is the GameCube's own color; Spice and\nJet Black are GameCube colors too.\n\nCover art, button icons, warnings and enabled cheats\nkeep their own colors."
+msgstr ""
+
+msgid "Backdrop Color:\n\nColors the backdrop behind the cube and its faint rings.\nMenu Color (default) - The backdrop follows Menu Color.\nA color - The backdrop keeps that color whatever Menu\nColor is.\n\nEvery color keeps the backdrop as dark, so the cube and\nthe text stand out as before."
+msgstr ""
+
+msgid "Wave Color:\n\nColors the waves that drift behind the cube.\nMenu Color (default) - The waves follow Menu Color.\nA color - The waves keep that color whatever Menu Color\nis."
+msgstr ""
+
+msgid "Library Icon:\n\nThe picture on the cube's Library face: Controller (default),\nBooks, Covers or Play. Each face has its own four icons.\n\nController mirrors your controller.\nEvery icon glows in the same shade, and the face keeps its\nname and what A opens."
+msgstr ""
+
+msgid "Source Icon:\n\nThe picture on the cube's Source face: Hub (default),\nDisc, SD Card or Folder. Each face has its own four icons.\n\nThe Disc's glints turn while the menu moves.\nEvery icon glows in the same shade, and the face keeps its\nname and what A opens."
+msgstr ""
+
+msgid "Settings Icon:\n\nThe picture on the cube's Settings face: Sliders (default),\nGear, Toggles or Dial. Each face has its own four icons.\n\nSliders, Gear and Dial move while the menu does.\nEvery icon glows in the same shade, and the face keeps its\nname and what A opens."
+msgstr ""
+
+msgid "System Icon:\n\nThe picture on the cube's System face: Clock (default),\nInfo, Power or Chip. Each face has its own four icons.\n\nClock tells the time.\nEvery icon glows in the same shade, and the face keeps its\nname and what A opens."
+msgstr ""
+
+msgid "Panel Transparency:\n\nEnabled - Menu panels are translucent so the backdrop\nshows through, GameCube-menu style (default)\nDisabled - Panels are solid."
+msgstr ""
+
+msgid "Animated Backdrop:\n\nEnabled - The backdrop gently drifts (default)\nDisabled - The backdrop is static."
+msgstr ""
+
+msgid "Menu Music:\n\nEnabled - Play Up in the Sky, Indigo's menu music (default)\nDisabled - Silent.\n\nChanges take effect immediately."
+msgstr ""
+
+msgid "Menu Sounds:\n\nEnabled - Soft blip/confirm sounds on navigation (default)\nDisabled - Silent."
+msgstr ""
+
+msgid "Load at startup:\n\nWhat Indigo opens when it starts.\n\nA chooses a device, then a folder on it: X picks the folder\nyou are in. Z on a game's details sets a game instead; Z on\nthat game again, or on .. in the folder's file list, turns\nit off."
+msgstr ""
+
+msgid "Flatten directory:\n\nFlattens a directory structure matching a glob pattern.\n\nWhile Library Folders is on, it sets this itself."
+msgstr ""
+
+msgid "Show hidden files:\n\nLists files and folders marked hidden, such as the /swiss folder\nthat holds Indigo's settings."
+msgstr ""
+
+msgid "Menu Widescreen:\n\nYes - Drawn for a TV set to 16:9: the background fills the\nscreen and the menus keep their shape.\nNo - Drawn for a 4:3 picture (default)\n\nSet your TV or HDMI adapter to 16:9 too. Games follow Force\nWidescreen in Game Defaults, not this."
+msgstr ""
+
+msgid "Library Layout:\n\n3D Boxes - Game cases with depth; Left and Right move (default)\nVertical - A column of covers; Up and Down move\nGrid - Rows of five covers; every direction moves\nSpotlight - A gameplay still over banners; Left and Right move\nJewel Case - A CD case, its disc spinning; Left and Right move\n\nThe selected game's title and details show beside its cover in\nVertical and its still in Spotlight, and above the controls in Grid.\nEvery layout wraps round from the last game to the first; L and R\njump a page. Y opens the focused game's settings. In Jewel Case the\nC-stick turns the case."
+msgstr ""
+
+msgid "Library Folders:\n\nOff - The Library is one list of every game in /games, however\nthey sit in folders there (default)\nOn - The Library shows the folders in /games beside the games:\nA opens one, B goes back. A folder in a folder is the deepest;\nit lists every game below it.\n\nKeep a game's discs in the same folder."
+msgstr ""
+
+msgid "Saves on Details:\n\nOn - Show saves when there are two or more copies (default).\nAlways - Show saves even with one copy or none.\nOff - Leave the memory cards alone.\n\nOn and Always read both slots and the Save Folder.\nWith multiple copies, Left and Right choose one to start with."
+msgstr ""
+
+msgid "Idle Animation:\n\nHow the cube moves while Home rests.\nCalm - A slight drift, turned a little to the right (default)\nSway - It turns slowly left and right, so the faces beside\nthe one in front peek round its edges\n\nUI Motion Reduced or Off keeps the cube still."
+msgstr ""
+
+msgid "Waves:\n\nOn - Waves drift behind the cube (default)\nOff - No waves: the backdrop and its rings only\n\nWave Color and Wave Speed apply while they are on."
+msgstr ""
+
+msgid "On-screen Controls:\n\nOn - Home shows its button hints under the cube (default)\nOff - Home shows none\n\nOther screens, and Restart's question, keep theirs.\nY on Home always opens Settings."
+msgstr ""
+
+msgid "Face Labels:\n\nOn - Home names the face in front under the cube (default)\nOff - The cube shows only its icons."
+msgstr ""
+
+msgid "Menu Language:\n\nThe language Indigo's menus are in: English (default) or\nUkrainian. Ukrainian's words come from swiss/indigo/uk.po on\nthe settings device; without that file the menus stay English.\n\nGames, their titles and System Language don't change, and\nthe settings files stay in English."
+msgstr ""
+
+msgid "Wave Speed:\n\nHow fast the waves behind the cube drift.\nSlow - Half as fast\nNormal - As they always have (default)\nFast - Three times as fast\n\nUI Motion Off or Reduced, or Animated Backdrop off (Setup >\nLibrary), still stops them."
+msgstr ""
+
+msgid "Clock Position:\n\nRight - Show the time at the top right.\nLeft - Show the time at the top left.\nOff - Hide the time."
+msgstr ""
+
+msgid "Temperature:\n\nRight - The CPU temperature dial sits in the top right\ncorner (default)\nLeft - It sits in the top left corner instead\nOff - It is not shown\n\nIn the clock's corner, the dial sits nearer the edge."
+msgstr ""
+
+msgid "Up Face:\n\nThe menu above Library: Source (default), another\nmenu, or None.\n\nThe menus: Source, Settings, System, Apps, Memory Cards,\nEmulators and File Browser. Classic turns Up to it; Infinite\nturns through the faces above, left, right and below Library,\nin that order. A menu on no side is off the cube. Y on Home\nalways opens Settings, and Apps and Emulators show while the\nsource has a program in /apps or /emulators."
+msgstr ""
+
+msgid "Left Face:\n\nThe menu left of Library: Settings (default), another\nmenu, or None.\n\nThe menus: Source, Settings, System, Apps, Memory Cards,\nEmulators and File Browser. Classic turns Left to it; Infinite\nturns through the faces above, left, right and below Library,\nin that order. A menu on no side is off the cube. Y on Home\nalways opens Settings, and Apps and Emulators show while the\nsource has a program in /apps or /emulators."
+msgstr ""
+
+msgid "Right Face:\n\nThe menu right of Library: System (default), another\nmenu, or None.\n\nThe menus: Source, Settings, System, Apps, Memory Cards,\nEmulators and File Browser. Classic turns Right to it; Infinite\nturns through the faces above, left, right and below Library,\nin that order. A menu on no side is off the cube. Y on Home\nalways opens Settings, and Apps and Emulators show while the\nsource has a program in /apps or /emulators."
+msgstr ""
+
+msgid "Down Face:\n\nThe menu below Library: Apps (default), another\nmenu, or None.\n\nThe menus: Source, Settings, System, Apps, Memory Cards,\nEmulators and File Browser. Classic turns Down to it; Infinite\nturns through the faces above, left, right and below Library,\nin that order. A menu on no side is off the cube. Y on Home\nalways opens Settings, and Apps and Emulators show while the\nsource has a program in /apps or /emulators."
+msgstr ""
+
+msgid "Cube:\n\nInfinite - Left and Right turn round every face in a ring (default)\nClassic - Every menu sits on its own side of the cube, as on\nthe GameCube\n\nIn Classic, turn to a side, and back to Library to reach the\nothers; Up Face, Left Face, Right Face and Down Face say\nwhat is on each side. B turns back to Library."
+msgstr ""
+
+msgid "Boot without prompts:\n\nStarts a game as soon as you choose it, without its detail screen.\nHold B while choosing a game to see the screen instead; that turns\nthis off for the rest of the session."
+msgstr ""
+
+msgid "Init network at startup:\n\nDisabled - Do not initialise the BBA even if present (default)\nEnabled - If a BBA is present, it will be initialised at startup\n\nIf initialised, navigate to the IP in a web browser to backup\nvarious data. wiiload is available for iterative development."
+msgstr ""
+
+msgid "FSP Path MTU:\n\nThe valid range is between 576 and 2030 bytes (default: 1500).\nIncreasing this value may provide a performance enhancement.\n\nThe maximum packet size on the server should be set to at least\nthis value, minus 40 bytes. The Layer 2 MTU on all involved\nnetwork interfaces must be set to at least this value.\n\nMisconfiguration will result in read errors. Users of USB Dolphin\nneed to observe limitations specific to their USB Ethernet adapter."
+msgstr ""
+
+msgid "IPv4 Address:\n\nThe console's address when DHCP is off. With DHCP on, the address\nyour router hands out is shown here instead.\n\nTakes effect the next time the network starts."
+msgstr ""
+
+msgid "IPv4 Netmask:\n\nThe network's prefix length when DHCP is off, such as 24 on a\ntypical home network."
+msgstr ""
+
+msgid "IPv4 Gateway:\n\nYour router's address when DHCP is off."
+msgstr ""
+
+msgid "IPv4 uses DHCP:\n\nYes - Your router assigns the address, netmask and gateway (default)\nNo - Use the address, netmask and gateway set above"
+msgstr ""
+
+msgid "Clock Mode:\n\nManual - Set the date and time yourself, even offline.\nAuto - Sync with a time server when the network starts.\n\nOffline, the console keeps time. Left/Right switches modes.\nPress A for options."
+msgstr ""
+
+msgid "NTP Server IP:\n\nEnter the time server's IPv4 address. Leave blank to use\nCloudflare (162.159.200.123)."
+msgstr ""
+
+msgid "Time Zone:\n\nEnter a location such as Europe/London or a POSIX TZ rule.\nLeave blank to keep the current UTC offset without DST."
+msgstr ""
+
+msgid "FSP Host IP:\n\nAddress of the computer running the FSP server with your games."
+msgstr ""
+
+msgid "FSP Port:\n\nPort of the FSP server (21 by default)."
+msgstr ""
+
+msgid "FSP Password:\n\nPassword for the FSP server, if it has one. It is stored as plain\ntext in global.ini."
+msgstr ""
+
+msgid "FTP Host IP:\n\nAddress of the FTP server with your games."
+msgstr ""
+
+msgid "FTP Port:\n\nPort of the FTP server (21 by default)."
+msgstr ""
+
+msgid "FTP Username:\n\nUser name for the FTP server."
+msgstr ""
+
+msgid "FTP Password:\n\nPassword for the FTP server. It is stored as plain text in\nglobal.ini."
+msgstr ""
+
+msgid "FTP PASV Mode:\n\nUse passive mode, where the console opens the data connection.\nTry it if listings stall behind a firewall or router."
+msgstr ""
+
+msgid "SMB Host IP:\n\nAddress of the computer sharing your games over SMB."
+msgstr ""
+
+msgid "SMB Share:\n\nName of the shared folder on that computer."
+msgstr ""
+
+msgid "SMB Username:\n\nUser name for the share."
+msgstr ""
+
+msgid "SMB Password:\n\nPassword for the share. It is stored as plain text in global.ini."
+msgstr ""
+
+msgid "RetroTINK-4K Host IP:\n\nAddress of a RetroTINK-4K on your network. Indigo switches it to\neach game's RetroTINK-4K profile."
+msgstr ""
+
+msgid "RetroTINK-4K Port:\n\nPort of the RetroTINK-4K's network control."
+msgstr ""
+
+msgid "In-Game Reset: (A + Z + Start)\n\nReboot - Perform hot reset with a compatible device\nApploader - Requires /swiss/patches/apploader.img"
+msgstr ""
+
+msgid "Load GameCube Main Menu:\n\nWhen enabled, games will be booted with the GameCube logo\nscreen and Main Menu accessible with patches applied.\n\nRequires /swiss/patches/ipl.bin on Wii."
+msgstr ""
+
+msgid "Force Video Active:\n\nA workaround for GCVideo-DVI firmware version series 3.0,\nrendered obsolete by 3.1 and later."
+msgstr ""
+
+msgid "Pause for resolution change:\n\nWhen enabled, a change in active video resolution will pause the\ngame for 2 seconds."
+msgstr ""
+
+msgid "Auto-load cheats:\n\nIf enabled, and a cheats file for a particular game is found\ne.g. /swiss/cheats/GPOP8D.txt (on a compatible device)\nthen all previously enabled cheats will be re-enabled"
+msgstr ""
+
+msgid "WiiRD debugging:\n\nDisabled - Boot as normal (default)\nEnabled - This will start a game with the WiiRD debugger enabled\n& paused\n\nThe WiiRD debugger takes up more memory and can cause issues."
+msgstr ""
+
+msgid "Emulate Memory Card:\n\nGames save to a memory card image on the device they start from\ninstead of a real memory card. Needs a device that supports it."
+msgstr ""
+
+msgid "Disable MemCard PRO GameID:\n\nStops Indigo telling a MemCard PRO or compatible card in that\nslot which game is starting, so it stays on its current card."
+msgstr ""
+
+msgid "Disable Video Patches:\n\nNone - Apply Swiss's video patches, including fixes for\nparticular games (default)\nGame - Skip only the fixes for particular games\nAll - Patch no video at all. Forced video modes and the other\npicture settings then have no effect."
+msgstr ""
+
+msgid "Force Vertical Offset:\n\n+0 - Standard value (default)\n-2 - GCVideo-DVI compatible (480i)\n-3 - GCVideo-DVI compatible\n-4 - GCVideo-DVI compatible (240p)\n-12 - Datapath VisionRGB (480p)"
+msgstr ""
+
+msgid "Force Vertical Filter:\n\nFor 480i & 576i:\n Auto - Do nothing (default)\n\nFor 240p & 288p:\n Auto - Equivalent to 0 (default)\n 0 - 50%/50% blend with lower lines\n 1 - 50%/50% blend with upper lines\n 2 - Discard even lines\n\nFor other video modes:\n Auto - Equivalent to 0 (default)\n 0 - 3×MSAA resolve only\n 1 - 18.75%/62.5%/18.75% blend\n 2 - 25%/50%/25% blend (deflicker)"
+msgstr ""
+
+msgid "Fix Pixel Center:\n\nNot to be confused with the \223480p Pixel Fix\224 on Wii."
+msgstr ""
+
+msgid "Force Anisotropic Filter:\n\nThe GameCube's texture sampling hardware is optimised for the\ntrilinear filtering of 16 bpp textures and the bilinear filtering of\n32 bpp textures.\n\nIt is not unusual for the performance to randomly plummet once\nanisotropic filtering is enabled, so do so sparingly."
+msgstr ""
+
+msgid "Force Polling Rate:\n\nVSync - Highest compatibility\n1000Hz - Lowest input latency"
+msgstr ""
+
+msgid "Invert Camera Stick:\n\nNo - Leave C Stick as-is (default)\nX - Invert X-axis of the C Stick\nY - Invert Y-axis of the C Stick\nX&Y - Invert both axes of the C Stick"
+msgstr ""
+
+msgid "Swap Camera Stick:\n\nNo - Leave C Stick as-is (default)\nX - Swap X-axis of the C Stick with the Control Stick\nY - Swap Y-axis of the C Stick with the Control Stick\nX&Y - Swap both axes of the C Stick with the Control Stick"
+msgstr ""
+
+msgid "Digital Trigger Level:\n\nSets the threshold where the L/R Button is fully pressed."
+msgstr ""
+
+msgid "Emulate Audio Streaming:\n\nAudio streaming is a hardware feature that allows a compressed\naudio track to be played in the background by the disc drive.\n\nEmulation is necessary for devices not attached to the\nDVD Interface, or for those not implementing it regardless."
+msgstr ""
+
+msgid "Emulate Read Speed:\n\nNo - Start transfer immediately (default)\nYes - Delay transfer to simulate the GameCube disc drive\nWii - Delay transfer to simulate the Wii disc drive\n\nThis is necessary to avoid programming mistakes obfuscated by\nthe original medium, or for speedrunning."
+msgstr ""
+
+msgid "Emulate Broadband Adapter:\n\nOnly available with the File Service Protocol or an initialised\nETH2GC/GCNET module, where memory constraints permit.\n\nPackets not destined for the hypervisor are forwarded to the\nvirtual MAC. The virtual MAC address is the same as the\nphysical MAC. The physical MAC/PHY retain their configuration\nfrom Swiss, including link speed."
+msgstr ""
+
+msgid "Disable Memory Card:\n\nSome games misbehave when unexpected devices are present in\nthe memory card slots. When selected, the device will be hidden\nfrom the game if present at boot time."
+msgstr ""
+
+msgid "Hypervisor:\n\nOn - Features and bugfixes that rely on the hypervisor work,\nalong with prepatching and patch persistence (default)\nOff - Turns all of them off\n\nOnly available to devices attached to the DVD Interface."
+msgstr ""
+
+msgid "Prefer Clean Boot:\n\nWhen enabled, the GameCube will be reset and the game booted\nthrough normal processes with no changes applied.\nRegion restrictions may be applicable.\n\nOnly available to devices attached to the DVD Interface."
+msgstr ""
+
+msgid "RetroTINK-4K Profile:\n\nPresses a profile button through a configured ser2net TCP\nconnection to the RetroTINK-4K's serial port."
+msgstr ""
+
+msgid "Game Language:\n\nThe language this game uses. Default follows System Language.\nMostly matters for PAL games that include several languages."
+msgstr ""
+
+msgid "Force Video Mode:\n\nThe video mode this game starts in. Auto keeps the game's own\nmode. Some modes only appear with a component or digital cable."
+msgstr ""
+
+msgid "Force Horizontal Scale:\n\nHow the video output scales the picture across.\nAuto - Keep the game's own scaling (default)\n1:1 - No horizontal scaling\n11:10, 9:8 - Fixed ratios\n640px to 720px - A fixed output width"
+msgstr ""
+
+msgid "Force Field Rendering:\n\nAuto - Keep the game's own choice (default)\nOn - Draw each field of an interlaced picture separately\nOff - Draw whole frames\nTAA - The jittered rendering some games use for anti-aliasing"
+msgstr ""
+
+msgid "Alpha Dithering:\n\nOn - The dithering the GameCube adds to blended effects stays\n(default)\nOff - Turns it off. It can show as a fine dot pattern on digital\nvideo."
+msgstr ""
+
+msgid "Force Widescreen:\n\nStretches games made for 4:3 to fill a 16:9 screen.\n3D - Widen the 3D view only\n2D+3D - Also widen 2D menus and on-screen displays\nSet your TV to 16:9. Edges can look wrong in some games."
+msgstr ""
+
+msgid "Reset to defaults:\n\nPuts every setting on this screen back to its default.\nIt asks first, and Discard & Exit still undoes it."
+msgstr ""
+
+msgid "Auto (Progressive)"
+msgstr ""
+
+msgid "Auto (Interlaced)"
+msgstr ""
+
+msgid "Force NTSC Video Mode:\n\nThe video mode games that aren't PAL start in, unless a game's\nown settings say otherwise. Auto keeps each game's own mode."
+msgstr ""
+
+msgid "Force PAL Video Mode:\n\nThe video mode PAL games start in, unless a game's own settings\nsay otherwise. Auto keeps each game's own mode."
+msgstr ""
+
+msgid "Not set"
+msgstr ""
+
+msgid "Save & Exit"
+msgstr ""
+
+msgid "Discard & Exit"
+msgstr ""
+
+msgid "%d custom"
+msgstr ""
+
+msgid "No custom settings"
+msgstr ""
+
+msgid "SETUP  »  "
+msgstr ""
+
+msgid "Video mode, cable, TV"
+msgstr ""
+
+msgid "Color, icons, language"
+msgstr ""
+
+msgid "Settings file, SD, disc"
+msgstr ""
+
+msgid "Adapter, file servers"
+msgstr ""
+
+msgid "Browser, recent, look"
+msgstr ""
+
+msgid "USB Gecko, memory, debug"
+msgstr ""
+
+msgid "System Boot Mode:"
+msgstr ""
+
+msgid "Production"
+msgstr ""
+
+msgid "System Sound:"
+msgstr ""
+
+msgid "Stereo"
+msgstr ""
+
+msgid "Mono"
+msgstr ""
+
+msgid "System Video:"
+msgstr ""
+
+msgid "Screen Position:"
+msgstr ""
+
+msgid "System Language:"
+msgstr ""
+
+msgid "Configuration Device:"
+msgstr ""
+
+msgid "Library Path:"
+msgstr ""
+
+msgid "Save Folder:"
+msgstr ""
+
+msgid " (Auto) "
+msgstr ""
+
+msgid "Swiss Video Mode:"
+msgstr ""
+
+msgid "Apps Video Mode:"
+msgstr ""
+
+msgid "Init DVD Drive at startup:"
+msgstr ""
+
+msgid "Stop DVD Drive motor:"
+msgstr ""
+
+msgid "Configure Audio Buffer:"
+msgstr ""
+
+msgid "SD/IDE-EXI Speed:"
+msgstr ""
+
+msgid "AVE Compatibility:"
+msgstr ""
+
+msgid "Force DTV Status:"
+msgstr ""
+
+msgid "RetroTINK-4K HDMI Input:"
+msgstr ""
+
+msgid "Controller Recalibration:"
+msgstr ""
+
+msgid "Controller Rumble:"
+msgstr ""
+
+msgid "Enable USB Gecko:"
+msgstr ""
+
+msgid "Wait for USB Gecko:"
+msgstr ""
+
+msgid "Simulated MRAM Size:"
+msgstr ""
+
+msgid "CPU Temperature Calibration:"
+msgstr ""
+
+msgid "File Management:"
+msgstr ""
+
+msgid "Recent List:"
+msgstr ""
+
+msgid "Show hidden files:"
+msgstr ""
+
+msgid "Hide unknown file types:"
+msgstr ""
+
+msgid "UI Motion:"
+msgstr ""
+
+msgid "Menu Color:"
+msgstr ""
+
+msgid "Backdrop Color:"
+msgstr ""
+
+msgid "Wave Color:"
+msgstr ""
+
+msgid "Library Icon:"
+msgstr ""
+
+msgid "Source Icon:"
+msgstr ""
+
+msgid "Settings Icon:"
+msgstr ""
+
+msgid "System Icon:"
+msgstr ""
+
+msgid "Up Face:"
+msgstr ""
+
+msgid "Left Face:"
+msgstr ""
+
+msgid "Right Face:"
+msgstr ""
+
+msgid "Down Face:"
+msgstr ""
+
+msgid "Cube:"
+msgstr ""
+
+msgid "Classic"
+msgstr ""
+
+msgid "Infinite"
+msgstr ""
+
+msgid "Idle Animation:"
+msgstr ""
+
+msgid "Sway"
+msgstr ""
+
+msgid "Calm"
+msgstr ""
+
+msgid "Waves:"
+msgstr ""
+
+msgid "On-screen Controls:"
+msgstr ""
+
+msgid "Face Labels:"
+msgstr ""
+
+msgid "Clock Position:"
+msgstr ""
+
+msgid "Temperature:"
+msgstr ""
+
+msgid "Wave Speed:"
+msgstr ""
+
+msgid "Panel Transparency:"
+msgstr ""
+
+msgid "Animated Backdrop:"
+msgstr ""
+
+msgid "Menu Music:"
+msgstr ""
+
+msgid "Menu Sounds:"
+msgstr ""
+
+msgid "Boot without prompts:"
+msgstr ""
+
+msgid "Load at startup:"
+msgstr ""
+
+msgid "Flatten directory:"
+msgstr ""
+
+msgid "Library Layout:"
+msgstr ""
+
+msgid "Library Folders:"
+msgstr ""
+
+msgid "Saves on Details:"
+msgstr ""
+
+msgid "Always"
+msgstr ""
+
+msgid "Menu Widescreen:"
+msgstr ""
+
+msgid "Menu Language:"
+msgstr ""
+
+msgid "Init network at startup:"
+msgstr ""
+
+msgid "IPv4 Address:"
+msgstr ""
+
+msgid "IPv4 Netmask:"
+msgstr ""
+
+msgid "IPv4 Gateway:"
+msgstr ""
+
+msgid "IPv4 uses DHCP:"
+msgstr ""
+
+msgid "Clock Mode:"
+msgstr ""
+
+msgid "NTP Server IP:"
+msgstr ""
+
+msgid "Time Zone:"
+msgstr ""
+
+msgid "Keep offset (no DST)"
+msgstr ""
+
+msgid "FSP Host IP:"
+msgstr ""
+
+msgid "FSP Port:"
+msgstr ""
+
+msgid "FSP Password:"
+msgstr ""
+
+msgid "FSP Path MTU:"
+msgstr ""
+
+msgid "FTP Host IP:"
+msgstr ""
+
+msgid "FTP Port:"
+msgstr ""
+
+msgid "FTP Username:"
+msgstr ""
+
+msgid "FTP Password:"
+msgstr ""
+
+msgid "FTP PASV Mode:"
+msgstr ""
+
+msgid "SMB Host IP:"
+msgstr ""
+
+msgid "SMB Share:"
+msgstr ""
+
+msgid "SMB Username:"
+msgstr ""
+
+msgid "SMB Password:"
+msgstr ""
+
+msgid "RetroTINK-4K Host IP:"
+msgstr ""
+
+msgid "RetroTINK-4K Port:"
+msgstr ""
+
+msgid "In-Game Reset:"
+msgstr ""
+
+msgid "Load GameCube Main Menu:"
+msgstr ""
+
+msgid "Emulate Memory Card:"
+msgstr ""
+
+msgid "Disable MemCard PRO GameID:"
+msgstr ""
+
+msgid "Disable Video Patches:"
+msgstr ""
+
+msgid "Force Video Active:"
+msgstr ""
+
+msgid "Pause for resolution change:"
+msgstr ""
+
+msgid "Auto-load cheats:"
+msgstr ""
+
+msgid "WiiRD debugging:"
+msgstr ""
+
+msgid "Reset to defaults"
+msgstr ""
+
+msgid "Force NTSC Video Mode:"
+msgstr ""
+
+msgid "Force PAL Video Mode:"
+msgstr ""
+
+msgid "Force Horizontal Scale:"
+msgstr ""
+
+msgid "Force Vertical Offset:"
+msgstr ""
+
+msgid "Force Vertical Filter:"
+msgstr ""
+
+msgid "Force Field Rendering:"
+msgstr ""
+
+msgid "Fix Pixel Center:"
+msgstr ""
+
+msgid "Alpha Dithering:"
+msgstr ""
+
+msgid "Force Anisotropic Filter:"
+msgstr ""
+
+msgid "Force Widescreen:"
+msgstr ""
+
+msgid "Force Polling Rate:"
+msgstr ""
+
+msgid "Invert Camera Stick:"
+msgstr ""
+
+msgid "Swap Camera Stick:"
+msgstr ""
+
+msgid "Digital Trigger Level:"
+msgstr ""
+
+msgid "Emulate Audio Streaming:"
+msgstr ""
+
+msgid "Emulate Read Speed:"
+msgstr ""
+
+msgid "Emulate Broadband Adapter:"
+msgstr ""
+
+msgid "Disable Memory Card:"
+msgstr ""
+
+msgid "Hypervisor:"
+msgstr ""
+
+msgid "Prefer Clean Boot:"
+msgstr ""
+
+msgid "RetroTINK-4K Profile:"
+msgstr ""
+
+msgid "Game Language:"
+msgstr ""
+
+msgid "Force Video Mode:"
+msgstr ""
+
+msgid "A  Open"
+msgstr ""
+
+msgid "A  Edit"
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "A  Reset"
+msgstr ""
+
+msgid "A  Apply"
+msgstr ""
+
+msgid "Apply"
+msgstr ""
+
+msgid "A  Choose"
+msgstr ""
+
+msgid "Choose"
+msgstr ""
+
+msgid "A  Change"
+msgstr ""
+
+msgid "Change"
+msgstr ""
+
+msgid "Y  Help"
+msgstr ""
+
+msgid "Help"
+msgstr ""
+
+msgid "%s (%s) - A chooses a folder; Left/Right changes device."
+msgstr ""
+
+msgid "Auto: the first /games found - A chooses a folder instead."
+msgstr ""
+
+msgid "Not applied yet: A switches to it, then asks whether to keep it."
+msgstr ""
+
+msgid "X  Default"
+msgstr ""
+
+msgid "A  Save"
+msgstr ""
+
+msgid "Keeps every change and closes Settings."
+msgstr ""
+
+msgid "A  Discard"
+msgstr ""
+
+msgid "Puts back everything changed since Settings opened, and closes it."
+msgstr ""
+
+msgid "In the \223GCDigital Settings\224 menu,\nset \223Use console DE\224 to %s."
+msgstr ""
+
+msgid "In the GCVideo \223Advanced Settings\224\nmenu, set \223Fix Resolution\224 to %s."
+msgstr ""
+
+msgid "Flatten directory"
+msgstr ""
+
+msgid "IPv4 Address"
+msgstr ""
+
+msgid "IPv4 Netmask"
+msgstr ""
+
+msgid "IPv4 Gateway"
+msgstr ""
+
+msgid "NTP Server IP"
+msgstr ""
+
+msgid "Time Zone (e.g. America/Denver)"
+msgstr ""
+
+msgid "FSP Host IP"
+msgstr ""
+
+msgid "FSP Port"
+msgstr ""
+
+msgid "FSP Password"
+msgstr ""
+
+msgid "FSP Path MTU"
+msgstr ""
+
+msgid "FTP Host IP"
+msgstr ""
+
+msgid "FTP Port"
+msgstr ""
+
+msgid "FTP Username"
+msgstr ""
+
+msgid "FTP Password"
+msgstr ""
+
+msgid "SMB Host IP"
+msgstr ""
+
+msgid "SMB Share"
+msgstr ""
+
+msgid "SMB Username"
+msgstr ""
+
+msgid "SMB Password"
+msgstr ""
+
+msgid "RetroTINK-4K Host IP"
+msgstr ""
+
+msgid "RetroTINK-4K Port"
+msgstr ""
+
+msgid "Turning this on globally may cause certain\ngames to crash from resource exhaustion."
+msgstr ""
+
+msgid "Reset everything on this screen to its default?\nA  RESET    B  KEEP"
+msgstr ""
+
+msgid "KEEP"
+msgstr ""
+
+msgid "Keep %s %s?\nIt changes back by itself in %d s.\nA  KEEP    B  CHANGE BACK"
+msgstr ""
+
+msgid "CHANGE BACK"
+msgstr ""
+
+msgid "Saving changes\205"
+msgstr ""
+
+msgid "Successfully saved configuration!"
+msgstr ""
+
+msgid "Failed to save configuration!"
+msgstr ""
+
+msgid "Other storage"
+msgstr ""
+
+msgid "the top"
+msgstr ""
+
+msgid "Up to %.*s"
+msgstr ""
+
+msgid "block"
+msgstr ""
+
+msgid "blocks"
+msgstr ""
+
+msgid " bytes"
+msgstr ""
+
+msgid "Partition %d, ISO %d"
+msgstr ""
+
+msgid "Can't start · %s"
+msgstr ""
+
+msgid "Z  Actions   "
+msgstr ""
+
+msgid "L+A  Delete"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "B  Home"
+msgstr ""
+
+msgid "X  Up   B  Home"
+msgstr ""
+
+msgid "Z  Autoload off   "
+msgstr ""
+
+msgid "Autoload off"
+msgstr ""
+
+msgid "Z  Autoload   "
+msgstr ""
+
+msgid "Autoload"
+msgstr ""
+
+msgid "A  Details"
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "A  Start"
+msgstr ""
+
+msgid "Start"
+msgstr ""
+
+msgid "A  Actions   "
+msgstr ""
+
+msgid "This storage"
+msgstr ""
+
+msgid "The network adapter is in use on the other side."
+msgstr ""
+
+msgid "%s is open on the other side."
+msgstr ""
+
+msgid "%s isn't ready."
+msgstr ""
+
+msgid "Couldn't read %s."
+msgstr ""
+
+msgid "its top folder"
+msgstr ""
+
+msgid "Press R to choose storage."
+msgstr ""
+
+msgid "Free space on %s is unknown."
+msgstr ""
+
+msgid "Needs %s. It fits."
+msgstr ""
+
+msgid "It fits only by replacing the copy already there."
+msgstr ""
+
+msgid "%s has %s free; this needs %s."
+msgstr ""
+
+msgid "Rename"
+msgstr ""
+
+msgid "Hide"
+msgstr ""
+
+msgid "Unhide"
+msgstr ""
+
+msgid "Folders can't be moved yet."
+msgstr ""
+
+msgid "Folders can't be copied yet."
+msgstr ""
+
+msgid "%s isn't ready. Choose storage with %c."
+msgstr ""
+
+msgid "It's already in this folder."
+msgstr ""
+
+msgid "Use Memory Cards to copy saves."
+msgstr ""
+
+msgid "Use Memory Cards to move saves."
+msgstr ""
+
+msgid "A folder there has the same name."
+msgstr ""
+
+msgid "%s is read-only, so it can't be moved off it."
+msgstr ""
+
+msgid "%s is read-only."
+msgstr ""
+
+msgid "%s can't rename files."
+msgstr ""
+
+msgid "%s can't hide files."
+msgstr ""
+
+msgid "%s can't delete files."
+msgstr ""
+
+msgid "Keep both"
+msgstr ""
+
+msgid "Replace it"
+msgstr ""
+
+msgid "There isn't room for both."
+msgstr ""
+
+msgid "right"
+msgstr ""
+
+msgid "left"
+msgstr ""
+
+msgid "Shown on the right now."
+msgstr ""
+
+msgid "Shown on the left now. Games start from it."
+msgstr ""
+
+msgid "Also open on the %s, in %s. Both sides can show it, each in its own folder."
+msgstr ""
+
+msgid "Can't open on the %s while %s is open on the %s."
+msgstr ""
+
+msgid "Opens on the right."
+msgstr ""
+
+msgid "Becomes the Source: games start from it."
+msgstr ""
+
+msgid "Other devices\205"
+msgstr ""
+
+msgid "Every storage that can be written to."
+msgstr ""
+
+msgid "Every storage, with each one's settings."
+msgstr ""
+
+msgid "Copy puts a copy in %s  \233  %s. It stays here."
+msgstr ""
+
+msgid "Move puts it in %s  \233  %s and takes it off %s."
+msgstr ""
+
+msgid "Rename gives it a new name."
+msgstr ""
+
+msgid "Unhide shows it again."
+msgstr ""
+
+msgid "Hide keeps it out of sight until Show hidden files is on."
+msgstr ""
+
+msgid "Delete takes it off %s for good."
+msgstr ""
+
+msgid "Part of it is left in %s; the old file is gone."
+msgstr ""
+
+msgid "Part of it is left in %s."
+msgstr ""
+
+msgid "Finished moving."
+msgstr ""
+
+msgid "Finished copying."
+msgstr ""
+
+msgid "Moving was stopped."
+msgstr ""
+
+msgid "Copying was stopped."
+msgstr ""
+
+msgid "The unfinished copy and the file it replaced are gone."
+msgstr ""
+
+msgid "The unfinished copy was removed from %s."
+msgstr ""
+
+msgid "Couldn't write to %s. (%d)"
+msgstr ""
+
+msgid "Couldn't read %s. (%d)"
+msgstr ""
+
+msgid "The unfinished copy was removed."
+msgstr ""
+
+msgid " Nothing was moved."
+msgstr ""
+
+msgid "Copied, but couldn't take it off %s."
+msgstr ""
+
+msgid "It is in both places now."
+msgstr ""
+
+msgid "Jan"
+msgstr ""
+
+msgid "Feb"
+msgstr ""
+
+msgid "Mar"
+msgstr ""
+
+msgid "Apr"
+msgstr ""
+
+msgid "May"
+msgstr ""
+
+msgid "Jun"
+msgstr ""
+
+msgid "Jul"
+msgstr ""
+
+msgid "Aug"
+msgstr ""
+
+msgid "Sep"
+msgstr ""
+
+msgid "Oct"
+msgstr ""
+
+msgid "Nov"
+msgstr ""
+
+msgid "Dec"
+msgstr ""
+
+msgid "History unavailable"
+msgstr ""
+
+msgid "No play recorded"
+msgstr ""
+
+msgid "Date unavailable"
+msgstr ""
+
+msgid "Save data found"
+msgstr ""
+
+msgid "No save found"
+msgstr ""
+
+msgid "Check in game"
+msgstr ""
+
+msgid "Status unavailable"
+msgstr ""
+
+msgid "AUDIO STREAMING"
+msgstr ""
+
+msgid "DISC 2 READY"
+msgstr ""
+
+msgid "STATUS UNAVAILABLE"
+msgstr ""
+
+msgid "NO CHEATS FOUND"
+msgstr ""
+
+msgid "%lu of %lu enabled"
+msgstr ""
+
+msgid "Y  Choose cheats"
+msgstr ""
+
+msgid "Choose cheats"
+msgstr ""
+
+msgid "%s  +%lu MORE"
+msgstr ""
+
+msgid "CLEAN BOOT"
+msgstr ""
+
+msgid "LAUNCH GAME"
+msgstr ""
+
+msgid "D-PAD  MOVE"
+msgstr ""
+
+msgid "MOVE"
+msgstr ""
+
+msgid "A  SELECT"
+msgstr ""
+
+msgid "B  BACK"
+msgstr ""
+
+msgid "B  LIBRARY"
+msgstr ""
+
+msgid "LIBRARY"
+msgstr ""
+
+msgid "X  SETTINGS"
+msgstr ""
+
+msgid "Y  CHEATS"
+msgstr ""
+
+msgid "Z  AUTOLOAD ON"
+msgstr ""
+
+msgid "AUTOLOAD ON"
+msgstr ""
+
+msgid "Z  AUTOLOAD"
+msgstr ""
+
+msgid "R  VERIFY"
+msgstr ""
+
+msgid "VERIFY"
+msgstr ""
+
+msgid "L+A  CLEAN BOOT"
+msgstr ""
+
+msgid "Custom settings"
+msgstr ""
+
+msgid "Game Defaults"
+msgstr ""
+
+msgid "X  Change for this game"
+msgstr ""
+
+msgid "Change for this game"
+msgstr ""
+
+msgid "%lu custom"
+msgstr ""
+
+msgid "Memory card loading"
+msgstr ""
+
+msgid "Memory card didn't load"
+msgstr ""
+
+msgid "Reading it when it's ready"
+msgstr ""
+
+msgid "Its saves weren't read"
+msgstr ""
+
+msgid "Save scan incomplete"
+msgstr ""
+
+msgid "No save copies found"
+msgstr ""
+
+msgid "1 save | %lu %s"
+msgstr ""
+
+msgid "%lu copies | %lu %s"
+msgstr ""
+
+msgid "%lu files | %lu %s"
+msgstr ""
+
+msgid "%lu files, %lu copies | %lu %s"
+msgstr ""
+
+msgid "%sUpdated %s%s%s"
+msgstr ""
+
+msgid "Partial scan | "
+msgstr ""
+
+msgid "Partial scan | Update date unavailable"
+msgstr ""
+
+msgid "Update date unavailable"
+msgstr ""
+
+msgid "Copy %lu of %lu | %s"
+msgstr ""
+
+msgid "%s %lu of %lu | %s"
+msgstr ""
+
+msgid "In use"
+msgstr ""
+
+msgid "Loads at launch"
+msgstr ""
+
+msgid "%s | Date unavailable%s%s"
+msgstr ""
+
+msgid "CAN'T BE READ"
+msgstr ""
+
+msgid "PAGE"
+msgstr ""
+
+msgid "PAGES"
+msgstr ""
+
+msgid "REGION FREE"
+msgstr ""
+
+msgid "L+A  CONTINUE    B  CANCEL"
+msgstr ""
+
+msgid "CONTINUE"
+msgstr ""
+
+msgid "A  CONTINUE"
+msgstr ""
+
+msgid "SYSTEM"
+msgstr ""
+
+msgid "MEMORY CARDS"
+msgstr ""
+
+msgid "FILE BROWSER"
+msgstr ""
+
+msgid "A  OPEN"
+msgstr ""
+
+msgid "A  SELECT SOURCE"
+msgstr ""
+
+msgid "SELECT SOURCE"
+msgstr ""
+
+msgid "A  ENTER"
+msgstr ""
+
+msgid "ENTER"
+msgstr ""
+
+msgid "RESTART INDIGO"
+msgstr ""
+
+msgid "CHANGE SOURCE"
+msgstr ""
+
+msgid "REFRESH LIBRARY"
+msgstr ""
+
+msgid "RESTART"
+msgstr ""
+
+msgid "Starting game"
+msgstr ""
+
+msgid "Saving recent games"
+msgstr ""
+
+msgid "Setting the video mode"
+msgstr ""
+
+msgid "Applying cheats"
+msgstr ""
+
+msgid "Checking game"
+msgstr ""
+
+msgid "Preparing game files"
+msgstr ""
+
+msgid "Setting up audio streaming"
+msgstr ""
+
+msgid "Loading game"
+msgstr ""
+
+msgid "Saving recent list"
+msgstr ""
+
+msgid "Checking Game"
+msgstr ""
+
+msgid "Loading DOL"
+msgstr ""
+
+msgid "Loading BS2"
+msgstr ""
+
+msgid "One moment, setting up audio streaming"
+msgstr ""
+
+msgid "Starting app"
+msgstr ""
+
+msgid "Loading app"
+msgstr ""
+
+msgid "NOTHING HERE YET"
+msgstr ""
+
+msgid "WORKING"
+msgstr ""
+
+msgid "NEEDS ATTENTION"
+msgstr ""
+
+msgid "INFORMATION"
+msgstr ""
+
+msgid "This game doesn't let its save move"
+msgstr ""
+
+msgid "No memory card in %s"
+msgstr ""
+
+msgid "%s can't be written"
+msgstr ""
+
+msgid "%s already has this save"
+msgstr ""
+
+msgid "%s has %u saves"
+msgstr ""
+
+msgid "%s has %d free block; this needs %u"
+msgstr ""
+
+msgid "%s has %d free blocks; this needs %u"
+msgstr ""
+
+msgid "Unavailable"
+msgstr ""
+
+msgid "None stored"
+msgstr ""
+
+msgid "Paused: UI Motion Off"
+msgstr ""
+
+msgid "Animated"
+msgstr ""
+
+msgid "Static"
+msgstr ""
+
+msgid "Card image ready"
+msgstr ""
+
+msgid "This card image has not been formatted"
+msgstr ""
+
+msgid "This is not a supported card image"
+msgstr ""
+
+msgid "This card image's header is invalid"
+msgstr ""
+
+msgid "This card image's directory or block map is invalid"
+msgstr ""
+
+msgid "This card image's saves do not match its block map"
+msgstr ""
+
+msgid "This card image could not be read"
+msgstr ""
+
+msgid "The card image already has this save"
+msgstr ""
+
+msgid "The card image has 127 saves"
+msgstr ""
+
+msgid "The card image has too few free blocks"
+msgstr ""
+
+msgid "The save is no longer on the card image"
+msgstr ""
+
+msgid "Card images on this device can't be changed"
+msgstr ""
+
+msgid "The card image couldn't be written"
+msgstr ""
+
+msgid "The card image didn't read back the same"
+msgstr ""
+
+msgid "This card image could not be opened"
+msgstr ""
+
+msgid "Quick"
+msgstr ""
+
+msgid "Quick Settings"
+msgstr ""
+
+msgid "What you change between games."
+msgstr ""
+
+msgid "Defaults"
+msgstr ""
+
+msgid "What every game starts with, unless it has its own."
+msgstr ""
+
+msgid "Setup"
+msgstr ""
+
+msgid "Set once. Press A to open a section."
+msgstr ""
+
+msgid "Display"
+msgstr ""
+
+msgid "Video mode, cable, and TV."
+msgstr ""
+
+msgid "Console"
+msgstr ""
+
+msgid "Colors, cube icons, sound, language, and system."
+msgstr ""
+
+msgid "Storage"
+msgstr ""
+
+msgid "Settings device, SD cards, and the disc drive."
+msgstr ""
+
+msgid "Network"
+msgstr ""
+
+msgid "Adapter, file servers, and RetroTINK-4K."
+msgstr ""
+
+msgid "Library"
+msgstr ""
+
+msgid "Layout and folders, the recent list, and files."
+msgstr ""
+
+msgid "Developer"
+msgstr ""
+
+msgid "USB Gecko, memory, and debugging."
+msgstr ""
+
+msgid "Game Settings"
+msgstr ""
+
+msgid "Saved for this game only."
+msgstr ""
+
+msgid "Settings are saved in swiss/settings/global.ini."
+msgstr ""
+
+msgid "No swiss/settings/global.ini yet: using defaults."
+msgstr ""
+
+msgid "No device to save settings to."
+msgstr ""
+
+msgid "OVERVIEW"
+msgstr ""
+
+msgid "Live console, source, output, and build summary."
+msgstr ""
+
+msgid "Hardware identity and low-level revision details."
+msgstr ""
+
+msgid "CONNECTIONS"
+msgstr ""
+
+msgid "Storage and peripherals captured on page entry."
+msgstr ""
+
+msgid "INPUT / OUTPUT"
+msgstr ""
+
+msgid "Controller sockets and active video state."
+msgstr ""
+
+msgid "ABOUT INDIGO"
+msgstr ""
+
+msgid "Version, toolchain, source, and support identity."
+msgstr ""
+
+msgid "CREDITS"
+msgstr ""
+
+msgid "People who made Swiss and Indigo possible."
+msgstr ""
+
+msgid "SUN"
+msgstr ""
+
+msgid "MON"
+msgstr ""
+
+msgid "TUE"
+msgstr ""
+
+msgid "WED"
+msgstr ""
+
+msgid "THU"
+msgstr ""
+
+msgid "FRI"
+msgstr ""
+
+msgid "SAT"
+msgstr ""
+
+msgid "JAN"
+msgstr ""
+
+msgid "FEB"
+msgstr ""
+
+msgid "MAR"
+msgstr ""
+
+msgid "APR"
+msgstr ""
+
+msgid "MAY"
+msgstr ""
+
+msgid "JUN"
+msgstr ""
+
+msgid "JUL"
+msgstr ""
+
+msgid "AUG"
+msgstr ""
+
+msgid "SEP"
+msgstr ""
+
+msgid "OCT"
+msgstr ""
+
+msgid "NOV"
+msgstr ""
+
+msgid "DEC"
+msgstr ""
+
+msgid "TIME UNAVAILABLE"
+msgstr ""
+
+msgid "DATE UNAVAILABLE"
+msgstr ""
+
+msgid "INVALID OFFSET"
+msgstr ""
+
+msgid "%+d°C OFFSET"
+msgstr ""
+
+msgid "L/R  PAGE %d OF %d    B  BACK"
+msgstr ""
+
+msgid "PAGE %d OF %d"
+msgstr ""
+
+msgid "NOT MOUNTED"
+msgstr ""
+
+msgid "READY"
+msgstr ""
+
+msgid "NTSC-J / JAPAN"
+msgstr ""
+
+msgid "NTSC-U / AMERICAS"
+msgstr ""
+
+msgid "PAL / EUROPE"
+msgstr ""
+
+msgid "MPAL / BRAZIL"
+msgstr ""
+
+msgid "REGION UNKNOWN"
+msgstr ""
+
+msgid "Open this folder at every start?\nHome is skipped until you turn it off.\nA  AUTOLOAD    B  CANCEL"
+msgstr ""
+
+msgid "Open this game at every start?\nHome is skipped until you turn it off.\nA  AUTOLOAD    B  CANCEL"
+msgstr ""
+
+msgid "Video Mode: %s\n%s Mode selected."
+msgstr ""
+
+msgid "Video Mode: %s"
+msgstr ""
+
+msgid "Recent:"
+msgstr ""
+
+msgid "Recent entry not found.\nPress A to continue."
+msgstr ""
+
+msgid "Recent device not found.\nPress A to continue."
+msgstr ""
+
+msgid "Saving autoload\205"
+msgstr ""
+
+msgid "read-only"
+msgstr ""
+
+msgid "Program folder"
+msgstr ""
+
+msgid "GameCube disc"
+msgstr ""
+
+msgid "Compressed GameCube disc"
+msgstr ""
+
+msgid "Program"
+msgstr ""
+
+msgid "Firmware update"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Picture"
+msgstr ""
+
+msgid "Text"
+msgstr ""
+
+msgid "File"
+msgstr ""
+
+msgid "L  Choose storage"
+msgstr ""
+
+msgid "Choose storage"
+msgstr ""
+
+msgid "R  Choose storage"
+msgstr ""
+
+msgid "This folder is empty."
+msgstr ""
+
+msgid "What it holds isn't shown here."
+msgstr ""
+
+msgid "GameCube disc  ·  %.4s%.2s%s%.*s"
+msgstr ""
+
+msgid "HIDDEN"
+msgstr ""
+
+msgid "On %s  \233  %s"
+msgstr ""
+
+msgid "Swiss can't start a compressed disc."
+msgstr ""
+
+msgid "Games start on the left. Y swaps the two sides."
+msgstr ""
+
+msgid "Hold L and press A to delete."
+msgstr ""
+
+msgid "It's already in %s."
+msgstr ""
+
+msgid "%s %s to %s"
+msgstr ""
+
+msgid "Moving"
+msgstr ""
+
+msgid "Copying"
+msgstr ""
+
+msgid "Copy to %s?"
+msgstr ""
+
+msgid "To %s  \233  %s  ·  %s free"
+msgstr ""
+
+msgid "To %s  \233  %s"
+msgstr ""
+
+msgid "%s isn't ready, so the sides can't swap."
+msgstr ""
+
+msgid "Choose a Device"
+msgstr ""
+
+msgid "Storage Devices"
+msgstr ""
+
+msgid "Select a storage device to browse its folders"
+msgstr ""
+
+msgid "Auto (Find a Games Folder)"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "A  Select Device"
+msgstr ""
+
+msgid "Select Device"
+msgstr ""
+
+msgid "This device could not be read.\nA  OK"
+msgstr ""
+
+msgid "Use %s"
+msgstr ""
+
+msgid "Current"
+msgstr ""
+
+msgid "Parent"
+msgstr ""
+
+msgid "Switch Device..."
+msgstr ""
+
+msgid "Device"
+msgstr ""
+
+msgid "A  Open / Select   X  Use Folder   Y  Device"
+msgstr ""
+
+msgid "Open / Select"
+msgstr ""
+
+msgid "Use Folder"
+msgstr ""
+
+msgid "Resetting RP2040"
+msgstr ""
+
+msgid "Return to parent"
+msgstr ""
+
+msgid "A  RETURN"
+msgstr ""
+
+msgid "GAME FOLDER"
+msgstr ""
+
+msgid "%s  |  A OPEN"
+msgstr ""
+
+msgid "GAME IMAGE  |  %s"
+msgstr ""
+
+msgid "No supported game image was found in this folder."
+msgstr ""
+
+msgid "This folder contains more than one possible game image."
+msgstr ""
+
+msgid "The game image ID does not match the folder ID."
+msgstr ""
+
+msgid "A game image in this folder is invalid or unreadable."
+msgstr ""
+
+msgid "This game folder could not be opened safely."
+msgstr ""
+
+msgid "OPENING GAME"
+msgstr ""
+
+msgid "Checking this folder for a safe game image."
+msgstr ""
+
+msgid "Your Library selection and source stay in place."
+msgstr ""
+
+msgid "CAN'T OPEN THIS GAME"
+msgstr ""
+
+msgid "Nothing changed. Choose another title or repair the folder."
+msgstr ""
+
+msgid "A / B  RETURN TO LIBRARY"
+msgstr ""
+
+msgid "X  Choose this folder"
+msgstr ""
+
+msgid "Choose this folder"
+msgstr ""
+
+msgid "Select a DOL    B  Boot normally"
+msgstr ""
+
+msgid "Boot normally"
+msgstr ""
+
+msgid "Failed to read FST!"
+msgstr ""
+
+msgid "Loading DOL\nDo not remove %s"
+msgstr ""
+
+msgid "Failed to read patched file!"
+msgstr ""
+
+msgid "Failed integrity check in patched file!\nPlease test %s for defects."
+msgstr ""
+
+msgid "Failed to read DOL!"
+msgstr ""
+
+msgid "Failed integrity check!"
+msgstr ""
+
+msgid "Failed to decompress DOL!"
+msgstr ""
+
+msgid "Loading BS2\nDo not remove %s"
+msgstr ""
+
+msgid "Failed to read BS2!"
+msgstr ""
+
+msgid "Unknown BS2"
+msgstr ""
+
+msgid "Exhausted reserved memory.\nAn SD Card Adapter is necessary in order\nfor patches to reserve additional memory."
+msgstr ""
+
+msgid "Something went wrong.\nPlease open an issue with your hardware\nconfiguration and Swiss settings."
+msgstr ""
+
+msgid "Cheat engine safety check failed.\nNo code list was installed."
+msgstr ""
+
+msgid "DOL is too big. Press A."
+msgstr ""
+
+msgid "Failed to read DOL. Press A."
+msgstr ""
+
+msgid "DOL is corrupted. Press A."
+msgstr ""
+
+msgid "Saving recent list\205"
+msgstr ""
+
+msgid "Manage %s:"
+msgstr ""
+
+msgid "Directory"
+msgstr ""
+
+msgid "X  Copy    "
+msgstr ""
+
+msgid "Y  Move    "
+msgstr ""
+
+msgid "Z  Delete    "
+msgstr ""
+
+msgid "R  Rename    "
+msgstr ""
+
+msgid "L  Unhide"
+msgstr ""
+
+msgid "L  Hide"
+msgstr ""
+
+msgid "B  Return"
+msgstr ""
+
+msgid "Return"
+msgstr ""
+
+msgid "Move this file?\nIt is removed from here once copied.\nA  MOVE    B  CANCEL"
+msgstr ""
+
+msgid "Hide this file?\nIt shows only with Show hidden files on.\nA  HIDE    B  CANCEL"
+msgstr ""
+
+msgid "Hide this folder?\nIt shows only with Show hidden files on.\nA  HIDE    B  CANCEL"
+msgstr ""
+
+msgid "Delete this file?\n \nPress L + A to continue, or B to cancel."
+msgstr ""
+
+msgid "Delete this folder and all it holds?\n \nPress L + A to continue, or B to cancel."
+msgstr ""
+
+msgid "%s renamed!\nPress A to continue."
+msgstr ""
+
+msgid "Move Failed! Press A to continue"
+msgstr ""
+
+msgid "Couldn't rename it."
+msgstr ""
+
+msgid "Deleting\205"
+msgstr ""
+
+msgid "%s %s\nPress A to continue."
+msgstr ""
+
+msgid "deleted successfully"
+msgstr ""
+
+msgid "failed to delete!"
+msgstr ""
+
+msgid "Couldn't delete it."
+msgstr ""
+
+msgid "The file was deleted."
+msgstr ""
+
+msgid "The folder was deleted."
+msgstr ""
+
+msgid "Failed to init destination device! (%u)\nPress A to continue."
+msgstr ""
+
+msgid "File exists:"
+msgstr ""
+
+msgid "A  Rename    Z  Overwrite"
+msgstr ""
+
+msgid "Overwrite"
+msgstr ""
+
+msgid "Can't overwrite a file with itself!"
+msgstr ""
+
+msgid "That's the same file."
+msgstr ""
+
+msgid "Failed to delete the existing file!\nPress A to continue."
+msgstr ""
+
+msgid "Couldn't replace it."
+msgstr ""
+
+msgid "The file there couldn't be removed."
+msgstr ""
+
+msgid "File name too long!"
+msgstr ""
+
+msgid "Its name is too long for another copy."
+msgstr ""
+
+msgid "Too many copies!"
+msgstr ""
+
+msgid "There are 99 copies of it there already."
+msgstr ""
+
+msgid "File moved! Press A to continue"
+msgstr ""
+
+msgid "Couldn't move it."
+msgstr ""
+
+msgid "The file that was there is gone already."
+msgstr ""
+
+msgid "Copying to: %s"
+msgstr ""
+
+msgid "Failed to Read! (%d %d)\n%s"
+msgstr ""
+
+msgid "Failed to Write! (%d %d)\n%s"
+msgstr ""
+
+msgid "Failed to Write! (%d)\n%s"
+msgstr ""
+
+msgid "Move Complete!"
+msgstr ""
+
+msgid "Copy Complete.\nPress A to continue"
+msgstr ""
+
+msgid "%s cancelled.\nPress A to continue"
+msgstr ""
+
+msgid "Verifying\205"
+msgstr ""
+
+msgid "Passed verification!\nPress A to continue."
+msgstr ""
+
+msgid "Failed verification!\nPress A to continue."
+msgstr ""
+
+msgid "Setup base offset please Wait\205"
+msgstr ""
+
+msgid "Invalid or Corrupt File!"
+msgstr ""
+
+msgid "Invalid or Corrupt File! (Fake SD Card?)"
+msgstr ""
+
+msgid "Please reconvert to NKit.iso using\nNKit bundled with this Swiss release."
+msgstr ""
+
+msgid "File is not playable in NKit.iso format.\nPlease convert back to ISO using NKit."
+msgstr ""
+
+msgid "File is a bad dump and is not playable.\nPlease attempt recovery using NKit."
+msgstr ""
+
+msgid "File is a bad dump, but may be playable.\nPlease attempt recovery using NKit."
+msgstr ""
+
+msgid "Device does not support audio streaming.\nThis may impact playability."
+msgstr ""
+
+msgid "Device is operating in a degraded state.\nThis may impact playability."
+msgstr ""
+
+msgid "Device does not support clean boot."
+msgstr ""
+
+msgid "Failed to setup the file (too fragmented?)"
+msgstr ""
+
+msgid "Applied %i cheats"
+msgstr ""
+
+msgid "Selected cheats exceed WiiRD capacity.\nNo cheats will be applied."
+msgstr ""
+
+msgid "Invalid DOL"
+msgstr ""
+
+msgid "Update the FlippyDrive with this file?\nA  UPDATE    B  CANCEL"
+msgstr ""
+
+msgid "File Size must be 0x1D0000 bytes!"
+msgstr ""
+
+msgid "Write this file to the WiiKey's flash?\nA  FLASH    B  CANCEL"
+msgstr ""
+
+msgid "Reading Flash File\205"
+msgstr ""
+
+msgid "Didn't find a firmware file, flashing menu only."
+msgstr ""
+
+msgid "Found firmware file, this will be flashed too."
+msgstr ""
+
+msgid "Flashing Complete !!"
+msgstr ""
+
+msgid "Device does not support disc images."
+msgstr ""
+
+msgid "Compressed disc images must be\ndecompressed using NKit or Dolphin."
+msgstr ""
+
+msgid "Unknown File Type!"
+msgstr ""
+
+msgid "Checking Game\205"
+msgstr ""
+
+msgid "Size: "
+msgstr ""
+
+msgid "Position on Flash: %08X"
+msgstr ""
+
+msgid "Partition: %i, ISO: %i"
+msgstr ""
+
+msgid "Position on Card: %08X"
+msgstr ""
+
+msgid "(R) Verify data integrity"
+msgstr ""
+
+msgid "Game ID: [%.6s] Audio Streaming: [%s]"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Unused"
+msgstr ""
+
+msgid "A firmware update is required."
+msgstr ""
+
+msgid "Disc %i/%i [Found: %s]"
+msgstr ""
+
+msgid "Revision %X"
+msgstr ""
+
+msgid "Z  Load at startup [Current: %s]"
+msgstr ""
+
+msgid "Load at startup [Current: %s]"
+msgstr ""
+
+msgid "L+A  Clean Boot"
+msgstr ""
+
+msgid "Clean Boot"
+msgstr ""
+
+msgid "    L+A  Clean Boot"
+msgstr ""
+
+msgid "X  Settings    Y  Cheats"
+msgstr ""
+
+msgid "    B  Exit"
+msgstr ""
+
+msgid "Exit"
+msgstr ""
+
+msgid "    A  Clean Boot"
+msgstr ""
+
+msgid "    A  Boot"
+msgstr ""
+
+msgid "Boot"
+msgstr ""
+
+msgid "Save Folder"
+msgstr ""
+
+msgid "Waiting for the memory card\205"
+msgstr ""
+
+msgid "The memory card is still changing to this game's\ncard. Try again in a moment.\nA  OK"
+msgstr ""
+
+msgid "the save"
+msgstr ""
+
+msgid "Start with %s from %s?\n%s's own copy of it goes to the Save Folder first.\nA  LOAD    B  KEEP"
+msgstr ""
+
+msgid "Start with %s from %s?\nIt goes on the memory card in %s.\nA  LOAD    B  KEEP"
+msgstr ""
+
+msgid "A memory card changed while the question was up.\nLook at the saves again, then launch.\nA  OK"
+msgstr ""
+
+msgid "Loading save\205"
+msgstr ""
+
+msgid "The save didn't go on the card.\n%s\nA  OK"
+msgstr ""
+
+msgid "%.6s  |  %s  |  DISC %u/%u  |  REGION %c"
+msgstr ""
+
+msgid "Can't load device while HTTP is processing!"
+msgstr ""
+
+msgid "Setting up device"
+msgstr ""
+
+msgid "You can set \223System Boot Mode\224 to Production\nto restore the GameCube logo screen."
+msgstr ""
+
+msgid "A firmware update is required.\nflippydrive.com/updates"
+msgstr ""
+
+msgid "A firmware update is available.\nflippydrive.com/updates"
+msgstr ""
+
+msgid "A firmware update is available.\ngc-loader.com/firmware-updates"
+msgstr ""
+
+msgid "A firmware update is available.\ngc-loader.com/firmware-updates-hw2"
+msgstr ""
+
+msgid "Detecting devices\205\nThis can be skipped by holding B next time"
+msgstr ""
+
+msgid "Please move %s to Slot B"
+msgstr ""
+
+msgid "Migrating settings to new format."
+msgstr ""
+
+msgid "Loading settings"
+msgstr ""
+
+msgid "Time Zone not recognized.\nCheck the location name and capitalization,\nor leave it blank to keep the current offset."
+msgstr ""
+
+msgid "System Date:"
+msgstr ""
+
+msgid "System Time:"
+msgstr ""
+
+msgid "System Date (YYYY-MM-DD)"
+msgstr ""
+
+msgid "System Time (HH:MM:SS)"
+msgstr ""
+
+msgid "L/R  Cursor    START  Set clock    B  Discard"
+msgstr ""
+
+msgid "Enter a valid console date as YYYY-MM-DD."
+msgstr ""
+
+msgid "Enter a valid console time as HH:MM:SS."
+msgstr ""
+
+msgid "Could not set the console clock. Try again."
+msgstr ""
+
+msgid "System Date:\n\nEnter the local date as YYYY-MM-DD.\nThe time of day keeps running."
+msgstr ""
+
+msgid "System Time:\n\nEnter the local time as HH:MM:SS in 24-hour format.\nThe date stays the same."
+msgstr ""
+
+msgid "Manual"
+msgstr ""
+
+msgid "Manual Clock"
+msgstr ""
+
+msgid "Choose the date or time to edit."
+msgstr ""
+
+msgid "Auto Clock"
+msgstr ""
+
+msgid "Choose the time zone and time server."
+msgstr ""
