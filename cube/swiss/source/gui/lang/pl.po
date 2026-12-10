@@ -1922,484 +1922,484 @@ msgid "Load GameCube Main Menu:"
 msgstr "Załaduj menu główne GameCube:"
 
 msgid "Emulate Memory Card:"
-msgstr ""
+msgstr "Emuluj kartę pamięci:\n\nGry zapisują dane na obrazie karty pamięci na urządzeniu, z którego\nzostały uruchomione, zamiast na prawdziwej karcie pamięci. Wymaga urządzenia,\nktóre obsługuje tę funkcję."
 
 msgid "Disable MemCard PRO GameID:"
-msgstr ""
+msgstr "Wyłącz GameID MemCard PRO:\n\nPrzestaje przekazywać MemCard PRO lub zgodnej karcie w tym gnieździe\ninformację o uruchamianej grze, dzięki czemu pozostaje ona na bieżącej karcie."
 
 msgid "Disable Video Patches:"
-msgstr ""
+msgstr "Wyłącz poprawki wideo:\n\nBrak - zastosuj poprawki wideo Swiss, w tym poprawki dla konkretnych gier (domyślne)\nGra - pomiń tylko poprawki dla konkretnych gier\nWszystkie - nie stosuj żadnych poprawek wideo. Wymuszone tryby obrazu\ni pozostałe ustawienia obrazu nie będą wtedy działać."
 
 msgid "Force Video Active:"
-msgstr ""
+msgstr "Wymuś aktywne wideo:\n\nObejście dla serii oprogramowania GCVideo-DVI 3.0,\nniepotrzebne w wersji 3.1 i nowszych."
 
 msgid "Pause for resolution change:"
-msgstr ""
+msgstr "Pauza przy zmianie rozdzielczości:\n\nPo zmianie aktywnej rozdzielczości obrazu gra zostanie wstrzymana\nna 2 sekundy."
 
 msgid "Auto-load cheats:"
-msgstr ""
+msgstr "Automatycznie ładuj kody:\n\nJeśli ta opcja jest włączona i znaleziono plik kodów dla danej gry,\nnp. /swiss/cheats/GPOP8D.txt (na zgodnym urządzeniu),\nwszystkie wcześniej włączone kody zostaną ponownie aktywowane."
 
 msgid "WiiRD debugging:"
-msgstr ""
+msgstr "Debugowanie WiiRD:\n\nWyłączone - uruchamiaj normalnie (domyślne)\nWłączone - uruchamia grę z włączonym i wstrzymanym debugerem WiiRD\n\nDebuger WiiRD zajmuje więcej pamięci i może powodować problemy."
 
 msgid "Reset to defaults"
-msgstr ""
+msgstr "Przywróć ustawienia domyślne"
 
 msgid "Force NTSC Video Mode:"
-msgstr ""
+msgstr "Wymuś tryb wideo NTSC:\n\nTryb wideo, w którym uruchamiają się gry inne niż PAL, chyba że własne\nustawienia gry określają inaczej. Auto zachowuje tryb gry."
 
 msgid "Force PAL Video Mode:"
-msgstr ""
+msgstr "Wymuś tryb wideo PAL:\n\nTryb wideo, w którym uruchamiają się gry PAL, chyba że własne ustawienia\ngry określają inaczej. Auto zachowuje tryb gry."
 
 msgid "Force Horizontal Scale:"
-msgstr ""
+msgstr "Wymuś skalę poziomą:\n\nOkreśla poziome skalowanie obrazu.\nAuto - zachowaj skalowanie gry (domyślne)\n1:1 - bez skalowania poziomego\n11:10, 9:8 - stałe proporcje\n640px do 720px - stała szerokość wyjściowa"
 
 msgid "Force Vertical Offset:"
-msgstr ""
+msgstr "Wymuś przesunięcie pionowe:\n\n+0 - wartość standardowa (domyślna)\n-2 - zgodność z GCVideo-DVI (480i)\n-3 - zgodność z GCVideo-DVI\n-4 - zgodność z GCVideo-DVI (240p)\n-12 - Datapath VisionRGB (480p)"
 
 msgid "Force Vertical Filter:"
-msgstr ""
+msgstr "Wymuś filtr pionowy:\n\nDla 480i i 576i:\n Auto - bez zmian (domyślne)\n\nDla 240p i 288p:\n Auto - odpowiednik 0 (domyślne)\n 0 - mieszanie 50%/50% z niższymi liniami\n 1 - mieszanie 50%/50% z wyższymi liniami\n 2 - odrzucanie parzystych linii\n\nDla pozostałych trybów wideo:\n Auto - odpowiednik 0 (domyślne)\n 0 - tylko rozwiązywanie 3×MSAA\n 1 - mieszanie 18,75%/62,5%/18,75%\n 2 - mieszanie 25%/50%/25% (redukcja migotania)"
 
 msgid "Force Field Rendering:"
-msgstr ""
+msgstr "Wymuś renderowanie pól:\n\nAuto - zachowaj wybór gry (domyślne)\nWł. - rysuj osobno każde pole obrazu z przeplotem\nWył. - rysuj całe klatki\nTAA - renderowanie z przesunięciem używane przez niektóre gry do antyaliasingu"
 
 msgid "Fix Pixel Center:"
-msgstr ""
+msgstr "Popraw środek piksela:\n\nNie mylić z opcją \"480p Pixel Fix\" na Wii."
 
 msgid "Alpha Dithering:"
-msgstr ""
+msgstr "Rozpraszanie alfa:\n\nWł. - zachowaj dithering dodawany przez GameCube do mieszanych efektów\n(dom yślne)\nWył. - wyłącz go. W obrazie cyfrowym może być widoczny jako drobny wzór kropek."
 
 msgid "Force Anisotropic Filter:"
-msgstr ""
+msgstr "Wymuś filtrowanie anizotropowe:\n\nUkład próbkowania tekstur GameCube jest zoptymalizowany pod kątem\nfiltrowania trójliniowego tekstur 16 bpp i dwuliniowego tekstur 32 bpp.\n\nPo włączeniu filtrowania anizotropowego wydajność może gwałtownie spaść,\ndlatego używaj tej opcji ostrożnie."
 
 msgid "Force Widescreen:"
-msgstr ""
+msgstr "Wymuś obraz panoramiczny:\n\nRozciąga gry przygotowane dla 4:3, aby wypełniały ekran 16:9.\n3D - poszerza tylko widok 3D\n2D+3D - poszerza także menu 2D i elementy ekranowe\nUstaw telewizor na 16:9. Krawędzie w niektórych grach mogą wyglądać nieprawidłowo."
 
 msgid "Force Polling Rate:"
-msgstr ""
+msgstr "Wymuś częstotliwość odpytywania:\n\nVSync - najwyższa zgodność\n1000Hz - najmniejsze opóźnienie wejścia"
 
 msgid "Invert Camera Stick:"
-msgstr ""
+msgstr "Odwróć drążek kamery:\n\nNie - pozostaw drążek C bez zmian (domyślne)\nX - odwróć oś X drążka C\nY - odwróć oś Y drążka C\nX&Y - odwróć obie osie drążka C"
 
 msgid "Swap Camera Stick:"
-msgstr ""
+msgstr "Zamień drążek kamery:\n\nNie - pozostaw drążek C bez zmian (domyślne)\nX - zamień oś X drążka C z drążkiem sterowania\nY - zamień oś Y drążka C z drążkiem sterowania\nX&Y - zamień obie osie drążka C z drążkiem sterowania"
 
 msgid "Digital Trigger Level:"
-msgstr ""
+msgstr "Poziom wyzwalacza cyfrowego:\n\nUstawia próg, przy którym przycisk L/R jest uznawany za wciśnięty do końca."
 
 msgid "Emulate Audio Streaming:"
-msgstr ""
+msgstr "Emuluj strumieniowanie audio:\n\nStrumieniowanie audio to funkcja sprzętowa, która pozwala napędowi\nodtwarzać w tle skompresowaną ścieżkę dźwiękową.\n\nEmulacja jest konieczna dla urządzeń niepodłączonych do interfejsu DVD\nlub takich, które nie obsługują tej funkcji."
 
 msgid "Emulate Read Speed:"
-msgstr ""
+msgstr "Emuluj prędkość odczytu:\n\nNie - rozpocznij transfer natychmiast (domyślne)\nTak - opóźnij transfer, aby symulować napęd GameCube\nWii - opóźnij transfer, aby symulować napęd Wii\n\nJest to konieczne, aby uniknąć błędów programistycznych ukrytych przez\noryginalny nośnik, a także w speedrunach."
 
 msgid "Emulate Broadband Adapter:"
-msgstr ""
+msgstr "Emuluj adapter szerokopasmowy:\n\nDostępne tylko dla protokołu FSP lub zainicjalizowanego modułu\nETH2GC/GCNET, o ile pozwalają na to ograniczenia pamięci.\n\nPakiety nieprzeznaczone dla hiperwizora są przekazywane do wirtualnego MAC.\nWirtualny adres MAC jest taki sam jak fizyczny. Fizyczny MAC/PHY\nzachowuje konfigurację Swiss, w tym szybkość łącza."
 
 msgid "Disable Memory Card:"
-msgstr ""
+msgstr "Wyłącz kartę pamięci:\n\nNiektóre gry działają nieprawidłowo, gdy w gniazdach karty pamięci\nznajdują się nieoczekiwane urządzenia. Po wybraniu urządzenie zostanie\nukryte przed grą, jeśli było podłączone podczas uruchamiania."
 
 msgid "Hypervisor:"
-msgstr ""
+msgstr "Hiperwizor:\n\nWł. - działają funkcje i poprawki błędów wymagające hiperwizora,\na także wstępne poprawianie i trwałość poprawek (domyślne)\nWył. - wyłącza wszystkie te funkcje\n\nDostępne tylko dla urządzeń podłączonych do interfejsu DVD."
 
 msgid "Prefer Clean Boot:"
-msgstr ""
+msgstr "Preferuj czysty rozruch:\n\nPo włączeniu GameCube zostanie zresetowany, a gra uruchomiona\nstandardową procedurą bez wprowadzania zmian.\nMogą obowiązywać ograniczenia regionu.\n\nDostępne tylko dla urządzeń podłączonych do interfejsu DVD."
 
 msgid "RetroTINK-4K Profile:"
-msgstr ""
+msgstr "Profil RetroTINK-4K:\n\nWysyła polecenie przycisku profilu przez skonfigurowane połączenie\nTCP ser2net z portem szeregowym urządzenia RetroTINK-4K."
 
 msgid "Game Language:"
-msgstr ""
+msgstr "Język gry:\n\nJęzyk używany przez tę grę. Domyślnie zgodny z Językiem systemu.\nMa znaczenie głównie dla gier PAL zawierających kilka wersji językowych."
 
 msgid "Force Video Mode:"
-msgstr ""
+msgstr "Wymuś tryb wideo:\n\nTryb wideo, w którym rozpocznie się ta gra. Auto zachowuje własny tryb gry.\nNiektóre tryby są dostępne tylko z przewodem komponentowym lub cyfrowym."
 
 msgid "A  Open"
-msgstr ""
+msgstr "A  Otwórz"
 
 msgid "A  Edit"
-msgstr ""
+msgstr "A  Edytuj"
 
 msgid "Edit"
-msgstr ""
+msgstr "Edytuj"
 
 msgid "A  Reset"
-msgstr ""
+msgstr "A  Resetuj"
 
 msgid "A  Apply"
-msgstr ""
+msgstr "A  Zastosuj"
 
 msgid "Apply"
-msgstr ""
+msgstr "Zastosuj"
 
 msgid "A  Choose"
-msgstr ""
+msgstr "A  Wybierz"
 
 msgid "Choose"
-msgstr ""
+msgstr "Wybierz"
 
 msgid "A  Change"
-msgstr ""
+msgstr "A  Zmień"
 
 msgid "Change"
-msgstr ""
+msgstr "Zmień"
 
 msgid "Y  Help"
-msgstr ""
+msgstr "Y  Pomoc"
 
 msgid "Help"
-msgstr ""
+msgstr "Pomoc"
 
 msgid "%s (%s) - A chooses a folder; Left/Right changes device."
-msgstr ""
+msgstr "%s (%s) - A wybiera folder; Lewo/Prawo zmienia urządzenie."
 
 msgid "Auto: the first /games found - A chooses a folder instead."
-msgstr ""
+msgstr "Automatycznie: pierwszy znaleziony folder /games - A pozwala wybrać inny folder."
 
 msgid "Not applied yet: A switches to it, then asks whether to keep it."
-msgstr ""
+msgstr "Nie zastosowano: A przełącza tryb, a następnie pyta, czy go zachować."
 
 msgid "X  Default"
-msgstr ""
+msgstr "X  Domyślne"
 
 msgid "A  Save"
-msgstr ""
+msgstr "A  Zapisz"
 
 msgid "Keeps every change and closes Settings."
-msgstr ""
+msgstr "Zapisuje wszystkie zmiany i zamyka Ustawienia."
 
 msgid "A  Discard"
-msgstr ""
+msgstr "A  Odrzuć"
 
 msgid "Puts back everything changed since Settings opened, and closes it."
-msgstr ""
+msgstr "Przywraca wszystkie zmiany wprowadzone od otwarcia Ustawień i zamyka je."
 
 msgid "In the \223GCDigital Settings\224 menu,\nset \223Use console DE\224 to %s."
-msgstr ""
+msgstr "W menu \"GCDigital Settings\"\nustaw opcję \"Use console DE\" na %s."
 
 msgid "In the GCVideo \223Advanced Settings\224\nmenu, set \223Fix Resolution\224 to %s."
-msgstr ""
+msgstr "W menu \"Advanced Settings\" GCVideo\nustaw opcję \"Fix Resolution\" na %s."
 
 msgid "Flatten directory"
-msgstr ""
+msgstr "Spłaszcz katalog"
 
 msgid "IPv4 Address"
-msgstr ""
+msgstr "Adres IPv4"
 
 msgid "IPv4 Netmask"
-msgstr ""
+msgstr "Maska IPv4"
 
 msgid "IPv4 Gateway"
-msgstr ""
+msgstr "Brama IPv4"
 
 msgid "NTP Server IP"
-msgstr ""
+msgstr "Adres IP serwera NTP"
 
 msgid "Time Zone (e.g. America/Denver)"
-msgstr ""
+msgstr "Strefa czasowa (np. Europe/Warsaw)"
 
 msgid "FSP Host IP"
-msgstr ""
+msgstr "Adres IP hosta FSP"
 
 msgid "FSP Port"
-msgstr ""
+msgstr "Port FSP"
 
 msgid "FSP Password"
-msgstr ""
+msgstr "Hasło FSP"
 
 msgid "FSP Path MTU"
-msgstr ""
+msgstr "MTU ścieżki FSP"
 
 msgid "FTP Host IP"
-msgstr ""
+msgstr "Adres IP hosta FTP"
 
 msgid "FTP Port"
-msgstr ""
+msgstr "Port FTP"
 
 msgid "FTP Username"
-msgstr ""
+msgstr "Nazwa użytkownika FTP"
 
 msgid "FTP Password"
-msgstr ""
+msgstr "Hasło FTP"
 
 msgid "SMB Host IP"
-msgstr ""
+msgstr "Adres IP hosta SMB"
 
 msgid "SMB Share"
-msgstr ""
+msgstr "Udział SMB"
 
 msgid "SMB Username"
-msgstr ""
+msgstr "Nazwa użytkownika SMB"
 
 msgid "SMB Password"
-msgstr ""
+msgstr "Hasło SMB"
 
 msgid "RetroTINK-4K Host IP"
-msgstr ""
+msgstr "Adres IP hosta RetroTINK-4K"
 
 msgid "RetroTINK-4K Port"
-msgstr ""
+msgstr "Port RetroTINK-4K"
 
 msgid "Turning this on globally may cause certain\ngames to crash from resource exhaustion."
-msgstr ""
+msgstr "Włączenie tej opcji globalnie może spowodować awarię niektórych\ngier z powodu wyczerpania zasobów."
 
 msgid "Reset everything on this screen to its default?\nA  RESET    B  KEEP"
-msgstr ""
+msgstr "Przywrócić wszystkie ustawienia na tym ekranie do wartości domyślnych?\nA  RESETUJ    B  ZACHOWAJ"
 
 msgid "KEEP"
-msgstr ""
+msgstr "ZACHOWAJ"
 
 msgid "Keep %s %s?\nIt changes back by itself in %d s.\nA  KEEP    B  CHANGE BACK"
-msgstr ""
+msgstr "Zachować %s %s?\nUstawienie samo się cofnie za %d s.\nA  ZACHOWAJ    B  COFNIJ"
 
 msgid "CHANGE BACK"
-msgstr ""
+msgstr "COFNIJ"
 
 msgid "Saving changes\205"
-msgstr ""
+msgstr "Zapisywanie zmian\205"
 
 msgid "Successfully saved configuration!"
-msgstr ""
+msgstr "Konfiguracja została zapisana!"
 
 msgid "Failed to save configuration!"
-msgstr ""
+msgstr "Nie udało się zapisać konfiguracji!"
 
 msgid "Other storage"
-msgstr ""
+msgstr "Inny nośnik"
 
 msgid "the top"
-msgstr ""
+msgstr "na górze"
 
 msgid "Up to %.*s"
-msgstr ""
+msgstr "Do %.*s"
 
 msgid "block"
-msgstr ""
+msgstr "blok"
 
 msgid "blocks"
-msgstr ""
+msgstr "bloki"
 
 msgid " bytes"
-msgstr ""
+msgstr " bajtów"
 
 msgid "Partition %d, ISO %d"
-msgstr ""
+msgstr "Partycja %d, ISO %d"
 
 msgid "Can't start · %s"
-msgstr ""
+msgstr "Nie można uruchomić · %s"
 
 msgid "Z  Actions   "
-msgstr ""
+msgstr "Z  Czynności   "
 
 msgid "L+A  Delete"
-msgstr ""
+msgstr "L+A  Usuń"
 
 msgid "Delete"
-msgstr ""
+msgstr "Usuń"
 
 msgid "B  Home"
-msgstr ""
+msgstr "B  Ekran główny"
 
 msgid "X  Up   B  Home"
-msgstr ""
+msgstr "X  W górę   B  Ekran główny"
 
 msgid "Z  Autoload off   "
-msgstr ""
+msgstr "Z  Autostart wył.   "
 
 msgid "Autoload off"
-msgstr ""
+msgstr "Autostart wył."
 
 msgid "Z  Autoload   "
-msgstr ""
+msgstr "Z  Autostart   "
 
 msgid "Autoload"
-msgstr ""
+msgstr "Autostart"
 
 msgid "A  Details"
-msgstr ""
+msgstr "A  Szczegóły"
 
 msgid "Details"
-msgstr ""
+msgstr "Szczegóły"
 
 msgid "A  Start"
-msgstr ""
+msgstr "A  Uruchom"
 
 msgid "Start"
-msgstr ""
+msgstr "Uruchom"
 
 msgid "A  Actions   "
-msgstr ""
+msgstr "A  Czynności   "
 
 msgid "This storage"
-msgstr ""
+msgstr "Ten nośnik"
 
 msgid "The network adapter is in use on the other side."
-msgstr ""
+msgstr "Adapter sieciowy jest używany po drugiej stronie."
 
 msgid "%s is open on the other side."
-msgstr ""
+msgstr "%s jest otwarty po drugiej stronie."
 
 msgid "%s isn't ready."
-msgstr ""
+msgstr "%s nie jest gotowy."
 
 msgid "Couldn't read %s."
-msgstr ""
+msgstr "Nie udało się odczytać %s."
 
 msgid "its top folder"
-msgstr ""
+msgstr "jego folder nadrzędny"
 
 msgid "Press R to choose storage."
-msgstr ""
+msgstr "Naciśnij R, aby wybrać nośnik."
 
 msgid "Free space on %s is unknown."
-msgstr ""
+msgstr "Wolne miejsce na %s jest nieznane."
 
 msgid "Needs %s. It fits."
-msgstr ""
+msgstr "Wymaga %s. Mieści się."
 
 msgid "It fits only by replacing the copy already there."
-msgstr ""
+msgstr "Zmiesci się tylko po zastąpieniu istniejącej kopii."
 
 msgid "%s has %s free; this needs %s."
-msgstr ""
+msgstr "Na %s jest %s wolnego miejsca; wymagane jest %s."
 
 msgid "Rename"
-msgstr ""
+msgstr "Zmień nazwę"
 
 msgid "Hide"
-msgstr ""
+msgstr "Ukryj"
 
 msgid "Unhide"
-msgstr ""
+msgstr "Pokaż"
 
 msgid "Folders can't be moved yet."
-msgstr ""
+msgstr "Przenoszenie folderów nie jest jeszcze obsługiwane."
 
 msgid "Folders can't be copied yet."
-msgstr ""
+msgstr "Kopiowanie folderów nie jest jeszcze obsługiwane."
 
 msgid "%s isn't ready. Choose storage with %c."
-msgstr ""
+msgstr "%s nie jest gotowy. Wybierz nośnik przyciskiem %c."
 
 msgid "It's already in this folder."
-msgstr ""
+msgstr "Ten plik już znajduje się w tym folderze."
 
 msgid "Use Memory Cards to copy saves."
-msgstr ""
+msgstr "Użyj funkcji Karty pamięci, aby kopiować zapisy."
 
 msgid "Use Memory Cards to move saves."
-msgstr ""
+msgstr "Użyj funkcji Karty pamięci, aby przenosić zapisy."
 
 msgid "A folder there has the same name."
-msgstr ""
+msgstr "W tym miejscu znajduje się już folder o tej samej nazwie."
 
 msgid "%s is read-only, so it can't be moved off it."
-msgstr ""
+msgstr "%s jest tylko do odczytu, więc nie można go z niego przenieść."
 
 msgid "%s is read-only."
-msgstr ""
+msgstr "%s jest tylko do odczytu."
 
 msgid "%s can't rename files."
-msgstr ""
+msgstr "%s nie obsługuje zmiany nazw plików."
 
 msgid "%s can't hide files."
-msgstr ""
+msgstr "%s nie obsługuje ukrywania plików."
 
 msgid "%s can't delete files."
-msgstr ""
+msgstr "%s nie obsługuje usuwania plików."
 
 msgid "Keep both"
-msgstr ""
+msgstr "Zachowaj oba"
 
 msgid "Replace it"
-msgstr ""
+msgstr "Zastąp"
 
 msgid "There isn't room for both."
-msgstr ""
+msgstr "Brak miejsca na oba pliki."
 
 msgid "right"
-msgstr ""
+msgstr "prawo"
 
 msgid "left"
-msgstr ""
+msgstr "lewo"
 
 msgid "Shown on the right now."
-msgstr ""
+msgstr "Teraz wyświetlany po prawej stronie."
 
 msgid "Shown on the left now. Games start from it."
-msgstr ""
+msgstr "Teraz wyświetlany po lewej stronie. Gry będą uruchamiane z tego nośnika."
 
 msgid "Also open on the %s, in %s. Both sides can show it, each in its own folder."
-msgstr ""
+msgstr "Jest również otwarty po stronie %s, w %s. Obie strony mogą go wyświetlać, każda w swoim folderze."
 
 msgid "Can't open on the %s while %s is open on the %s."
-msgstr ""
+msgstr "Nie można otworzyć po stronie %s, gdy %s jest otwarty po stronie %s."
 
 msgid "Opens on the right."
-msgstr ""
+msgstr "Otwiera się po prawej stronie."
 
 msgid "Becomes the Source: games start from it."
-msgstr ""
+msgstr "Staje się Źródłem: gry będą uruchamiane z tego nośnika."
 
 msgid "Other devices\205"
-msgstr ""
+msgstr "Inne urządzenia\205"
 
 msgid "Every storage that can be written to."
-msgstr ""
+msgstr "Każdy nośnik, na którym można zapisywać."
 
 msgid "Every storage, with each one's settings."
-msgstr ""
+msgstr "Każdy nośnik wraz z jego własnymi ustawieniami."
 
 msgid "Copy puts a copy in %s  \233  %s. It stays here."
-msgstr ""
+msgstr "Kopiuj tworzy kopię w %s  \233  %s. Oryginał pozostaje tutaj."
 
 msgid "Move puts it in %s  \233  %s and takes it off %s."
-msgstr ""
+msgstr "Przenieś przenosi plik do %s  \233  %s i usuwa go z %s."
 
 msgid "Rename gives it a new name."
-msgstr ""
+msgstr "Zmień nazwę nadaje mu nową nazwę."
 
 msgid "Unhide shows it again."
-msgstr ""
+msgstr "Pokaż ponownie przywraca widoczność pliku."
 
 msgid "Hide keeps it out of sight until Show hidden files is on."
-msgstr ""
+msgstr "Ukryj ukrywa plik do czasu włączenia opcji Pokaż ukryte pliki."
 
 msgid "Delete takes it off %s for good."
-msgstr ""
+msgstr "Usuń trwale usuwa plik z %s."
 
 msgid "Part of it is left in %s; the old file is gone."
-msgstr ""
+msgstr "Część danych pozostała w %s; stary plik został usunięty."
 
 msgid "Part of it is left in %s."
-msgstr ""
+msgstr "Część danych pozostała w %s."
 
 msgid "Finished moving."
-msgstr ""
+msgstr "Zakończono przenoszenie."
 
 msgid "Finished copying."
-msgstr ""
+msgstr "Zakończono kopiowanie."
 
 msgid "Moving was stopped."
-msgstr ""
+msgstr "Przenoszenie zostało przerwane."
 
 msgid "Copying was stopped."
-msgstr ""
+msgstr "Kopiowanie zostało przerwane."
 
 msgid "The unfinished copy and the file it replaced are gone."
-msgstr ""
+msgstr "Niedokończona kopia i plik, który zastępowała, zostały usunięte."
 
 msgid "The unfinished copy was removed from %s."
-msgstr ""
+msgstr "Niedokończona kopia została usunięta z %s."
 
 msgid "Couldn't write to %s. (%d)"
-msgstr ""
+msgstr "Nie udało się zapisać na %s. (%d)"
 
 msgid "Couldn't read %s. (%d)"
-msgstr ""
+msgstr "Nie udało się odczytać %s. (%d)"
 
 msgid "The unfinished copy was removed."
-msgstr ""
+msgstr "Niedokończona kopia została usunięta."
 
 msgid " Nothing was moved."
 msgstr ""
