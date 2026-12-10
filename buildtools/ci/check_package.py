@@ -20,7 +20,8 @@ LAYOUT = {
     "Indigo-README.txt", "ipl.dol", "swiss/", "swiss/ui/", "swiss/patches/",
     "swiss/patches/apploader.img", "swiss/indigo/", "swiss/indigo/LICENSE.txt",
     "swiss/indigo/NOTICE.txt", "swiss/indigo/LICENSE-lwip.txt",
-    "swiss/indigo/uk.po", "swiss/indigo/LICENSE-NotoSans.txt",
+    "swiss/indigo/uk.po", "swiss/indigo/pl.po",
+    "swiss/indigo/LICENSE-NotoSans.txt",
 }
 # A tripwire: the zip is about 5.3 MiB without a bundled browser.
 # Raise it on purpose.
@@ -52,7 +53,7 @@ def problems(zip_path: Path, dol: bytes, version: str) -> list[str]:
         if "swiss/patches/apploader.img" in names:
             # dol2ipl.py writes the name into the image header's 16-byte date
             # field, so a long version is cut to fit.
-            header = archive.read("swiss/patches/apploader.img")[:16].rstrip(b"\0")
+            header = archive.read("swiss/patches/apploader.img")[:16].rstrip(b"\\0")
             if header != f"*indigo-{version}".encode()[:16]:
                 found.append(f"apploader.img is named {header!r}, not *indigo-{version}")
         if "Indigo-README.txt" in names:
