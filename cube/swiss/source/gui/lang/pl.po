@@ -2,964 +2,964 @@ msgid ""
 msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: pl\nPlural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
 
 msgid "No apps in /apps on this device"
-msgstr ""
+msgstr "Brak aplikacji w /apps na tym urządzeniu"
 
 msgid "EMULATORS"
-msgstr ""
+msgstr "EMULATORY"
 
 msgid "No emulators in /emulators on this device"
-msgstr ""
+msgstr "Brak emulatorów w /emulators na tym urządzeniu"
 
 msgid "This app couldn't start"
-msgstr ""
+msgstr "Nie udało się uruchomić tej aplikacji"
 
 msgid "D-PAD  SELECT    A  OPEN    B  BACK"
-msgstr ""
+msgstr "D-PAD  WYBIERZ    A  OTWÓRZ    B  WSTECZ"
 
 msgid "SELECT"
-msgstr ""
+msgstr "WYBIERZ"
 
 msgid "OPEN"
-msgstr ""
+msgstr "OTWÓRZ"
 
 msgid "BACK"
-msgstr ""
+msgstr "WSTECZ"
 
 msgid "\213  \233  CHOOSE    A  SELECT    B  CANCEL"
-msgstr ""
+msgstr "\213  \233  WYBIERZ    A  WYBIERZ    B  ANULUJ"
 
 msgid "CHOOSE"
-msgstr ""
+msgstr "WYBIERZ"
 
 msgid "CANCEL"
-msgstr ""
+msgstr "ANULUJ"
 
 msgid "RELOADS INDIGO AND ENDS THIS SESSION"
-msgstr ""
+msgstr "PONOWNIE URUCHAMIA INDIGO I KOŃCZY TĘ SESJĘ"
 
 msgid "Game Disc"
-msgstr ""
+msgstr "Płyta z grą"
 
 msgid "Loading\205"
-msgstr ""
+msgstr "Wczytywanie\205"
 
 msgid "B  Stop"
-msgstr ""
+msgstr "B  ZATRZYMAJ"
 
 msgid "Stop"
-msgstr ""
+msgstr "Zatrzymaj"
 
 msgid "Elapsed: %02i:%02i:%02i"
-msgstr ""
+msgstr "Czas trwania: %02i:%02i:%02i"
 
 msgid "Remain: %02i:%02i:%02i"
-msgstr ""
+msgstr "Pozostało: %02i:%02i:%02i"
 
 msgid "SAVE DETAILS"
-msgstr ""
+msgstr "SZCZEGÓŁY ZAPISU"
 
 msgid "Estimated size"
-msgstr ""
+msgstr "Szacowany rozmiar"
 
 msgid "Blocks"
-msgstr ""
+msgstr "Bloki"
 
 msgid "KiB"
-msgstr ""
+msgstr "KiB"
 
 msgid "Source"
-msgstr ""
+msgstr "Źródło"
 
 msgid "Last updated"
-msgstr ""
+msgstr "Ostatnia aktualizacja"
 
 msgid "Save icon"
-msgstr ""
+msgstr "Ikona zapisu"
 
 msgid "A  Actions"
-msgstr ""
+msgstr "A  Czynności"
 
 msgid "Actions"
-msgstr ""
+msgstr "Czynności"
 
 msgid "B  Back"
-msgstr ""
+msgstr "B  Wstecz"
 
 msgid "Back"
-msgstr ""
+msgstr "Wstecz"
 
 msgid "RETURN"
-msgstr ""
+msgstr "POWRÓT"
 
 msgid "GAME DISC"
-msgstr ""
+msgstr "PŁYTA Z GRĄ"
 
 msgid "GAME LIBRARY"
-msgstr ""
+msgstr "BIBLIOTEKA GIER"
 
 msgid "FOLDER"
-msgstr ""
+msgstr "FOLDER"
 
 msgid "APP"
-msgstr ""
+msgstr "APLIKACJA"
 
 msgid "LAUNCHING"
-msgstr ""
+msgstr "URUCHAMIANIE"
 
 msgid "GAME DETAIL"
-msgstr ""
+msgstr "SZCZEGÓŁY GRY"
 
 msgid "LAST PLAYED"
-msgstr ""
+msgstr "OSTATNIO URUCHAMIANE"
 
 msgid "« SAVES »"
-msgstr ""
+msgstr "« ZAPISY »"
 
 msgid "SAVES"
-msgstr ""
+msgstr "ZAPISY"
 
 msgid "MANUAL"
-msgstr ""
+msgstr "INSTRUKCJA"
 
 msgid "A  Read the manual"
-msgstr ""
+msgstr "A  Otwórz instrukcję"
 
 msgid "Read the manual"
-msgstr ""
+msgstr "Otwórz instrukcję"
 
 msgid "SETTINGS"
-msgstr ""
+msgstr "USTAWIENIA"
 
 msgid "CHEATS"
-msgstr ""
+msgstr "KODY"
 
 msgid "STARTING GAME..."
-msgstr ""
+msgstr "URUCHAMIANIE GRY..."
 
 msgid "SHORTCUTS"
-msgstr ""
+msgstr "SKRÓTY"
 
 msgid "APPS"
-msgstr ""
+msgstr "APLIKACJE"
 
 msgid "D-PAD  BROWSE   A  START   B  HOME"
-msgstr ""
+msgstr "D-PAD  PRZEGLĄDAJ   A  START   B  EKRAN GŁÓWNY"
 
 msgid "BROWSE"
-msgstr ""
+msgstr "PRZEGLĄDAJ"
 
 msgid "HOME"
-msgstr ""
+msgstr "EKRAN GŁÓWNY"
 
 msgid "D-PAD  BROWSE   A  OPEN   B  BACK"
-msgstr ""
+msgstr "D-PAD  PRZEGLĄDAJ   A  OTWÓRZ   B  WSTECZ"
 
 msgid "D-PAD  BROWSE   A  OPEN   X  BACK   B  HOME"
-msgstr ""
+msgstr "D-PAD  PRZEGLĄDAJ   A  OTWÓRZ   X  WSTECZ   B  EKRAN GŁÓWNY"
 
 msgid "D-PAD  BROWSE   A  OPEN   Y  SETTINGS   B  BACK"
-msgstr ""
+msgstr "D-PAD  PRZEGLĄDAJ   A  OTWÓRZ   Y  USTAWIENIA   B  WSTECZ"
 
 msgid "D-PAD  BROWSE   A  OPEN   Y  SETTINGS   X  BACK   B  HOME"
-msgstr ""
+msgstr "D-PAD  PRZEGLĄDAJ   A  OTWÓRZ   Y  USTAWIENIA   X  WSTECZ   B  EKRAN GŁÓWNY"
 
 msgid "RESTART INDIGO?"
-msgstr ""
+msgstr "URUCHOMIĆ INDIGO PONOWNIE?"
 
 msgid "DESTINATION"
-msgstr ""
+msgstr "CEL"
 
 msgid "SOURCE"
-msgstr ""
+msgstr "ŹRÓDŁO"
 
 msgid "SLOT A"
-msgstr ""
+msgstr "GNIAZDO A"
 
 msgid "SLOT B"
-msgstr ""
+msgstr "GNIAZDO B"
 
 msgid "SERIAL PORT 1"
-msgstr ""
+msgstr "PORT SZEREGOWY 1"
 
 msgid "SERIAL PORT 2"
-msgstr ""
+msgstr "PORT SZEREGOWY 2"
 
 msgid "HI-SPEED PORT"
-msgstr ""
+msgstr "PORT HI-SPEED"
 
 msgid "DISC DRIVE"
-msgstr ""
+msgstr "NAPĘD PŁYT"
 
 msgid "CONSOLE"
-msgstr ""
+msgstr "KONSOLA"
 
 msgid "FILES"
-msgstr ""
+msgstr "PLIKI"
 
 msgid "BOOT + STREAM"
-msgstr ""
+msgstr "URUCHOM + STRUMIEŃ"
 
 msgid "BOOT"
-msgstr ""
+msgstr "URUCHOM"
 
 msgid "DETECTED"
-msgstr ""
+msgstr "WYKRYTO"
 
 msgid "NOT DETECTED"
-msgstr ""
+msgstr "NIE WYKRYTO"
 
 msgid "  ·  CURRENT"
-msgstr ""
+msgstr "  ·  BIEŻĄCE"
 
 msgid "  ·  SETTINGS"
-msgstr ""
+msgstr "  ·  USTAWIENIA"
 
 msgid "STICK / D-PAD  SPEED   A  DONE   B  BACK"
-msgstr ""
+msgstr "STICK / D-PAD  SZYBKOŚĆ   A  GOTOWE   B  WSTECZ"
 
 msgid "SPEED"
-msgstr ""
+msgstr "SZYBKOŚĆ"
 
 msgid "DONE"
-msgstr ""
+msgstr "GOTOWE"
 
 msgid "%sA  %s%s%s   Z  %s   B  BACK"
-msgstr ""
+msgstr "%sA  %s%s%s   Z  %s   B  WSTECZ"
 
 msgid "%s"
-msgstr ""
+msgstr "%s"
 
 msgid "STICK / D-PAD  CHANGE   "
-msgstr ""
+msgstr "STICK / D-PAD  ZMIEŃ   "
 
 msgid "CHANGE"
-msgstr ""
+msgstr "ZMIEŃ"
 
 msgid "TRY"
-msgstr ""
+msgstr "PRZETESTUJ"
 
 msgid "   Y  INFO"
-msgstr ""
+msgstr "   Y  INFORMACJE"
 
 msgid "INFO"
-msgstr ""
+msgstr "INFORMACJE"
 
 msgid "ALL"
-msgstr ""
+msgstr "WSZYSTKO"
 
 msgid "STICK / D-PAD  TURN    "
-msgstr ""
+msgstr "STICK / D-PAD  OBRÓĆ    "
 
 msgid "TURN"
-msgstr ""
+msgstr "OBRÓĆ"
 
 msgid "    START  RECENT"
-msgstr ""
+msgstr "    START  OSTATNIE"
 
 msgid "RECENT"
-msgstr ""
+msgstr "OSTATNIE"
 
 msgid "    Y  SETTINGS"
-msgstr ""
+msgstr "    Y  USTAWIENIA"
 
 msgid "SOURCE   %s"
-msgstr ""
+msgstr "ŹRÓDŁO   %s"
 
 msgid "SOURCE   NO SOURCE"
-msgstr ""
+msgstr "ŹRÓDŁO   BRAK ŹRÓDŁA"
 
 msgid "%s Parameters:"
-msgstr ""
+msgstr "%s Parametry:"
 
 msgid "Default values will be used by the DOL being loaded if a"
-msgstr ""
+msgstr "Wartości domyślne zostaną użyte przez uruchamiany plik DOL, jeśli parametr"
 
 msgid "parameter is not enabled. Please check the documentation"
-msgstr ""
+msgstr "nie jest włączony. W razie wątpliwości sprawdź dokumentację"
 
 msgid "for this DOL if you are unsure of the default values."
-msgstr ""
+msgstr "tego pliku DOL, aby poznać wartości domyślne."
 
 msgid "A  Toggle Param    START  Load the DOL"
-msgstr ""
+msgstr "A  Przełącz parametr    START  Załaduj DOL"
 
 msgid "Toggle Param"
-msgstr ""
+msgstr "Przełącz parametr"
 
 msgid "Load the DOL"
-msgstr ""
+msgstr "Załaduj DOL"
 
 msgid "Game"
-msgstr ""
+msgstr "Gra"
 
 msgid "%d enabled"
-msgstr ""
+msgstr "Włączone: %d"
 
 msgid "Cheat memory   %d of %d bytes"
-msgstr ""
+msgstr "Pamięć kodów   %d z %d bajtów"
 
 msgid "Unnamed cheat"
-msgstr ""
+msgstr "Kod bez nazwy"
 
 msgid "No cheat selected"
-msgstr ""
+msgstr "Nie wybrano kodu"
 
 msgid "ON"
-msgstr ""
+msgstr "WŁ."
 
 msgid "OFF"
-msgstr ""
+msgstr "WYŁ."
 
 msgid "ADVANCED"
-msgstr ""
+msgstr "ZAAWANSOWANE"
 
 msgid "Selected cheat"
-msgstr ""
+msgstr "Wybrany kod"
 
 msgid "WiiRD Debug"
-msgstr ""
+msgstr "Debugowanie WiiRD"
 
 msgid "For compatible debugging tools."
-msgstr ""
+msgstr "Dla zgodnych narzędzi diagnostycznych."
 
 msgid "ENABLED ONLY"
-msgstr ""
+msgstr "TYLKO WŁĄCZONE"
 
 msgid "ALL CHEATS"
-msgstr ""
+msgstr "WSZYSTKIE KODY"
 
 msgid "No cheats enabled"
-msgstr ""
+msgstr "Nie włączono żadnych kodów"
 
 msgid "No cheats available"
-msgstr ""
+msgstr "Brak dostępnych kodów"
 
 msgid "X  Browse all cheats"
-msgstr ""
+msgstr "X  Przeglądaj wszystkie kody"
 
 msgid "Browse all cheats"
-msgstr ""
+msgstr "Przeglądaj wszystkie kody"
 
 msgid "B  Return to your game"
-msgstr ""
+msgstr "B  Wróć do gry"
 
 msgid "Return to your game"
-msgstr ""
+msgstr "Wróć do gry"
 
 msgid "A  Toggle debug"
-msgstr ""
+msgstr "A  Przełącz debugowanie"
 
 msgid "Toggle debug"
-msgstr ""
+msgstr "Przełącz debugowanie"
 
 msgid "A  Toggle"
-msgstr ""
+msgstr "A  Przełącz"
 
 msgid "Toggle"
-msgstr ""
+msgstr "Przełącz"
 
 msgid "B  Done"
-msgstr ""
+msgstr "B  Gotowe"
 
 msgid "Done"
-msgstr ""
+msgstr "Gotowe"
 
 msgid "X  Show all"
-msgstr ""
+msgstr "X  Pokaż wszystkie"
 
 msgid "Show all"
-msgstr ""
+msgstr "Pokaż wszystkie"
 
 msgid "X  Enabled only"
-msgstr ""
+msgstr "X  Tylko włączone"
 
 msgid "Enabled only"
-msgstr ""
+msgstr "Tylko włączone"
 
 msgid "Z  Advanced"
-msgstr ""
+msgstr "Z  Zaawansowane"
 
 msgid "Advanced"
-msgstr ""
+msgstr "Zaawansowane"
 
 msgid "Turn off a cheat to make room for debugging."
-msgstr ""
+msgstr "Wyłącz jeden z kodów, aby zwolnić pamięć na debugowanie."
 
 msgid "Not enough room. Turn off another cheat first."
-msgstr ""
+msgstr "Za mało miejsca. Najpierw wyłącz inny kod."
 
 msgid "CUSTOM"
-msgstr ""
+msgstr "WŁASNE"
 
 msgid "CURRENT"
-msgstr ""
+msgstr "BIEŻĄCE"
 
 msgid "B  Close"
-msgstr ""
+msgstr "B  Zamknij"
 
 msgid "Close"
-msgstr ""
+msgstr "Zamknij"
 
 msgid "FULL PATH"
-msgstr ""
+msgstr "PEŁNA ŚCIEŻKA"
 
 msgid "%u-%u of %u"
-msgstr ""
+msgstr "%u-%u z %u"
 
 msgid "UP/DOWN  Scroll path"
-msgstr ""
+msgstr "GÓRA/DÓŁ  Przewiń ścieżkę"
 
 msgid "COLOR"
-msgstr ""
+msgstr "KOLOR"
 
 msgid "Left/Right previews a color; Default keeps the original folder cube."
-msgstr ""
+msgstr "Lewo/Prawo podgląda kolor; Domyślny przywraca oryginalny sześcian folderu."
 
 msgid "LEFT/RIGHT  Color   Y  Reset   A  Save   B  Cancel"
-msgstr ""
+msgstr "LEWO/PRAWO  Kolor   Y  Resetuj   A  Zapisz   B  Anuluj"
 
 msgid "Reset"
-msgstr ""
+msgstr "Resetuj"
 
 msgid "Save"
-msgstr ""
+msgstr "Zapisz"
 
 msgid "Cancel"
-msgstr ""
+msgstr "Anuluj"
 
 msgid "Open "
-msgstr ""
+msgstr "Otwórz "
 
 msgid "AUTOLOAD"
-msgstr ""
+msgstr "AUTOSTART"
 
 msgid "Reading\205"
-msgstr ""
+msgstr "Odczytywanie\205"
 
 msgid "UPPERCASE"
-msgstr ""
+msgstr "WIELKIE LITERY"
 
 msgid "%s - Please enter a value"
-msgstr ""
+msgstr "%s - Wprowadź wartość"
 
 msgid "L/R  Cursor    START  Accept    B  Discard"
-msgstr ""
+msgstr "L/R  Kursor    START  Zatwierdź    B  Odrzuć"
 
 msgid "Cursor"
-msgstr ""
+msgstr "Kursor"
 
 msgid "Accept"
-msgstr ""
+msgstr "Zatwierdź"
 
 msgid "Discard"
-msgstr ""
+msgstr "Odrzuć"
 
 msgid "X  Change to [%s], current mode is [%s]"
-msgstr ""
+msgstr "X  Zmień na [%s], bieżący tryb to [%s]"
 
 msgid "Change to [%s], current mode is [%s]"
-msgstr ""
+msgstr "Zmień na [%s], bieżący tryb to [%s]"
 
 msgid "Space"
-msgstr ""
+msgstr "Spacja"
 
 msgid "Y  Back"
-msgstr ""
+msgstr "Y  Wstecz"
 
 msgid "UNAVAILABLE"
-msgstr ""
+msgstr "NIEDOSTĘPNE"
 
 msgid "Unknown (0x%08X)"
-msgstr ""
+msgstr "Nieznane (0x%08X)"
 
 msgid "NOT CONNECTED"
-msgstr ""
+msgstr "NIEPOŁĄCZONY"
 
 msgid "TARUKONGA CONTROLLER"
-msgstr ""
+msgstr "KONTROLER TARUKONGA"
 
 msgid "%.*s (%s MODE)"
-msgstr ""
+msgstr "%.*s (TRYB %s)"
 
 msgid "PRODUCTION"
-msgstr ""
+msgstr "PRODUKCYJNY"
 
 msgid "DEVELOPMENT"
-msgstr ""
+msgstr "DEWELOPERSKI"
 
 msgid "DUMMY IPL"
-msgstr ""
+msgstr "ATRAPA IPL"
 
 msgid "UNKNOWN (0x%08X)"
-msgstr ""
+msgstr "NIEZNANE (0x%08X)"
 
 msgid "LOCAL TIME"
-msgstr ""
+msgstr "CZAS LOKALNY"
 
 msgid "CPU THERMAL / MINUTE SAMPLE"
-msgstr ""
+msgstr "PRÓBKA TEMPERATURY CPU / MINUTA"
 
 msgid "CALIBRATION"
-msgstr ""
+msgstr "KALIBRACJA"
 
 msgid "ADJUST IN SETUP / CONSOLE"
-msgstr ""
+msgstr "DOSTOSUJ W USTAWIENIACH / KONSOLA"
 
 msgid "ACTIVE SESSION"
-msgstr ""
+msgstr "AKTYWNA SESJA"
 
 msgid "NONE"
-msgstr ""
+msgstr "BRAK"
 
 msgid "SOURCE STATUS"
-msgstr ""
+msgstr "STAN ŹRÓDŁA"
 
 msgid "VIDEO"
-msgstr ""
+msgstr "WIDEO"
 
 msgid "REGION"
-msgstr ""
+msgstr "REGION"
 
 msgid "BUILD"
-msgstr ""
+msgstr "KOMPILACJA"
 
 msgid "MODEL"
-msgstr ""
+msgstr "MODEL"
 
 msgid "IPL VERSION"
-msgstr ""
+msgstr "WERSJA IPL"
 
 msgid "SYSTEM-ON-CHIP"
-msgstr ""
+msgstr "SYSTEM-ON-CHIP"
 
 msgid "EXTERNAL PORTS"
-msgstr ""
+msgstr "PORTY ZEWNĘTRZNE"
 
 msgid "SLOT-A"
-msgstr ""
+msgstr "GNIAZDO-A"
 
 msgid "SLOT-B"
-msgstr ""
+msgstr "GNIAZDO-B"
 
 msgid "DVD INTERFACE"
-msgstr ""
+msgstr "INTERFEJS DVD"
 
 msgid "HIGH SPEED PORT"
-msgstr ""
+msgstr "PORT HI-SPEED"
 
 msgid "LIVE SNAPSHOT"
-msgstr ""
+msgstr "PODGLĄD NA ŻYWO"
 
 msgid "SLOT-A HOTPLUG"
-msgstr ""
+msgstr "HOTPLUG GNIAZDA-A"
 
 msgid "SLOT-B HOTPLUG"
-msgstr ""
+msgstr "HOTPLUG GNIAZDA-B"
 
 msgid "CURRENT SOURCE"
-msgstr ""
+msgstr "BIEŻĄCE ŹRÓDŁO"
 
 msgid "CONFIGURATION"
-msgstr ""
+msgstr "KONFIGURACJA"
 
 msgid "REOPEN PAGE TO REFRESH"
-msgstr ""
+msgstr "OTWÓRZ STRONĘ PONOWNIE, ABY ODŚWIEŻYĆ"
 
 msgid "CONTROLLERS"
-msgstr ""
+msgstr "KONTROLERY"
 
 msgid "SOCKET 1"
-msgstr ""
+msgstr "GNIAZDO 1"
 
 msgid "SOCKET 2"
-msgstr ""
+msgstr "GNIAZDO 2"
 
 msgid "SOCKET 3"
-msgstr ""
+msgstr "GNIAZDO 3"
 
 msgid "SOCKET 4"
-msgstr ""
+msgstr "GNIAZDO 4"
 
 msgid "VIDEO & REGION"
-msgstr ""
+msgstr "WIDEO I REGION"
 
 msgid "VIDEO MODE"
-msgstr ""
+msgstr "TRYB WIDEO"
 
 msgid "PROGRESSIVE"
-msgstr ""
+msgstr "PROGRESYWNY"
 
 msgid "ENABLED"
-msgstr ""
+msgstr "WŁĄCZONY"
 
 msgid "FORCED"
-msgstr ""
+msgstr "WYMUSZONY"
 
 msgid "DISABLED"
-msgstr ""
+msgstr "WYŁĄCZONY"
 
 msgid "AUDIO"
-msgstr ""
+msgstr "DŹWIĘK"
 
 msgid "STEREO"
-msgstr ""
+msgstr "STEREO"
 
 msgid "MONO"
-msgstr ""
+msgstr "MONO"
 
 msgid "LANGUAGE"
-msgstr ""
+msgstr "JĘZYK"
 
 msgid "COMMIT %s  /  REVISION %s"
-msgstr ""
+msgstr "COMMIT %s  /  WERSJA %s"
 
 msgid "BUILT WITH %s"
-msgstr ""
+msgstr "ZBUDOWANO ZA POMOCĄ %s"
 
 msgid "BY EMU_KIDID & EXTREMS, 2026"
-msgstr ""
+msgstr "EMU_KIDID I EXTREMS, 2026"
 
 msgid "INDIGO - UNOFFICIAL SWISS FORK"
-msgstr ""
+msgstr "INDIGO - NIEOFICJALNY FORK SWISS"
 
 msgid "SOURCE / UPDATES"
-msgstr ""
+msgstr "ŹRÓDŁO / AKTUALIZACJE"
 
 msgid "CURRENT PATREON SUPPORTERS"
-msgstr ""
+msgstr "OBECNI WSPIERAJĄCY PATREON"
 
 msgid "HISTORICAL PATREON SUPPORTERS"
-msgstr ""
+msgstr "BYLI WSPIERAJĄCY PATREON"
 
 msgid "LIBRARY DESIGNS"
-msgstr ""
+msgstr "PROJEKTY BIBLIOTEKI"
 
 msgid "GAMEPLAY SPOTLIGHT BY MVIZENSK"
-msgstr ""
+msgstr "WYRÓŻNIONE ROZGRYWKI: MVIZENSK"
 
 msgid "JEWEL CASE BY PORTLANDHODL, AFTER CD CASE BY ANN NGUYEN"
-msgstr ""
+msgstr "PUDEŁKO NA GRĘ: PORTLANDHODL, NA PODSTAWIE CD CASE ANN NGUYEN"
 
 msgid "EXTRA GREETZ: FIX94, MEGALOMANIAC, SEPP256, NOVENARY"
-msgstr ""
+msgstr "DODATKOWE PODZIĘKOWANIA: FIX94, MEGALOMANIAC, SEPP256, NOVENARY"
 
 msgid "AND A BIG THANKS TO YOU, FOR USING SWISS!"
-msgstr ""
+msgstr "I WIELKIE DZIĘKI ZA KORZYSTANIE ZE SWISS!"
 
 msgid "SYSTEM INFORMATION"
-msgstr ""
+msgstr "INFORMACJE O SYSTEMIE"
 
 msgid "%d OF %d"
-msgstr ""
+msgstr "%d Z %d"
 
 msgid "STICK / D-PAD  SCROLL   \213 \233  PAGE   L/R  FIRST, LAST   Y  WHOLE PAGE   B  BACK"
-msgstr ""
+msgstr "STICK / D-PAD  PRZEWIŃ   \213 \233  STRONA   L/R  PIERWSZA, OSTATNIA   Y  CAŁA STRONA   B  WSTECZ"
 
 msgid "SCROLL"
-msgstr ""
+msgstr "PRZEWIŃ"
 
 msgid "FIRST, LAST"
-msgstr ""
+msgstr "PIERWSZA, OSTATNIA"
 
 msgid "WHOLE PAGE"
-msgstr ""
+msgstr "CAŁA STRONA"
 
 msgid "\213 \233  PAGE   L/R  FIRST, LAST   Y  FULL WIDTH   B  BACK"
-msgstr ""
+msgstr "\213 \233  STRONA   L/R  PIERWSZA, OSTATNIA   Y  PEŁNA SZEROKOŚĆ   B  WSTECZ"
 
 msgid "FULL WIDTH"
-msgstr ""
+msgstr "PEŁNA SZEROKOŚĆ"
 
 msgid "This game's manual isn't on the card any more.\nPress A to continue."
-msgstr ""
+msgstr "Instrukcja tej gry nie znajduje się już na karcie.\nPress A to continue."
 
 msgid "This game's manual can't be read.\nConvert it again.\nPress A to continue."
-msgstr ""
+msgstr "Nie można odczytać instrukcji tej gry.\nPrzekonwertuj ją ponownie.\nPress A to continue."
 
 msgid "Not enough memory to open the manual.\nPress A to continue."
-msgstr ""
+msgstr "Za mało pamięci, aby otworzyć instrukcję.\nPress A to continue."
 
 msgid "PAGE %u / %u"
-msgstr ""
+msgstr "STRONA %u / %u"
 
 msgid "Page %u can't be read."
-msgstr ""
+msgstr "Nie można odczytać strony %u."
 
 msgid "Reading page %u\205"
-msgstr ""
+msgstr "Odczytywanie strony %u\205"
 
 msgid "Slot B"
-msgstr ""
+msgstr "Gniazdo B"
 
 msgid "Slot A"
-msgstr ""
+msgstr "Gniazdo A"
 
 msgid "Unnamed save"
-msgstr ""
+msgstr "Zapis bez nazwy"
 
 msgid "%u saves. %s"
-msgstr ""
+msgstr "%u zapisów. %s"
 
 msgid "Card image."
-msgstr ""
+msgstr "Obraz karty."
 
 msgid "Read-only card image."
-msgstr ""
+msgstr "Obraz karty tylko do odczytu."
 
 msgid "This card image has no saves."
-msgstr ""
+msgstr "Ten obraz karty nie zawiera zapisów."
 
 msgid "Card image. Contents unavailable."
-msgstr ""
+msgstr "Obraz karty. Zawartość niedostępna."
 
 msgid "Color is saved in Indigo settings, not in the card image."
-msgstr ""
+msgstr "Kolor jest zapisany w ustawieniach Indigo, a nie w obrazie karty."
 
 msgid "This folder's contents could not be read."
-msgstr ""
+msgstr "Nie udało się odczytać zawartości tego folderu."
 
 msgid "%u save files, %u card images, %u folders%s"
-msgstr ""
+msgstr "%u plików zapisów, %u obrazów kart, %u folderów%s"
 
 msgid " (preview limit)"
-msgstr ""
+msgstr " (limit podglądu)"
 
 msgid "Open a card image to browse its saves."
-msgstr ""
+msgstr "Otwórz obraz karty, aby przeglądać zapisane gry."
 
 msgid "No save files in this folder."
-msgstr ""
+msgstr "Brak plików zapisów w tym folderze."
 
 msgid "%s holds the %s"
-msgstr ""
+msgstr "%s zawiera %s"
 
 msgid "It's in use, so Memory Cards leaves it alone."
-msgstr ""
+msgstr "Plik jest używany, więc Menedżer kart go nie zmienia."
 
 msgid "Nothing is inserted in %s."
-msgstr ""
+msgstr "W %s niczego nie ma."
 
 msgid "Choose storage above to browse virtual cards."
-msgstr ""
+msgstr "Wybierz powyżej nośnik, aby przeglądać wirtualne karty."
 
 msgid "%s holds something else"
-msgstr ""
+msgstr "%s zawiera coś innego"
 
 msgid "It isn't a Memory Card."
-msgstr ""
+msgstr "To nie jest karta pamięci."
 
 msgid "The Memory Card in %s can't be read"
-msgstr ""
+msgstr "Nie można odczytać karty pamięci w %s"
 
 msgid "It may need checking on the console's own screen."
-msgstr ""
+msgstr "Może wymagać sprawdzenia na ekranie samej konsoli."
 
 msgid "No device for settings and saves"
-msgstr ""
+msgstr "Brak urządzenia dla ustawień i zapisów"
 
 msgid "Choose one in Settings, Storage."
-msgstr ""
+msgstr "Wybierz urządzenie w Ustawienia > Pamięć."
 
 msgid "This folder can't be read"
-msgstr ""
+msgstr "Nie można odczytać tego folderu"
 
 msgid "No folders in here"
-msgstr ""
+msgstr "Brak folderów."
 
 msgid "No saves in this folder"
-msgstr ""
+msgstr "Brak zapisów w tym folderze"
 
 msgid "B  Back to the SD folder"
-msgstr ""
+msgstr "B  Wróć do folderu SD"
 
 msgid "Back to the SD folder"
-msgstr ""
+msgstr "Wróć do folderu SD"
 
 msgid "Not enough memory to list saves"
-msgstr ""
+msgstr "Za mało pamięci, aby wyświetlić zapisy"
 
 msgid "Folder"
-msgstr ""
+msgstr "Folder"
 
 msgid "A  Open virtual memory card"
-msgstr ""
+msgstr "A  Otwórz wirtualną kartę pamięci"
 
 msgid "Open virtual memory card"
-msgstr ""
+msgstr "Otwórz wirtualną kartę pamięci"
 
 msgid "Read-only card image. Copy exports a .gci save."
-msgstr ""
+msgstr "Obraz karty tylko do odczytu. Kopiuj eksportuje zapis .gci."
 
 msgid "%c  Choose storage"
-msgstr ""
+msgstr "%c  Wybierz nośnik"
 
 msgid "Accessing. Do not touch the Memory Card or the POWER Button."
-msgstr ""
+msgstr "Dostęp do karty. Nie dotykaj karty pamięci ani przycisku POWER."
 
 msgid "B  Cancel"
-msgstr ""
+msgstr "B  Anuluj"
 
 msgid "B  Cancel   A  Confirm"
-msgstr ""
+msgstr "B  Anuluj   A  Potwierdź"
 
 msgid "Confirm"
-msgstr ""
+msgstr "Potwierdź"
 
 msgid "STICK / D-PAD  Select   B  %s   A  %s"
-msgstr ""
+msgstr "STICK / D-PAD  Wybierz   B  %s   A  %s"
 
 msgid "Select"
-msgstr ""
+msgstr "Wybierz"
 
 msgid "Up"
-msgstr ""
+msgstr "Góra"
 
 msgid "Finish"
-msgstr ""
+msgstr "Zakończ"
 
 msgid "Open"
-msgstr ""
+msgstr "Otwórz"
 
 msgid "Y  Folder"
-msgstr ""
+msgstr "Y  Folder"
 
 msgid "L  Left storage   R  Right storage"
-msgstr ""
+msgstr "L  Lewy nośnik   R  Prawy nośnik"
 
 msgid "Left storage"
-msgstr ""
+msgstr "Lewy nośnik"
 
 msgid "Right storage"
-msgstr ""
+msgstr "Prawy nośnik"
 
 msgid "Could not save. Check the Configuration Device or the 32-folder limit."
-msgstr ""
+msgstr "Nie udało się zapisać. Sprawdź urządzenie konfiguracji lub limit 32 folderów."
 
 msgid "not enough free blocks"
-msgstr ""
+msgstr "za mało wolnych bloków"
 
 msgid "no room for another save"
-msgstr ""
+msgstr "brak miejsca na kolejny zapis"
 
 msgid "it already has this save"
-msgstr ""
+msgstr "ten zapis już istnieje"
 
 msgid "the card was taken out"
-msgstr ""
+msgstr "karta została wyjęta"
 
 msgid "the card didn't take it"
-msgstr ""
+msgstr "karta nie przyjęła danych"
 
 msgid "This save's game or maker code can't be written."
-msgstr ""
+msgstr "Nie można zapisać kodu gry lub producenta tego zapisu."
 
 msgid "%s has no memory card."
-msgstr ""
+msgstr "%s nie ma karty pamięci."
 
 msgid "The card in %s changed, so nothing was written."
-msgstr ""
+msgstr "Karta w %s uległa zmianie, więc niczego nie zapisano."
 
 msgid "The memory card in %s can't be read."
-msgstr ""
+msgstr "Nie można odczytać karty pamięci w %s."
 
 msgid "%s already has this save."
-msgstr ""
+msgstr "%s ma już ten zapis."
 
 msgid "%s has no room for another save."
-msgstr ""
+msgstr "Na %s nie ma miejsca na kolejny zapis."
 
 msgid "%s has %d free block; this needs %u."
-msgstr ""
+msgstr "%s ma %d wolny blok; wymagane jest %u."
 
 msgid "%s has %d free blocks; this needs %u."
-msgstr ""
+msgstr "%s ma %d wolnych bloków; wymagane jest %u."
 
 msgid "the card changed meanwhile"
-msgstr ""
+msgstr "karta zmieniła się w międzyczasie"
 
 msgid "The card in %s changed while the save was written."
-msgstr ""
+msgstr "Karta w %s zmieniła się podczas zapisywania."
 
 msgid "The copy on %s didn't read back the same."
-msgstr ""
+msgstr "Kopia na %s nie została odczytana poprawnie."
 
 msgid "That folder has 99 copies of this save."
-msgstr ""
+msgstr "Ten folder zawiera już 99 kopii tego zapisu."
 
 msgid "The SD card didn't take the save."
-msgstr ""
+msgstr "Karta SD nie przyjęła zapisu."
 
 msgid "The copy didn't read back the same."
-msgstr ""
+msgstr "Kopia nie została odczytana poprawnie."
 
 msgid "The card in %s changed, so nothing was replaced."
-msgstr ""
+msgstr "Karta w %s uległa zmianie, więc niczego nie zastąpiono."
 
 msgid "%s's own copy couldn't be read again."
-msgstr ""
+msgstr "Nie udało się ponownie odczytać własnej kopii %s."
 
 msgid "%s's own copy couldn't be replaced."
-msgstr ""
+msgstr "Nie udało się zastąpić własnej kopii %s."
 
 msgid "%s\n%s's own copy went back."
-msgstr ""
+msgstr "%s\nWłasna kopia %s została przywrócona."
 
 msgid "%s\n%s's own copy is in the Save Folder."
-msgstr ""
+msgstr "%s\nWłasna kopia %s znajduje się w folderze zapisów."
 
 msgid "There's no save to put on a card."
-msgstr ""
+msgstr "Brak zapisu do umieszczenia na karcie."
 
 msgid "There's no SD card to keep the card's own copy on."
-msgstr ""
+msgstr "Brak karty SD do przechowania własnej kopii karty."
 
 msgid "The chosen save couldn't be read."
-msgstr ""
+msgstr "Nie udało się odczytać wybranego zapisu."
 
 msgid "%s's own copy couldn't be read."
-msgstr ""
+msgstr "Nie udało się odczytać własnej kopii %s."
 
 msgid "This game doesn't let its save move.\nCopy it instead.\nPress A to continue."
-msgstr ""
+msgstr "Ta gra nie pozwala przenieść zapisu.\nSkopiuj go.\nPress A to continue."
 
 msgid "The save couldn't be read."
-msgstr ""
+msgstr "Nie udało się odczytać zapisu."
 
 msgid "This file isn't a GameCube save."
-msgstr ""
+msgstr "Ten plik nie jest zapisem GameCube."
 
 msgid "Finished %s."
-msgstr ""
+msgstr "Zakończono: %s."
 
 msgid "moving"
-msgstr ""
+msgstr "przenoszenie"
 
 msgid "copying"
-msgstr ""
+msgstr "kopiowanie"
 
 msgid "Finished %s to %s."
-msgstr ""
+msgstr "Zakończono: %s do %s."
 
 msgid "Copied, but the original couldn't be removed.\nPress A to continue."
-msgstr ""
+msgstr "Skopiowano, ale nie udało się usunąć oryginału.\nPress A to continue."
 
 msgid "%s\nNothing was %s.\nPress A to continue."
-msgstr ""
+msgstr "%s\nNie wykonano operacji: %s.\nPress A to continue."
 
 msgid "moved"
-msgstr ""
+msgstr "przeniesiono"
 
 msgid "changed"
-msgstr ""
+msgstr "zmieniono"
 
 msgid "Up to %s"
-msgstr ""
+msgstr "Do %s"
 
 msgid "Choose a Folder"
-msgstr ""
+msgstr "Wybierz folder"
 
 msgid "%sX  Choose this folder"
-msgstr ""
+msgstr "%sX  Wybierz ten folder"
 
 msgid "A  Open   "
 msgstr ""
