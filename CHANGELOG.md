@@ -4,6 +4,11 @@ Versions follow [semantic versioning](https://semver.org/). Each release is a
 `vX.Y.Z` tag on `main`, and a release candidate before it is a `vX.Y.Z-rc.N`
 tag on `beta`. The newest changes are at the top until their release is named.
 
+## Unreleased
+
+- Add a Polish Menu Language with all current interface strings translated,
+  native Polish diacritics in the UI font, and `pl.po` in SD-card packages.
+
 ## v3.1.0 — Signed updates and downloadable game content
 
 If you use v3.0.0 or earlier, install the two files from the release ZIP once.
