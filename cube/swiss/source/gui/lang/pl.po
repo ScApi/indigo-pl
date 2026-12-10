@@ -962,475 +962,475 @@ msgid "%sX  Choose this folder"
 msgstr "%sX  Wybierz ten folder"
 
 msgid "A  Open   "
-msgstr ""
+msgstr "A  Otwórz   "
 
 msgid "There's no device for settings and saves.\nPress A to continue."
-msgstr ""
+msgstr "Brak urządzenia dla ustawień i zapisów.\nPress A to continue."
 
 msgid "The card image"
-msgstr ""
+msgstr "Obraz karty"
 
 msgid "The SD card"
-msgstr ""
+msgstr "Karta SD"
 
 msgid "Card image"
-msgstr ""
+msgstr "Obraz karty"
 
 msgid "Read-only card image"
-msgstr ""
+msgstr "Obraz karty tylko do odczytu"
 
 msgid "SD save"
-msgstr ""
+msgstr "Zapis z karty SD"
 
 msgid "Unable to read metadata"
-msgstr ""
+msgstr "Nie można odczytać metadanych"
 
 msgid "Unknown"
-msgstr ""
+msgstr "Nieznane"
 
 msgid "Preview unavailable"
-msgstr ""
+msgstr "Podgląd niedostępny"
 
 msgid "Save details couldn't be opened.\nPress A to continue."
-msgstr ""
+msgstr "Nie udało się otworzyć szczegółów zapisu.\nPress A to continue."
 
 msgid "Move"
-msgstr ""
+msgstr "Przenieś"
 
 msgid "Copy"
-msgstr ""
+msgstr "Kopiuj"
 
 msgid "Erase"
-msgstr ""
+msgstr "Usuń"
 
 msgid "Yes"
-msgstr ""
+msgstr "Tak"
 
 msgid "No"
-msgstr ""
+msgstr "Nie"
 
 msgid "This folder lists 256 already; the save may not show"
-msgstr ""
+msgstr "Ten folder zawiera już 256 pozycji; zapis może nie być widoczny"
 
 msgid "Another folder\205"
-msgstr ""
+msgstr "Inny folder\205"
 
 msgid "This card image is read-only here. Use Copy to export a save."
-msgstr ""
+msgstr "Ten obraz karty jest tutaj tylko do odczytu. Użyj Kopiuj, aby wyeksportować zapis."
 
 msgid "This card image is read-only here. Saves cannot be erased."
-msgstr ""
+msgstr "Ten obraz karty jest tutaj tylko do odczytu. Nie można usuwać zapisów."
 
 msgid "Erase this save?"
-msgstr ""
+msgstr "Usunąć ten zapis?"
 
 msgid "The data was erased."
-msgstr ""
+msgstr "Dane zostały usunięte."
 
 msgid "The save couldn't be deleted.\nPress A to continue."
-msgstr ""
+msgstr "Nie udało się usunąć zapisu.\nPress A to continue."
 
 msgid "%s to %s?"
-msgstr ""
+msgstr "%s do %s?"
 
 msgid "%s to the card image?"
-msgstr ""
+msgstr "%s do obrazu karty?"
 
 msgid "Move to"
-msgstr ""
+msgstr "Przenieś do"
 
 msgid "Copy to"
-msgstr ""
+msgstr "Kopiuj do"
 
 msgid "%s to the SD card?"
-msgstr ""
+msgstr "%s na kartę SD?"
 
 msgid "SD card"
-msgstr ""
+msgstr "Karta SD"
 
 msgid "This slot is displayed in the other column."
-msgstr ""
+msgstr "To gniazdo jest wyświetlane w drugiej kolumnie."
 
 msgid "Choose a device for settings and saves in Settings, Storage."
-msgstr ""
+msgstr "Wybierz urządzenie dla ustawień i zapisów w Ustawienia > Pamięć."
 
 msgid "Serial Port 2"
-msgstr ""
+msgstr "Port szeregowy 2"
 
 msgid "None"
-msgstr ""
+msgstr "Brak"
 
 msgid "Auto"
-msgstr ""
+msgstr "Automatycznie"
 
 msgid "On"
-msgstr ""
+msgstr "Wł."
 
 msgid "Off"
-msgstr ""
+msgstr "Wył."
 
 msgid "Slot A&B"
-msgstr ""
+msgstr "Gniazdo A i B"
 
 msgid "All"
-msgstr ""
+msgstr "Wszystko"
 
 msgid "Region Switch"
-msgstr ""
+msgstr "Przełączanie regionu"
 
 msgid "English"
-msgstr ""
+msgstr "Angielski"
 
 msgid "German"
-msgstr ""
+msgstr "Niemiecki"
 
 msgid "French"
-msgstr ""
+msgstr "Francuski"
 
 msgid "Spanish"
-msgstr ""
+msgstr "Hiszpański"
 
 msgid "Italian"
-msgstr ""
+msgstr "Włoski"
 
 msgid "Dutch"
-msgstr ""
+msgstr "Niderlandzki"
 
 msgid "Japanese"
-msgstr ""
+msgstr "Japoński"
 
 msgid "English (US)"
-msgstr ""
+msgstr "Angielski (USA)"
 
 msgid "Default"
-msgstr ""
+msgstr "Domyślne"
 
 msgid "Disabled"
-msgstr ""
+msgstr "Wyłączone"
 
 msgid "Reboot"
-msgstr ""
+msgstr "Uruchom ponownie"
 
 msgid "Standard"
-msgstr ""
+msgstr "Standardowy"
 
 msgid "Fullwidth"
-msgstr ""
+msgstr "Pełna szerokość"
 
 msgid "Carousel"
-msgstr ""
+msgstr "Karuzela"
 
 msgid "Sound 1"
-msgstr ""
+msgstr "Dźwięk 1"
 
 msgid "Sound 2"
-msgstr ""
+msgstr "Dźwięk 2"
 
 msgid "Lazy"
-msgstr ""
+msgstr "Bezczynny"
 
 msgid "Indigo"
-msgstr ""
+msgstr "Indigo"
 
 msgid "Azure"
-msgstr ""
+msgstr "Błękit"
 
 msgid "Emerald"
-msgstr ""
+msgstr "Szmaragd"
 
 msgid "Gold"
-msgstr ""
+msgstr "Złoty"
 
 msgid "Spice"
-msgstr ""
+msgstr "Przyprawowy"
 
 msgid "Crimson"
-msgstr ""
+msgstr "Karmazynowy"
 
 msgid "Rose"
-msgstr ""
+msgstr "Różowy"
 
 msgid "Jet Black"
-msgstr ""
+msgstr "Kruczoczarny"
 
 msgid "Menu Color"
-msgstr ""
+msgstr "Kolor menu"
 
 msgid "Right"
-msgstr ""
+msgstr "Prawo"
 
 msgid "Left"
-msgstr ""
+msgstr "Lewo"
 
 msgid "Normal"
-msgstr ""
+msgstr "Normalny"
 
 msgid "Fast"
-msgstr ""
+msgstr "Szybko"
 
 msgid "Slow"
-msgstr ""
+msgstr "Wolno"
 
 msgid "Controller"
-msgstr ""
+msgstr "Kontroler"
 
 msgid "Books"
-msgstr ""
+msgstr "Książki"
 
 msgid "Covers"
-msgstr ""
+msgstr "Okładki"
 
 msgid "Play"
-msgstr ""
+msgstr "Graj"
 
 msgid "Hub"
-msgstr ""
+msgstr "Hub"
 
 msgid "Disc"
-msgstr ""
+msgstr "Płyta"
 
 msgid "SD Card"
-msgstr ""
+msgstr "Karta SD"
 
 msgid "Sliders"
-msgstr ""
+msgstr "Suwaki"
 
 msgid "Gear"
-msgstr ""
+msgstr "Koło zębate"
 
 msgid "Toggles"
-msgstr ""
+msgstr "Przełączniki"
 
 msgid "Dial"
-msgstr ""
+msgstr "Pokrętło"
 
 msgid "Clock"
-msgstr ""
+msgstr "Zegar"
 
 msgid "Info"
-msgstr ""
+msgstr "Informacje"
 
 msgid "Power"
-msgstr ""
+msgstr "Zasilanie"
 
 msgid "Chip"
-msgstr ""
+msgstr "Układ scalony"
 
 msgid "System"
-msgstr ""
+msgstr "System"
 
 msgid "Apps"
-msgstr ""
+msgstr "Aplikacje"
 
 msgid "Memory Cards"
-msgstr ""
+msgstr "Karty pamięci"
 
 msgid "Emulators"
-msgstr ""
+msgstr "Emulatory"
 
 msgid "File Browser"
-msgstr ""
+msgstr "Przeglądarka plików"
 
 msgid "Vertical"
-msgstr ""
+msgstr "Pionowy"
 
 msgid "Grid"
-msgstr ""
+msgstr "Siatka"
 
 msgid "Spotlight"
-msgstr ""
+msgstr "Wyróżniony"
 
 msgid "Jewel Case"
-msgstr ""
+msgstr "Pudełko na płytę"
 
 msgid "3D Boxes"
-msgstr ""
+msgstr "Pudełka 3D"
 
 msgid "Full"
-msgstr ""
+msgstr "Pełny"
 
 msgid "Reduced"
-msgstr ""
+msgstr "Ograniczony"
 
 msgid "System Boot Mode:\n\nSets development or production mode on development hardware.\nOn retail hardware with GC Loader or PicoLoader, the default\nskips the GameCube logo screen."
-msgstr ""
+msgstr "Tryb uruchamiania systemu:\n\nUstawia tryb deweloperski lub produkcyjny na sprzęcie deweloperskim.\nNa sprzęcie detalicznym z GC Loader lub PicoLoader ustawienie domyślne\npomija ekran z logo GameCube."
 
 msgid "Apps Video Mode:\n\nSets the video mode passed to homebrew apps. Auto keeps Indigo's\nmode. Applies to libogc2 apps; other apps may choose their own.\nA program sent over the network keeps Indigo's mode."
-msgstr ""
+msgstr "Tryb wideo aplikacji:\n\nUstawia tryb wideo przekazywany aplikacjom homebrew. Automatyczny zachowuje\ntryb Indigo. Dotyczy aplikacji libogc2; inne mogą wybrać własny tryb.\nProgram uruchamiany przez sieć zachowuje tryb Indigo."
 
 msgid "System Sound:\n\nSets the default audio output type used by most games"
-msgstr ""
+msgstr "Dźwięk systemu:\n\nUstawia domyślny typ wyjścia audio używany przez większość gier"
 
 msgid "System Video:\n\nIntended to select between NTSC and PAL-M on DOL-002(BRA)"
-msgstr ""
+msgstr "Wideo systemu:\n\nSłuży do wyboru między NTSC i PAL-M w DOL-002(BRA)"
 
 msgid "Screen Position:\n\nAdjusts the horizontal screen position in games"
-msgstr ""
+msgstr "Pozycja obrazu:\n\nDostosowuje poziome położenie obrazu w grach"
 
 msgid "System Language:\n\nSystem language used in games, primarily multi-5 PAL games"
-msgstr ""
+msgstr "Język systemu:\n\nJęzyk używany w grach, głównie w wielojęzycznych grach PAL"
 
 msgid "Configuration Device:\n\nThe device Indigo loads settings from and saves them to, in\nswiss/settings/global.ini. The choice is stored in SRAM, and it\nchanges only once Save & Exit has written the settings there.\nThe line under the Storage title says whether that file loaded."
-msgstr ""
+msgstr "Urządzenie konfiguracji:\n\nUrządzenie, z którego Indigo wczytuje ustawienia i na którym je zapisuje,\nw pliku swiss/settings/global.ini. Wybór jest przechowywany w SRAM i\nzmienia się dopiero po zapisaniu ustawień przez Zapisz i wyjdź.\nWiersz pod nagłówkiem Pamięć informuje, czy plik został wczytany."
 
 msgid "Library Path:\n\nWhere the Library finds your games. Auto looks for a /games\nfolder on the boot device, then on the other storage connected,\nand starts on the first it finds. Or choose a folder, such as\nsdc:/games: Left and Right step through devices, A opens the\nfolder chooser, where X chooses a folder and Y switches devices."
-msgstr ""
+msgstr "Ścieżka biblioteki:\n\nMiejsce, w którym Biblioteka szuka gier. Automatycznie wyszukuje folder /games\nna urządzeniu rozruchowym, a następnie na innym podłączonym nośniku,\ni wybiera pierwszy znaleziony. Możesz też wskazać folder, np.\nsdc:/games: Lewo i Prawo przełączają urządzenia, A otwiera\nwybór folderu, gdzie X wybiera folder, a Y zmienia urządzenie."
 
 msgid "Save Folder:\n\nThe folder Memory Cards (Home > System) opens on the SD\ncard: saves copied off a memory card go there, unless you\nopen or pick another. It's a folder on the Configuration\nDevice; swiss/saves until you choose another.\n\nA opens its folders: A goes into one, X chooses the one open."
-msgstr ""
+msgstr "Folder zapisów:\n\nFolder otwierany przez Karty pamięci (Ekran główny > System) na karcie SD:\ntrafiają tu zapisy skopiowane z karty pamięci, chyba że otworzysz lub\nwybierzesz inny folder. To folder na Urządzeniu konfiguracji;\ndomyślnie swiss/saves.\n\nA otwiera foldery: A wchodzi do folderu, X wybiera bieżący."
 
 msgid "Init DVD Drive at startup:\n\nDisabled - Leave it as-is (default)\nEnabled - Deassert reset signal when Swiss starts\n\nThis is necessary for the eject button to function on the\nPanasonic Q when Swiss is used as IPL replacement."
-msgstr ""
+msgstr "Inicjalizuj napęd DVD przy starcie:\n\nWyłączone - pozostaw bez zmian (domyślne)\nWłączone - zwolnij sygnał resetu po uruchomieniu Swiss\n\nJest to konieczne, aby przycisk wysuwania działał w Panasonic Q,\ngdy Swiss jest używany jako zamiennik IPL."
 
 msgid "Stop DVD Drive motor:\n\nDisabled - Leave it as-is (default)\nEnabled - Stop the disc from spinning when Swiss starts\n\nThis option is mostly for users booting from game save exploits\nwhere the disc will already be spinning."
-msgstr ""
+msgstr "Zatrzymaj silnik napędu DVD:\n\nWyłączone - pozostaw bez zmian (domyślne)\nWłączone - zatrzymaj obracanie płyty po uruchomieniu Swiss\n\nOpcja przydatna głównie przy uruchamianiu z wykorzystaniem luk\nw zapisach gry, gdy płyta już się obraca."
 
 msgid "Configure Audio Buffer:\n\nOff - Disable audio streaming\nAuto - Enable audio streaming if the disc is known to use it\nOn - Enable audio streaming if the disc asks for it (default)\n\nThe audio buffer consumes a large portion of the GameCube\ndisc drive's read-ahead cache, lengthening load times."
-msgstr ""
+msgstr "Konfiguruj bufor audio:\n\nWył. - wyłącz strumieniowanie audio\nAuto - włącz strumieniowanie audio, jeśli wiadomo, że płyta go używa\nWł. - włącz strumieniowanie audio, gdy gra o nie poprosi (domyślne)\n\nBufor audio zajmuje dużą część pamięci podręcznej odczytu napędu GameCube,\nco wydłuża czas ładowania."
 
 msgid "SD/IDE-EXI Speed:\n\nThe clock speed to try using on the EXI bus for SD cards and\nIDE-EXI devices. 27 MHz may not work with some SD cards or\nSD card adapters."
-msgstr ""
+msgstr "Szybkość SD/IDE-EXI:\n\nCzęstotliwość zegara testowana na magistrali EXI dla kart SD\ni urządzeń IDE-EXI. 27 MHz może nie działać z niektórymi kartami SD\nlub adapterami kart SD."
 
 msgid "AVE Compatibility:\n\nSets the compatibility mode for the used audio/video encoder.\n\nAVE N-DOL - Output PAL as NTSC 50\nAVE P-DOL - Disable progressive scan mode\nCMPV-DOL - Enable 1080i & 540p\nGCDigital - Apply input filtering in OSD\nGCVideo - Apply general workarounds for GCVideo (default)\nAVE-RVL - Support 960i & 1152i without WiiVideo"
-msgstr ""
+msgstr "Zgodność AVE:\n\nUstawia tryb zgodności używanego enkodera audio/wideo.\n\nAVE N-DOL - wyjście PAL jako NTSC 50\nAVE P-DOL - wyłącza tryb skanowania progresywnego\nCMPV-DOL - włącza 1080i i 540p\nGCDigital - stosuje filtrowanie wejścia w OSD\nGCVideo - stosuje ogólne obejścia dla GCVideo (domyślne)\nAVE-RVL - obsługa 960i i 1152i bez WiiVideo"
 
 msgid "Force DTV Status:\n\nDisabled - Use detect signal from the Digital AV Out (default)\nEnabled - Force detection in the case of a hardware fault\nRegion Switch - Ease transition between SD/ED TV setups"
-msgstr ""
+msgstr "Wymuś stan DTV:\n\nWyłączone - wykrywanie sygnału z wyjścia Digital AV (domyślne)\nWłączone - wymusza wykrywanie w przypadku usterki sprzętu\nPrzełączanie regionu - ułatwia przejście między trybami SD/ED"
 
 msgid "RetroTINK-4K HDMI Input:\n\nFor GCDigital compatibility mode:\n Requires FX-Framework firmware version 3.9.46.178 or later\n and RetroTINK-4K firmware version 1.9.4 or later, and using\n DV1-Direct mode.\n\nFor GCVideo compatibility mode:\n Requires GCVideo-DVI firmware version 3.0 or later."
-msgstr ""
+msgstr "Wejście HDMI RetroTINK-4K:\n\nDla trybu zgodności GCDigital:\n Wymaga FX-Framework w wersji 3.9.46.178 lub nowszej\n oraz oprogramowania RetroTINK-4K w wersji 1.9.4 lub nowszej,\n a także trybu DV1-Direct.\n\nDla trybu zgodności GCVideo:\n Wymaga GCVideo-DVI w wersji 3.0 lub nowszej."
 
 msgid "Controller Recalibration:\n\nOn - Controllers are recalibrated as usual (default)\nOff - Skips recalibration. This avoids problems with\nnon-compliant GameCube Controller implementations."
-msgstr ""
+msgstr "Ponowna kalibracja kontrolera:\n\nWł. - kontrolery są kalibrowane jak zwykle (domyślne)\nWył. - pomija kalibrację. Pozwala uniknąć problemów z\nniezgodnymi implementacjami kontrolerów GameCube."
 
 msgid "Enable USB Gecko:\n\nIf a USB Gecko is present, messages output to the debug UART\nwill be redirected. When the USB host isn't actively reading from\nthe USB Gecko, it may cause the system to hang.\n\nwiiload is also made available for iterative development."
-msgstr ""
+msgstr "Włącz USB Gecko:\n\nJeśli USB Gecko jest podłączony, komunikaty wysyłane do debug UART\nzostaną przekierowane. Gdy host USB nie odczytuje aktywnie danych\nz USB Gecko, może to spowodować zawieszenie systemu.\n\nUdostępniana jest również funkcja wiiload do iteracyjnego programowania."
 
 msgid "Wait for USB Gecko:\n\nWait for the transmit buffer to be read by the USB host when full."
-msgstr ""
+msgstr "Czekaj na USB Gecko:\n\nCzekaj na odczyt bufora transmisji przez host USB, gdy jest pełny."
 
 msgid "Simulated MRAM Size:\n\nLimits the amount of memory available on development hardware."
-msgstr ""
+msgstr "Symulowany rozmiar MRAM:\n\nOgranicza ilość pamięci dostępnej na sprzęcie deweloperskim."
 
 msgid "CPU Temperature Calibration:\n\nOn a cold boot, adjust this value so that the CPU temperature\nreading in the title bar is around room temperature.\n\nThere is no factory calibration."
-msgstr ""
+msgstr "Kalibracja temperatury CPU:\n\nPo zimnym uruchomieniu dostosuj tę wartość tak, aby temperatura CPU\nwyświetlana na pasku tytułu była zbliżona do temperatury pokojowej.\n\nBrak kalibracji fabrycznej."
 
 msgid "Swiss Video Mode:\n\nThe video mode Indigo's own screens use. Auto picks 480p with a\ndigital cable and otherwise follows the console's region.\n\nLeft and Right choose a mode and A switches to it. Press A\nagain within 10 seconds to keep it; otherwise it changes back\nby itself."
-msgstr ""
+msgstr "Tryb wideo Swiss:\n\nTryb wideo używany przez własne ekrany Indigo. Automatyczny wybiera 480p\nz przewodem cyfrowym, a w pozostałych przypadkach kieruje się regionem konsoli.\n\nLewo i Prawo wybierają tryb, a A przełącza na niego obraz. Naciśnij A\nponownie w ciągu 10 sekund, aby zachować ustawienie; w przeciwnym razie\ntryb zostanie automatycznie przywrócony."
 
 msgid "Controller Rumble:\n\nOn - Controllers can rumble in games (default)\nOff - Rumble is turned off in games"
-msgstr ""
+msgstr "Wibracje kontrolera:\n\nWł. - kontrolery mogą wibrować w grach (domyślne)\nWył. - wibracje w grach są wyłączone"
 
 msgid "File Management:\n\nWhen enabled, pressing Z on an entry in the file browser will\nallow it to be managed."
-msgstr ""
+msgstr "Zarządzanie plikami:\n\nPo włączeniu naciśnięcie Z na pozycji w przeglądarce plików\numożliwia zarządzanie nią."
 
 msgid "Recent List:\n\n(On) - Press Start while browsing to show a recent list.\n(Lazy) - Same as On but list updates only for new entries.\n(Off) - Recent list is completely disabled.\n\nThe lazy/off options exist to minimise SD card writes."
-msgstr ""
+msgstr "Lista ostatnich:\n\n(Wł.) - naciśnij Start podczas przeglądania, aby wyświetlić ostatnie pozycje.\n(Bezczynny) - jak Wł., ale lista aktualizuje się tylko dla nowych pozycji.\n(Wył.) - lista ostatnich jest całkowicie wyłączona.\n\nOpcje Bezczynny/Wył. ograniczają liczbę zapisów na karcie SD."
 
 msgid "Hide unknown file types:\n\nDisabled - Show all files (default)\nEnabled - Hide unknown file types from being displayed\n\nKnown file types are:\n GameCube Executables (.bin/.dol/.elf)\n Disc images (.gcm/.iso/.nkit.iso/.tgc)\n MP3 Music (.mp3)\n WASP/WKF Flash files (.fzn)\n GameCube Memory Card files (.gci/.gcs/.sav)\n GameCube Executables with parameters appended (.dol+cli)"
-msgstr ""
+msgstr "Ukrywaj nieznane typy plików:\n\nWyłączone - pokazuj wszystkie pliki (domyślne)\nWłączone - ukrywaj nieznane typy plików\n\nObsługiwane typy plików:\n Pliki wykonywalne GameCube (.bin/.dol/.elf)\n Obrazy płyt (.gcm/.iso/.nkit.iso/.tgc)\n Muzyka MP3 (.mp3)\n Pliki flash WASP/WKF (.fzn)\n Pliki kart pamięci GameCube (.gci/.gcs/.sav)\n Pliki wykonywalne GameCube z parametrami (.dol+cli)"
 
 msgid "UI Motion:\n\nFull - Calm spatial motion and ambient detail (default)\nReduced - Faster transitions without decorative travel\nOff - Menu elements move instantly\n\nMotion never delays input or changes the destination."
-msgstr ""
+msgstr "Ruch interfejsu:\n\nPełny - łagodne ruchy przestrzenne i szczegóły otoczenia (domyślne)\nOgraniczony - szybsze przejścia bez ozdobnych animacji\nWył. - elementy menu zmieniają położenie natychmiast\n\nAnimacje nie opóźniają reakcji na sterowanie ani nie zmieniają celu."
 
 msgid "Menu Color:\n\nColors the cube, its light, the panels and the text, and\nthe backdrop and waves while they follow it.\nIndigo (default) is the GameCube's own color; Spice and\nJet Black are GameCube colors too.\n\nCover art, button icons, warnings and enabled cheats\nkeep their own colors."
-msgstr ""
+msgstr "Kolor menu:\n\nNadaje kolor sześcianowi, jego światłu, panelom i tekstowi,\na także tłu i falom, gdy podążają za sześcianem.\nIndigo (domyślny) to oryginalny kolor GameCube; Spice i\nJet Black również są kolorami GameCube.\n\nOkładki, ikony przycisków, ostrzeżenia i włączone kody\nzachowują własne kolory."
 
 msgid "Backdrop Color:\n\nColors the backdrop behind the cube and its faint rings.\nMenu Color (default) - The backdrop follows Menu Color.\nA color - The backdrop keeps that color whatever Menu\nColor is.\n\nEvery color keeps the backdrop as dark, so the cube and\nthe text stand out as before."
-msgstr ""
+msgstr "Kolor tła:\n\nNadaje kolor tłu za sześcianem i jego delikatnym pierścieniom.\nKolor menu (domyślny) - tło podąża za kolorem menu.\nWybrany kolor - tło zachowuje ten kolor niezależnie od\nkoloru menu.\n\nKażdy kolor utrzymuje ciemne tło, aby sześcian i tekst\npozostały dobrze widoczne."
 
 msgid "Wave Color:\n\nColors the waves that drift behind the cube.\nMenu Color (default) - The waves follow Menu Color.\nA color - The waves keep that color whatever Menu Color\nis."
-msgstr ""
+msgstr "Kolor fal:\n\nNadaje kolor falom przesuwającym się za sześcianem.\nKolor menu (domyślny) - fale używają koloru menu.\nWybrany kolor - fale zachowują ten kolor niezależnie od\nkoloru menu."
 
 msgid "Library Icon:\n\nThe picture on the cube's Library face: Controller (default),\nBooks, Covers or Play. Each face has its own four icons.\n\nController mirrors your controller.\nEvery icon glows in the same shade, and the face keeps its\nname and what A opens."
-msgstr ""
+msgstr "Ikona Biblioteki:\n\nObraz na ścianie Biblioteki sześcianu: Kontroler (domyślne),\nKsiążki, Okładki lub Graj. Każda ściana ma własne cztery ikony.\n\nKontroler odwzorowuje używany kontroler.\nKażda ikona świeci tym samym odcieniem, a ściana zachowuje\nswoją nazwę i opis działania przycisku A."
 
 msgid "Source Icon:\n\nThe picture on the cube's Source face: Hub (default),\nDisc, SD Card or Folder. Each face has its own four icons.\n\nThe Disc's glints turn while the menu moves.\nEvery icon glows in the same shade, and the face keeps its\nname and what A opens."
-msgstr ""
+msgstr "Ikona Źródła:\n\nObraz na ścianie Źródła sześcianu: Hub (domyślne),\nPłyta, Karta SD lub Folder. Każda ściana ma własne cztery ikony.\n\nBłyski na płycie obracają się podczas ruchu menu.\nKażda ikona świeci tym samym odcieniem, a ściana zachowuje\nswoją nazwę i opis działania przycisku A."
 
 msgid "Settings Icon:\n\nThe picture on the cube's Settings face: Sliders (default),\nGear, Toggles or Dial. Each face has its own four icons.\n\nSliders, Gear and Dial move while the menu does.\nEvery icon glows in the same shade, and the face keeps its\nname and what A opens."
-msgstr ""
+msgstr "Ikona Ustawień:\n\nObraz na ścianie Ustawień sześcianu: Suwaki (domyślne),\nKoło zębate, Przełączniki lub Pokrętło. Każda ściana ma własne ikony.\n\nSuwaki, koło zębate i pokrętło poruszają się wraz z menu.\nKażda ikona świeci tym samym odcieniem, a ściana zachowuje\nswoją nazwę i opis działania przycisku A."
 
 msgid "System Icon:\n\nThe picture on the cube's System face: Clock (default),\nInfo, Power or Chip. Each face has its own four icons.\n\nClock tells the time.\nEvery icon glows in the same shade, and the face keeps its\nname and what A opens."
-msgstr ""
+msgstr "Ikona Systemu:\n\nObraz na ścianie Systemu sześcianu: Zegar (domyślne),\nInformacje, Zasilanie lub Układ scalony. Każda ściana ma własne ikony.\n\nZegar pokazuje godzinę.\nKażda ikona świeci tym samym odcieniem, a ściana zachowuje\nswoją nazwę i opis działania przycisku A."
 
 msgid "Panel Transparency:\n\nEnabled - Menu panels are translucent so the backdrop\nshows through, GameCube-menu style (default)\nDisabled - Panels are solid."
-msgstr ""
+msgstr "Przezroczystość paneli:\n\nWłączona - panele menu są półprzezroczyste i widać przez nie tło,\njak w menu GameCube (domyślne)\nWyłączona - panele są nieprzezroczyste."
 
 msgid "Animated Backdrop:\n\nEnabled - The backdrop gently drifts (default)\nDisabled - The backdrop is static."
-msgstr ""
+msgstr "Animowane tło:\n\nWłączone - tło powoli się przesuwa (domyślne)\nWyłączone - tło jest statyczne."
 
 msgid "Menu Music:\n\nEnabled - Play Up in the Sky, Indigo's menu music (default)\nDisabled - Silent.\n\nChanges take effect immediately."
-msgstr ""
+msgstr "Muzyka menu:\n\nWłączona - odtwarzaj Up in the Sky, muzykę menu Indigo (domyślne)\nWyłączona - cisza.\n\nZmiany są stosowane natychmiast."
 
 msgid "Menu Sounds:\n\nEnabled - Soft blip/confirm sounds on navigation (default)\nDisabled - Silent."
-msgstr ""
+msgstr "Dźwięki menu:\n\nWłączone - ciche dźwięki nawigacji i potwierdzania (domyślne)\nWyłączone - cisza."
 
 msgid "Load at startup:\n\nWhat Indigo opens when it starts.\n\nA chooses a device, then a folder on it: X picks the folder\nyou are in. Z on a game's details sets a game instead; Z on\nthat game again, or on .. in the folder's file list, turns\nit off."
-msgstr ""
+msgstr "Ładuj przy starcie:\n\nOkreśla, co Indigo otwiera po uruchomieniu.\n\nA wybiera urządzenie, a następnie folder na nim: X wybiera bieżący folder.\nZ na szczegółach gry ustawia konkretną grę; ponowne Z na tej grze\nlub na .. na liście plików wyłącza tę opcję."
 
 msgid "Flatten directory:\n\nFlattens a directory structure matching a glob pattern.\n\nWhile Library Folders is on, it sets this itself."
-msgstr ""
+msgstr "Spłaszcz katalog:\n\nSpłaszcza strukturę katalogów pasującą do wzorca glob.\n\nGdy Foldery biblioteki są włączone, ta opcja ustawia się automatycznie."
 
 msgid "Show hidden files:\n\nLists files and folders marked hidden, such as the /swiss folder\nthat holds Indigo's settings."
-msgstr ""
+msgstr "Pokaż ukryte pliki:\n\nWyświetla ukryte pliki i foldery, takie jak folder /swiss\nzawierający ustawienia Indigo."
 
 msgid "Menu Widescreen:\n\nYes - Drawn for a TV set to 16:9: the background fills the\nscreen and the menus keep their shape.\nNo - Drawn for a 4:3 picture (default)\n\nSet your TV or HDMI adapter to 16:9 too. Games follow Force\nWidescreen in Game Defaults, not this."
-msgstr ""
+msgstr "Panoramiczne menu:\n\nTak - menu rysowane dla telewizora 16:9: tło wypełnia ekran,\na menu zachowują proporcje.\nNie - obraz 4:3 (domyślne)\n\nUstaw także telewizor lub adapter HDMI na 16:9. Gry korzystają\nz opcji Wymuś panoramiczny obraz w ustawieniach domyślnych gry."
 
 msgid "Library Layout:\n\n3D Boxes - Game cases with depth; Left and Right move (default)\nVertical - A column of covers; Up and Down move\nGrid - Rows of five covers; every direction moves\nSpotlight - A gameplay still over banners; Left and Right move\nJewel Case - A CD case, its disc spinning; Left and Right move\n\nThe selected game's title and details show beside its cover in\nVertical and its still in Spotlight, and above the controls in Grid.\nEvery layout wraps round from the last game to the first; L and R\njump a page. Y opens the focused game's settings. In Jewel Case the\nC-stick turns the case."
-msgstr ""
+msgstr "Układ biblioteki:\n\nPudełka 3D - przestrzenne pudełka gier; Lewo i Prawo przesuwają (domyślne)\nPionowy - kolumna okładek; Góra i Dół przesuwają\nSiatka - rzędy po pięć okładek; wszystkie kierunki przesuwają\nWyróżniony - kadr z gry nad banerami; Lewo i Prawo przesuwają\nPudełko na płytę - pudełko CD z obracającą się płytą; Lewo i Prawo przesuwają\n\nTytuł i szczegóły wybranej gry są obok okładki w widoku Pionowym,\na obok kadru w widoku Wyróżnionym oraz nad przyciskami w widoku Siatka.\nKażdy układ przechodzi z ostatniej gry do pierwszej; L i R zmieniają stronę.\nY otwiera ustawienia wybranej gry. W widoku Pudełko na płytę C-stick obraca pudełko."
 
 msgid "Library Folders:\n\nOff - The Library is one list of every game in /games, however\nthey sit in folders there (default)\nOn - The Library shows the folders in /games beside the games:\nA opens one, B goes back. A folder in a folder is the deepest;\nit lists every game below it.\n\nKeep a game's discs in the same folder."
-msgstr ""
+msgstr "Foldery biblioteki:\n\nWył. - Biblioteka to jedna lista wszystkich gier w /games, niezależnie\nod tego, w jakich folderach się znajdują (domyślne)\nWł. - Biblioteka pokazuje foldery w /games obok gier:\nA otwiera folder, B wraca. Folder wewnątrz folderu to najgłębszy poziom;\nwyświetla wszystkie znajdujące się w nim gry.\n\nPrzechowuj płyty jednej gry w tym samym folderze."
 
 msgid "Saves on Details:\n\nOn - Show saves when there are two or more copies (default).\nAlways - Show saves even with one copy or none.\nOff - Leave the memory cards alone.\n\nOn and Always read both slots and the Save Folder.\nWith multiple copies, Left and Right choose one to start with."
-msgstr ""
+msgstr "Zapisy w szczegółach:\n\nWł. - pokazuj zapisy, gdy istnieją co najmniej dwie kopie (domyślne).\nZawsze - pokazuj zapisy nawet przy jednej kopii lub ich braku.\nWył. - nie odczytuj kart pamięci.\n\nWł. i Zawsze odczytują oba gniazda i Folder zapisów.\nPrzy wielu kopiach Lewo i Prawo wybierają tę, od której rozpocząć."
 
 msgid "Idle Animation:\n\nHow the cube moves while Home rests.\nCalm - A slight drift, turned a little to the right (default)\nSway - It turns slowly left and right, so the faces beside\nthe one in front peek round its edges\n\nUI Motion Reduced or Off keeps the cube still."
-msgstr ""
+msgstr "Animacja bezczynności:\n\nOkreśla ruch sześcianu, gdy Ekran główny jest bezczynny.\nSpokojna - lekki ruch, z niewielkim obrotem w prawo (domyślne)\nKołysanie - powolny obrót w lewo i prawo, przez co sąsiednie ściany\nwychylają się zza ściany przedniej.\n\nOgraniczony lub wyłączony Ruch interfejsu zatrzymuje sześcian."
 
 msgid "Waves:\n\nOn - Waves drift behind the cube (default)\nOff - No waves: the backdrop and its rings only\n\nWave Color and Wave Speed apply while they are on."
-msgstr ""
+msgstr "Fale:\n\nWł. - fale przesuwają się za sześcianem (domyślne)\nWył. - bez fal, pozostaje tylko tło i jego pierścienie\n\nKolor fal i Szybkość fal działają, gdy fale są włączone."
 
 msgid "On-screen Controls:\n\nOn - Home shows its button hints under the cube (default)\nOff - Home shows none\n\nOther screens, and Restart's question, keep theirs.\nY on Home always opens Settings."
-msgstr ""
+msgstr "Elementy sterujące na ekranie:\n\nWł. - Ekran główny pokazuje pod sześcianem podpowiedzi przycisków (domyślne)\nWył. - Ekran główny ich nie pokazuje\n\nPozostałe ekrany oraz pytanie o ponowne uruchomienie nadal je wyświetlają.\nY na Ekranie głównym zawsze otwiera Ustawienia."
 
 msgid "Face Labels:\n\nOn - Home names the face in front under the cube (default)\nOff - The cube shows only its icons."
-msgstr ""
+msgstr "Etykiety ścian:\n\nWł. - Ekran główny pokazuje nazwę przedniej ściany pod sześcianem (domyślne)\nWył. - sześcian pokazuje tylko ikony."
 
 msgid "Menu Language:\n\nThe language Indigo's menus are in: English (default) or\nUkrainian. Ukrainian's words come from swiss/indigo/uk.po on\nthe settings device; without that file the menus stay English.\n\nGames, their titles and System Language don't change, and\nthe settings files stay in English."
-msgstr ""
+msgstr "Język menu:\n\nJęzyk ekranów Indigo: angielski (domyślny), ukraiński lub polski.\nTłumaczenie ukraińskie jest w swiss/indigo/uk.po, a polskie\nw swiss/indigo/pl.po na urządzeniu ustawień. Bez odpowiedniego pliku\nmenu pozostaje po angielsku.\n\nGry, ich tytuły i Język systemu nie zmieniają się; pliki ustawień\npozostają w języku angielskim."
 
 msgid "Wave Speed:\n\nHow fast the waves behind the cube drift.\nSlow - Half as fast\nNormal - As they always have (default)\nFast - Three times as fast\n\nUI Motion Off or Reduced, or Animated Backdrop off (Setup >\nLibrary), still stops them."
-msgstr ""
+msgstr "Szybkość fal:\n\nOkreśla tempo przesuwania się fal za sześcianem.\nWolno - dwa razy wolniej\nNormalnie - standardowa szybkość (domyślna)\nSzybko - trzy razy szybciej\n\nRuch interfejsu Wył. lub Ograniczony albo wyłączone Animowane tło\n(Ustawienia > Biblioteka) również zatrzymuje fale."
 
 msgid "Clock Position:\n\nRight - Show the time at the top right.\nLeft - Show the time at the top left.\nOff - Hide the time."
-msgstr ""
+msgstr "Położenie zegara:\n\nPrawo - pokazuj godzinę w prawym górnym rogu.\nLewo - pokazuj godzinę w lewym górnym rogu.\nWył. - ukryj zegar."
 
 msgid "Temperature:\n\nRight - The CPU temperature dial sits in the top right\ncorner (default)\nLeft - It sits in the top left corner instead\nOff - It is not shown\n\nIn the clock's corner, the dial sits nearer the edge."
-msgstr ""
+msgstr "Temperatura:\n\nPrawo - wskaźnik temperatury CPU w prawym górnym rogu (domyślne)\nLewo - wskaźnik w lewym górnym rogu\nWył. - wskaźnik nie jest wyświetlany\n\nW rogu z zegarem wskaźnik znajduje się bliżej krawędzi."
 
 msgid "Up Face:\n\nThe menu above Library: Source (default), another\nmenu, or None.\n\nThe menus: Source, Settings, System, Apps, Memory Cards,\nEmulators and File Browser. Classic turns Up to it; Infinite\nturns through the faces above, left, right and below Library,\nin that order. A menu on no side is off the cube. Y on Home\nalways opens Settings, and Apps and Emulators show while the\nsource has a program in /apps or /emulators."
-msgstr ""
+msgstr "Górna ściana:\n\nMenu nad Biblioteką: Źródło (domyślne), inne menu lub Brak.\n\nMenu: Źródło, Ustawienia, System, Aplikacje, Karty pamięci,\nEmulatory i Przeglądarka plików. Tryb Klasyczny obraca w górę;\nNieskończony przechodzi kolejno przez ściany nad, po lewej,\npo prawej i pod Biblioteką. Menu bez przypisanej ściany jest wyłączone.\nY na Ekranie głównym zawsze otwiera Ustawienia. Aplikacje i Emulatory\nsą widoczne, gdy źródło zawiera program w /apps lub /emulators."
 
 msgid "Left Face:\n\nThe menu left of Library: Settings (default), another\nmenu, or None.\n\nThe menus: Source, Settings, System, Apps, Memory Cards,\nEmulators and File Browser. Classic turns Left to it; Infinite\nturns through the faces above, left, right and below Library,\nin that order. A menu on no side is off the cube. Y on Home\nalways opens Settings, and Apps and Emulators show while the\nsource has a program in /apps or /emulators."
-msgstr ""
+msgstr "Lewa ściana:\n\nMenu po lewej stronie Biblioteki: Ustawienia (domyślne), inne menu lub Brak.\n\nMenu: Źródło, Ustawienia, System, Aplikacje, Karty pamięci,\nEmulatory i Przeglądarka plików. Tryb Klasyczny obraca w lewo;\nNieskończony przechodzi kolejno przez ściany nad, po lewej,\npo prawej i pod Biblioteką. Menu bez przypisanej ściany jest wyłączone.\nY na Ekranie głównym zawsze otwiera Ustawienia. Aplikacje i Emulatory\nsą widoczne, gdy źródło zawiera program w /apps lub /emulators."
 
 msgid "Right Face:\n\nThe menu right of Library: System (default), another\nmenu, or None.\n\nThe menus: Source, Settings, System, Apps, Memory Cards,\nEmulators and File Browser. Classic turns Right to it; Infinite\nturns through the faces above, left, right and below Library,\nin that order. A menu on no side is off the cube. Y on Home\nalways opens Settings, and Apps and Emulators show while the\nsource has a program in /apps or /emulators."
-msgstr ""
+msgstr "Prawa ściana:\n\nMenu po prawej stronie Biblioteki: System (domyślne), inne menu lub Brak.\n\nMenu: Źródło, Ustawienia, System, Aplikacje, Karty pamięci,\nEmulatory i Przeglądarka plików. Tryb Klasyczny obraca w prawo;\nNieskończony przechodzi kolejno przez ściany nad, po lewej,\npo prawej i pod Biblioteką. Menu bez przypisanej ściany jest wyłączone.\nY na Ekranie głównym zawsze otwiera Ustawienia. Aplikacje i Emulatory\nsą widoczne, gdy źródło zawiera program w /apps lub /emulators."
 
 msgid "Down Face:\n\nThe menu below Library: Apps (default), another\nmenu, or None.\n\nThe menus: Source, Settings, System, Apps, Memory Cards,\nEmulators and File Browser. Classic turns Down to it; Infinite\nturns through the faces above, left, right and below Library,\nin that order. A menu on no side is off the cube. Y on Home\nalways opens Settings, and Apps and Emulators show while the\nsource has a program in /apps or /emulators."
-msgstr ""
+msgstr "Dolna ściana:\n\nMenu pod Biblioteką: Aplikacje (domyślne), inne menu lub Brak.\n\nMenu: Źródło, Ustawienia, System, Aplikacje, Karty pamięci,\nEmulatory i Przeglądarka plików. Tryb Klasyczny obraca w dół;\nNieskończony przechodzi kolejno przez ściany nad, po lewej,\npo prawej i pod Biblioteką. Menu bez przypisanej ściany jest wyłączone.\nY na Ekranie głównym zawsze otwiera Ustawienia. Aplikacje i Emulatory\nsą widoczne, gdy źródło zawiera program w /apps lub /emulators."
 
 msgid "Cube:\n\nInfinite - Left and Right turn round every face in a ring (default)\nClassic - Every menu sits on its own side of the cube, as on\nthe GameCube\n\nIn Classic, turn to a side, and back to Library to reach the\nothers; Up Face, Left Face, Right Face and Down Face say\nwhat is on each side. B turns back to Library."
-msgstr ""
+msgstr "Sześcian:\n\nNieskończony - Lewo i Prawo obracają się po wszystkich ścianach w pierścieniu (domyślne)\nKlasyczny - każde menu znajduje się na osobnej ścianie sześcianu, jak w GameCube\n\nW trybie Klasycznym obróć sześcian do wybranej ściany, a następnie wróć\ndo Biblioteki, aby przejść do pozostałych. Górna, Lewa, Prawa i Dolna ściana\nokreślają przypisane menu. B wraca do Biblioteki."
 
 msgid "Boot without prompts:\n\nStarts a game as soon as you choose it, without its detail screen.\nHold B while choosing a game to see the screen instead; that turns\nthis off for the rest of the session."
-msgstr ""
+msgstr "Uruchamiaj bez pytań:\n\nUruchamia grę natychmiast po jej wybraniu, bez ekranu szczegółów.\nPrzytrzymaj B podczas wyboru gry, aby zobaczyć ten ekran; wyłącza to\nopcję do końca bieżącej sesji."
 
 msgid "Init network at startup:\n\nDisabled - Do not initialise the BBA even if present (default)\nEnabled - If a BBA is present, it will be initialised at startup\n\nIf initialised, navigate to the IP in a web browser to backup\nvarious data. wiiload is available for iterative development."
-msgstr ""
+msgstr "Inicjalizuj sieć przy starcie:\n\nWyłączone - nie inicjalizuj BBA, nawet jeśli jest dostępny (domyślne)\nWłączone - jeśli BBA jest dostępny, zostanie zainicjalizowany przy starcie\n\nPo inicjalizacji otwórz przeglądarkę i przejdź do adresu IP, aby wykonać\nkopię zapasową różnych danych. Dostępne jest też wiiload do iteracyjnego programowania."
 
 msgid "FSP Path MTU:\n\nThe valid range is between 576 and 2030 bytes (default: 1500).\nIncreasing this value may provide a performance enhancement.\n\nThe maximum packet size on the server should be set to at least\nthis value, minus 40 bytes. The Layer 2 MTU on all involved\nnetwork interfaces must be set to at least this value.\n\nMisconfiguration will result in read errors. Users of USB Dolphin\nneed to observe limitations specific to their USB Ethernet adapter."
 msgstr ""
