@@ -202,6 +202,11 @@ def main():
     assert not failures, f"{len(failures)} problems in {LANGUAGE_LABEL}"
     held = parse_on_host(len(found))
     missing = [t for t in drawn if t not in seen]
+    if POLISH_MODE and missing:
+        print("Untranslated interface strings:")
+        for text in missing:
+            print(f"  {text!r}")
+        raise AssertionError(f"{len(missing)} interface strings have no Polish translation")
     print(f"Menu Language: {LANGUAGE_LABEL}'s {len(found)} entries hold, and the console's parser keeps "
           f"them all ({len(missing)} drawn strings stay English) in {held:,} bytes of RAM PASS")
 
