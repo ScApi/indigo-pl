@@ -1,0 +1,140 @@
+# Recreate the Polish UI glyph atlas from an immutable, checksum-pinned Noto source.
+# The path filter makes the initial addition run once; later runs are manual.
+name: Rebuild Polish font atlas
+
+on:
+  push:
+    branches: [polish-localization]
+    paths:
+      - .github/workflows/rebuild-polish-font.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: polish-font-atlas-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  TOOLCHAIN: ghcr.io/extremscorner/libogc2@sha256:7c91503254afcf0acebc8edb6f81fc8535860c42ae31ca33dd1573464eb12565
+  FONT_SHA256: 50b6531e12bd3fdef96a85b9ec1b7b2d500d3e99c69e15af9699f6f50357621a
+  FONT_REVISION: 5053fed99eb992593eba191393777759c18f73b2
+  FONT_PATH: fonts/ttf/hinted/instance_ttf/NotoSans-Medium.ttf
+  PILLOW_VERSION: 11.3.0
+
+jobs:
+  rebuild:
+    name: Generate, test and package
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Install pinned font rasterizer
+        run: |
+          python3 -m venv "$RUNNER_TEMP/font-venv"
+          "$RUNNER_TEMP/font-venv/bin/python" -m pip install --disable-pip-version-check --no-input "Pillow==$PILLOW_VERSION"
+          echo "$RUNNER_TEMP/font-venv/bin" >> "$GITHUB_PATH"
+
+      - name: Download and verify official Noto Sans Medium
+        run: |
+          url="https://raw.githubusercontent.com/notofonts/NotoSans/$FONT_REVISION/$FONT_PATH"
+          curl --fail --location --retry 3 --connect-timeout 20 --max-time 180 "$url" --output "$RUNNER_TEMP/NotoSans-Medium.ttf"
+          echo "$FONT_SHA256  $RUNNER_TEMP/NotoSans-Medium.ttf" | sha256sum --check
+          test "$(wc -c < "$RUNNER_TEMP/NotoSans-Medium.ttf" | tr -d ' ')" = "507888"
+
+      - name: Generate atlas and refresh its checksum
+        run: |
+          python buildtools/ui/generate_polish_font.py "$RUNNER_TEMP/NotoSans-Medium.ttf"
+          atlas="cube/swiss/source/gui/ui_font_polish.inc"
+          digest="$(sha256sum "$atlas" | awk '{print $1}')"
+          echo "ATLAS_SHA256=$digest" >> "$GITHUB_ENV"
+          python3 - "$digest" <<'PY'
+          from pathlib import Path
+          import re
+          import sys
+
+          p = Path("buildtools/ui/prepare_polish_font.py")
+          source = p.read_text(encoding="utf-8")
+          updated, count = re.subn(
+              r'(?m)^EXPECTED_SHA256 = "[0-9a-f]{64}"$',
+              f'EXPECTED_SHA256 = "{sys.argv[1]}"',
+              source,
+          )
+          if count != 1:
+              raise SystemExit(f"Expected one atlas checksum declaration, found {count}")
+          p.write_text(updated, encoding="utf-8", newline="\\n")
+          PY
+          gzip -n -9 -c "$atlas" > buildtools/ui/assets/ui_font_polish.inc.gz
+          gzip -t buildtools/ui/assets/ui_font_polish.inc.gz
+          python3 buildtools/ui/prepare_polish_font.py
+          test "$(sha256sum "$atlas" | awk '{print $1}')" = "$digest"
+
+      - name: Run host test suite
+        run: bash buildtools/ui/tests/run_tests.sh all
+
+      - name: Build with the pinned GameCube toolchain
+        run: |
+          docker run --rm -v "$GITHUB_WORKSPACE:/work" -w /work "$TOOLCHAIN" make -j8 dev
+          buildtools/ci/check_unwind.sh cube/swiss/swiss.elf
+          python3 buildtools/ci/check_stack_usage.py cube/swiss
+
+      - name: Package and validate SD card image
+        run: |
+          mkdir -p dist
+          buildtools/sd_package.sh dev cube/swiss/swiss.dol dist
+          python3 buildtools/ci/check_package.py "dist/Indigo-dev.zip" \
+            --dol cube/swiss/swiss.dol --version dev
+
+      - name: Write font provenance
+        run: |
+          cat > buildtools/ui/assets/ui_font_polish.source.md <<EOF
+          # Polish UI font atlas provenance
+
+          - Typeface: Noto Sans Medium, hinted static TrueType build.
+          - Upstream repository: https://github.com/notofonts/NotoSans
+          - Immutable revision: $FONT_REVISION
+          - Source path: $FONT_PATH
+          - Source URL: https://raw.githubusercontent.com/notofonts/NotoSans/$FONT_REVISION/$FONT_PATH
+          - Source file size: 507888 bytes
+          - Source SHA-256: $FONT_SHA256
+          - License: SIL Open Font License 1.1 (upstream LICENSE at the pinned revision; repository copy: docs/licenses/noto-sans-ofl.txt).
+          - Generator: buildtools/ui/generate_polish_font.py
+          - Pillow: $PILLOW_VERSION
+          - Glyphs: 18 Polish Latin Extended characters (see CODES in the generator).
+          - Rasterization: 20 px, 24 px cells, baseline 19 px; GX I4 tiled sheet 512 px wide.
+          - Generated atlas SHA-256: $ATLAS_SHA256
+          - Compressed asset: gzip -n -9, with timestamp omitted.
+
+          The TTF is fetched from the immutable upstream revision, verified against
+          its SHA-256, and is not stored in this repository. Only the generated atlas
+          is committed.
+          EOF
+          git diff --check
+
+      - name: Commit the reproducible atlas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add buildtools/ui/prepare_polish_font.py \
+            buildtools/ui/assets/ui_font_polish.inc.gz \
+            buildtools/ui/assets/ui_font_polish.source.md
+          if git diff --cached --quiet; then
+            echo "Atlas and metadata are already up to date."
+          else
+            git commit -m "Rebuild Polish font atlas from pinned Noto source"
+            git push
+          fi
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: indigo-polish-font-dev-${{ github.run_id }}
+          path: |
+            dist/Indigo-dev.zip
+            buildtools/ui/assets/ui_font_polish.inc.gz
+            buildtools/ui/assets/ui_font_polish.source.md
+          if-no-files-found: error
+          retention-days: 14
