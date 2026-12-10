@@ -115,10 +115,10 @@ static inline bool UILang_SheetLead(unsigned byte)
 }
 
 /* The first character of text: its Unicode code point, and how many bytes
- * of text it takes. UTF-8 is read only for the letters the Cyrillic sheet
- * draws, which also shows a file name's Cyrillic (FatFs hands names over in
- * UTF-8); every other byte is one character of the IPL font's own encoding,
- * as before. 0 at the end of text. */
+ * of text it takes. UTF-8 is read only for the letters in the Polish or
+ * Cyrillic sheets, which also lets the file browser show such file names
+ * (FatFs hands names over in UTF-8); every other byte is one character of
+ * the IPL font's own encoding, as before. 0 at the end of text. */
 static inline unsigned UILang_Character(const char *text, int *bytes)
 {
 	const uint8_t *c = (const uint8_t *)text;
