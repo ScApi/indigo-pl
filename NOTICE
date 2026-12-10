@@ -82,10 +82,11 @@ Third-party components redistributed in this tree:
 
   Noto Sans — https://github.com/notofonts/latin-greek-cyrillic
     Copyright 2022 The Noto Project Authors. SIL Open Font License 1.1; see
-    docs/licenses/noto-sans-ofl.txt. Menu Language's Ukrainian letters are
-    drawn from it into a glyph sheet in Indigo's DOL
-    (cube/swiss/source/gui/ui_font_cyrillic.inc, made by
-    buildtools/ui/generate_cyrillic_font.py); the font itself isn't carried.
+    docs/licenses/noto-sans-ofl.txt. Menu Language's Ukrainian and Polish
+    letters are drawn from it into glyph sheets in Indigo's DOL
+    (cube/swiss/source/gui/ui_font_cyrillic.inc and ui_font_polish.inc).
+    The Polish sheet is materialized by buildtools/ui/prepare_polish_font.py;
+    the font itself isn't carried.
 
   Up in the Sky — https://opengameart.org/content/up-in-the-sky
     Music by Memoraphile, released under CC0 1.0 (also offered under CC-BY 4.0
