@@ -18,7 +18,7 @@ concurrency:
 
 env:
   TOOLCHAIN: ghcr.io/extremscorner/libogc2@sha256:7c91503254afcf0acebc8edb6f81fc8535860c42ae31ca33dd1573464eb12565
-  FONT_SHA256: 50b6531e12bd3fdef96a85b9ec1b7b2d500d3e99c69e15af9699f6f50357621a
+  FONT_SHA256: 525cd0a94c9c48f71aff0bfb7a7bbd3291a24c01952d878c3a6e706634106d59
   FONT_REVISION: 5053fed99eb992593eba191393777759c18f73b2
   FONT_PATH: fonts/ttf/hinted/instance_ttf/NotoSans-Medium.ttf
   PILLOW_VERSION: 11.3.0
@@ -43,8 +43,8 @@ jobs:
         run: |
           url="https://raw.githubusercontent.com/notofonts/NotoSans/$FONT_REVISION/$FONT_PATH"
           curl --fail --location --retry 3 --connect-timeout 20 --max-time 180 "$url" --output "$RUNNER_TEMP/NotoSans-Medium.ttf"
-          echo "Downloaded font SHA-256: $(sha256sum "$RUNNER_TEMP/NotoSans-Medium.ttf" | awk '{print $1}')"
-          echo "Downloaded font size: $(wc -c < "$RUNNER_TEMP/NotoSans-Medium.ttf" | tr -d ' ') bytes"
+          echo "$FONT_SHA256  $RUNNER_TEMP/NotoSans-Medium.ttf" | sha256sum --check
+          test "$(wc -c < "$RUNNER_TEMP/NotoSans-Medium.ttf" | tr -d ' ')" = "507888"
           test "$(wc -c < "$RUNNER_TEMP/NotoSans-Medium.ttf" | tr -d ' ')" = "507888"
 
       - name: Generate atlas and refresh its checksum
