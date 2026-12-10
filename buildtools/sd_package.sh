@@ -7,7 +7,7 @@
 #     swiss/patches/apploader.img    In-Game Reset (Apploader) returns to Indigo
 #     swiss/ui/                      posters.pak, if you add one
 #     swiss/indigo/LICENSE.txt, NOTICE.txt
-#     swiss/indigo/uk.po             Menu Language Ukrainian's words
+#     swiss/indigo/uk.po, pl.po      Menu Language Ukrainian and Polish
 # Usage: buildtools/sd_package.sh <version> [swiss.dol] [out dir]
 # Run `make dev` first (see README, Install); run from the repository root.
 set -eu
@@ -29,9 +29,9 @@ python3 buildtools/dol2ipl.py "$card/swiss/patches/apploader.img" "$reboot" "*in
 cp LICENSE "$card/swiss/indigo/LICENSE.txt"
 cp NOTICE "$card/swiss/indigo/NOTICE.txt"
 cp docs/licenses/lwip.txt "$card/swiss/indigo/LICENSE-lwip.txt"
-# Menu Language Ukrainian's words, and the licence of the font its letters
-# are drawn from.
+# Menu Language translations; Ukrainian and Polish glyphs are embedded in the DOL.
 cp cube/swiss/source/gui/lang/uk.po "$card/swiss/indigo/uk.po"
+cp cube/swiss/source/gui/lang/pl.po "$card/swiss/indigo/pl.po"
 cp docs/licenses/noto-sans-ofl.txt "$card/swiss/indigo/LICENSE-NotoSans.txt"
 cat > "$card/Indigo-README.txt" <<TXT
 Indigo $version - an unofficial fork of Swiss with the interface rebuilt
