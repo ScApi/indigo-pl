@@ -53,7 +53,7 @@ def problems(zip_path: Path, dol: bytes, version: str) -> list[str]:
         if "swiss/patches/apploader.img" in names:
             # dol2ipl.py writes the name into the image header's 16-byte date
             # field, so a long version is cut to fit.
-            header = archive.read("swiss/patches/apploader.img")[:16].rstrip(b"\\0")
+            header = archive.read("swiss/patches/apploader.img")[:16].rstrip(b"\0")
             if header != f"*indigo-{version}".encode()[:16]:
                 found.append(f"apploader.img is named {header!r}, not *indigo-{version}")
         if "Indigo-README.txt" in names:
