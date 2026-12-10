@@ -67,7 +67,7 @@ jobs:
           )
           if count != 1:
               raise SystemExit(f"Expected one atlas checksum declaration, found {count}")
-          p.write_text(updated, encoding="utf-8", newline="\\n")
+          p.write_text(updated, encoding="utf-8", newline=chr(10))
           PY
           gzip -n -9 -c "$atlas" > buildtools/ui/assets/ui_font_polish.inc.gz
           gzip -t buildtools/ui/assets/ui_font_polish.inc.gz
