@@ -2882,484 +2882,484 @@ msgid "OVERVIEW"
 msgstr "PRZEGLĄD"
 
 msgid "Live console, source, output, and build summary."
-msgstr ""
+msgstr "Podsumowanie na żywo konsoli, źródła, wyjścia i kompilacji."
 
 msgid "Hardware identity and low-level revision details."
-msgstr ""
+msgstr "Identyfikacja sprzętu i szczegóły rewizji niskiego poziomu."
 
 msgid "CONNECTIONS"
-msgstr ""
+msgstr "POŁĄCZENIA"
 
 msgid "Storage and peripherals captured on page entry."
-msgstr ""
+msgstr "Nośniki danych i urządzenia peryferyjne wykryte po otwarciu strony."
 
 msgid "INPUT / OUTPUT"
-msgstr ""
+msgstr "WEJŚCIE / WYJŚCIE"
 
 msgid "Controller sockets and active video state."
-msgstr ""
+msgstr "Gniazda kontrolerów i aktywny stan obrazu."
 
 msgid "ABOUT INDIGO"
-msgstr ""
+msgstr "O INDIGO"
 
 msgid "Version, toolchain, source, and support identity."
-msgstr ""
+msgstr "Wersja, łańcuch narzędzi, źródło i informacje o wsparciu."
 
 msgid "CREDITS"
-msgstr ""
+msgstr "TWÓRCY"
 
 msgid "People who made Swiss and Indigo possible."
-msgstr ""
+msgstr "Osoby, dzięki którym Swiss i Indigo mogły powstać."
 
 msgid "SUN"
-msgstr ""
+msgstr "NIE"
 
 msgid "MON"
-msgstr ""
+msgstr "PON"
 
 msgid "TUE"
-msgstr ""
+msgstr "WT"
 
 msgid "WED"
-msgstr ""
+msgstr "ŚR"
 
 msgid "THU"
-msgstr ""
+msgstr "CZW"
 
 msgid "FRI"
-msgstr ""
+msgstr "PT"
 
 msgid "SAT"
-msgstr ""
+msgstr "SOB"
 
 msgid "JAN"
-msgstr ""
+msgstr "STY"
 
 msgid "FEB"
-msgstr ""
+msgstr "LUT"
 
 msgid "MAR"
-msgstr ""
+msgstr "MAR"
 
 msgid "APR"
-msgstr ""
+msgstr "KWI"
 
 msgid "MAY"
-msgstr ""
+msgstr "MAJ"
 
 msgid "JUN"
-msgstr ""
+msgstr "CZE"
 
 msgid "JUL"
-msgstr ""
+msgstr "LIP"
 
 msgid "AUG"
-msgstr ""
+msgstr "SIE"
 
 msgid "SEP"
-msgstr ""
+msgstr "WRZ"
 
 msgid "OCT"
-msgstr ""
+msgstr "PAŹ"
 
 msgid "NOV"
-msgstr ""
+msgstr "LIS"
 
 msgid "DEC"
-msgstr ""
+msgstr "GRU"
 
 msgid "TIME UNAVAILABLE"
-msgstr ""
+msgstr "CZAS NIEDOSTĘPNY"
 
 msgid "DATE UNAVAILABLE"
-msgstr ""
+msgstr "DATA NIEDOSTĘPNA"
 
 msgid "INVALID OFFSET"
-msgstr ""
+msgstr "NIEPRAWIDŁOWE PRZESUNIĘCIE"
 
 msgid "%+d°C OFFSET"
-msgstr ""
+msgstr "PRZESUNIĘCIE %+d°C"
 
 msgid "L/R  PAGE %d OF %d    B  BACK"
-msgstr ""
+msgstr "L/R  STRONA %d Z %d    B  WSTECZ"
 
 msgid "PAGE %d OF %d"
-msgstr ""
+msgstr "STRONA %d Z %d"
 
 msgid "NOT MOUNTED"
-msgstr ""
+msgstr "NIE ZAMONTOWANO"
 
 msgid "READY"
-msgstr ""
+msgstr "GOTOWE"
 
 msgid "NTSC-J / JAPAN"
-msgstr ""
+msgstr "NTSC-J / JAPONIA"
 
 msgid "NTSC-U / AMERICAS"
-msgstr ""
+msgstr "NTSC-U / AMERYKI"
 
 msgid "PAL / EUROPE"
-msgstr ""
+msgstr "PAL / EUROPA"
 
 msgid "MPAL / BRAZIL"
-msgstr ""
+msgstr "MPAL / BRAZYLIA"
 
 msgid "REGION UNKNOWN"
-msgstr ""
+msgstr "NIEZNANY REGION"
 
 msgid "Open this folder at every start?\nHome is skipped until you turn it off.\nA  AUTOLOAD    B  CANCEL"
-msgstr ""
+msgstr "Otworzyć ten folder przy każdym uruchomieniu?\nEkran główny będzie pomijany do czasu wyłączenia tej opcji.\nA  AUTOSTART    B  ANULUJ"
 
 msgid "Open this game at every start?\nHome is skipped until you turn it off.\nA  AUTOLOAD    B  CANCEL"
-msgstr ""
+msgstr "Otworzyć tę grę przy każdym uruchomieniu?\nEkran główny będzie pomijany do czasu wyłączenia tej opcji.\nA  AUTOSTART    B  ANULUJ"
 
 msgid "Video Mode: %s\n%s Mode selected."
-msgstr ""
+msgstr "Tryb wideo: %s\nWybrano tryb %s."
 
 msgid "Video Mode: %s"
-msgstr ""
+msgstr "Tryb wideo: %s"
 
 msgid "Recent:"
-msgstr ""
+msgstr "Ostatnie:"
 
 msgid "Recent entry not found.\nPress A to continue."
-msgstr ""
+msgstr "Nie znaleziono ostatniej pozycji.\nPress A to continue."
 
 msgid "Recent device not found.\nPress A to continue."
-msgstr ""
+msgstr "Nie znaleziono urządzenia ostatniej pozycji.\nPress A to continue."
 
 msgid "Saving autoload\205"
-msgstr ""
+msgstr "Zapisywanie autostartu\205"
 
 msgid "read-only"
-msgstr ""
+msgstr "tylko do odczytu"
 
 msgid "Program folder"
-msgstr ""
+msgstr "Folder programu"
 
 msgid "GameCube disc"
-msgstr ""
+msgstr "Płyta GameCube"
 
 msgid "Compressed GameCube disc"
-msgstr ""
+msgstr "Skompresowana płyta GameCube"
 
 msgid "Program"
-msgstr ""
+msgstr "Program"
 
 msgid "Firmware update"
-msgstr ""
+msgstr "Aktualizacja oprogramowania"
 
 msgid "Music"
-msgstr ""
+msgstr "Muzyka"
 
 msgid "Picture"
-msgstr ""
+msgstr "Obraz"
 
 msgid "Text"
-msgstr ""
+msgstr "Tekst"
 
 msgid "File"
-msgstr ""
+msgstr "Plik"
 
 msgid "L  Choose storage"
-msgstr ""
+msgstr "L  Wybierz nośnik"
 
 msgid "Choose storage"
-msgstr ""
+msgstr "Wybierz nośnik"
 
 msgid "R  Choose storage"
-msgstr ""
+msgstr "R  Wybierz nośnik"
 
 msgid "This folder is empty."
-msgstr ""
+msgstr "Ten folder jest pusty."
 
 msgid "What it holds isn't shown here."
-msgstr ""
+msgstr "Zawartość folderu nie jest tutaj wyświetlana."
 
 msgid "GameCube disc  ·  %.4s%.2s%s%.*s"
-msgstr ""
+msgstr "Płyta GameCube  ·  %.4s%.2s%s%.*s"
 
 msgid "HIDDEN"
-msgstr ""
+msgstr "UKRYTY"
 
 msgid "On %s  \233  %s"
-msgstr ""
+msgstr "Na %s  \233  %s"
 
 msgid "Swiss can't start a compressed disc."
-msgstr ""
+msgstr "Swiss nie może uruchomić skompresowanego obrazu płyty."
 
 msgid "Games start on the left. Y swaps the two sides."
-msgstr ""
+msgstr "Gry uruchamiają się z lewej strony. Y zamienia strony."
 
 msgid "Hold L and press A to delete."
-msgstr ""
+msgstr "Przytrzymaj L i naciśnij A, aby usunąć."
 
 msgid "It's already in %s."
-msgstr ""
+msgstr "Ten plik już znajduje się w %s."
 
 msgid "%s %s to %s"
-msgstr ""
+msgstr "%s %s do %s"
 
 msgid "Moving"
-msgstr ""
+msgstr "Przenoszenie"
 
 msgid "Copying"
-msgstr ""
+msgstr "Kopiowanie"
 
 msgid "Copy to %s?"
-msgstr ""
+msgstr "Skopiować do %s?"
 
 msgid "To %s  \233  %s  ·  %s free"
-msgstr ""
+msgstr "Do %s  \233  %s  ·  wolne: %s"
 
 msgid "To %s  \233  %s"
-msgstr ""
+msgstr "Do %s  \233  %s"
 
 msgid "%s isn't ready, so the sides can't swap."
-msgstr ""
+msgstr "%s nie jest gotowy, więc nie można zamienić stron."
 
 msgid "Choose a Device"
-msgstr ""
+msgstr "Wybierz urządzenie"
 
 msgid "Storage Devices"
-msgstr ""
+msgstr "Urządzenia pamięci"
 
 msgid "Select a storage device to browse its folders"
-msgstr ""
+msgstr "Wybierz urządzenie pamięci, aby przeglądać jego foldery"
 
 msgid "Auto (Find a Games Folder)"
-msgstr ""
+msgstr "Auto (znajdź folder gier)"
 
 msgid "Clear"
-msgstr ""
+msgstr "Wyczyść"
 
 msgid "A  Select Device"
-msgstr ""
+msgstr "A  Wybierz urządzenie"
 
 msgid "Select Device"
-msgstr ""
+msgstr "Wybierz urządzenie"
 
 msgid "This device could not be read.\nA  OK"
-msgstr ""
+msgstr "Nie udało się odczytać tego urządzenia.\nA  OK"
 
 msgid "Use %s"
-msgstr ""
+msgstr "Użyj %s"
 
 msgid "Current"
-msgstr ""
+msgstr "Bieżący"
 
 msgid "Parent"
-msgstr ""
+msgstr "Nadrzędny"
 
 msgid "Switch Device..."
-msgstr ""
+msgstr "Zmień urządzenie..."
 
 msgid "Device"
-msgstr ""
+msgstr "Urządzenie"
 
 msgid "A  Open / Select   X  Use Folder   Y  Device"
-msgstr ""
+msgstr "A  Otwórz / Wybierz   X  Użyj folderu   Y  Urządzenie"
 
 msgid "Open / Select"
-msgstr ""
+msgstr "Otwórz / Wybierz"
 
 msgid "Use Folder"
-msgstr ""
+msgstr "Użyj folderu"
 
 msgid "Resetting RP2040"
-msgstr ""
+msgstr "Resetowanie RP2040"
 
 msgid "Return to parent"
-msgstr ""
+msgstr "Wróć do folderu nadrzędnego"
 
 msgid "A  RETURN"
-msgstr ""
+msgstr "A  POWRÓT"
 
 msgid "GAME FOLDER"
-msgstr ""
+msgstr "FOLDER GRY"
 
 msgid "%s  |  A OPEN"
-msgstr ""
+msgstr "%s  |  A OTWÓRZ"
 
 msgid "GAME IMAGE  |  %s"
-msgstr ""
+msgstr "OBRAZ GRY  |  %s"
 
 msgid "No supported game image was found in this folder."
-msgstr ""
+msgstr "W tym folderze nie znaleziono obsługiwanego obrazu gry."
 
 msgid "This folder contains more than one possible game image."
-msgstr ""
+msgstr "W tym folderze znajduje się więcej niż jeden możliwy obraz gry."
 
 msgid "The game image ID does not match the folder ID."
-msgstr ""
+msgstr "Identyfikator obrazu gry nie pasuje do identyfikatora folderu."
 
 msgid "A game image in this folder is invalid or unreadable."
-msgstr ""
+msgstr "Obraz gry w tym folderze jest nieprawidłowy lub nie można go odczytać."
 
 msgid "This game folder could not be opened safely."
-msgstr ""
+msgstr "Nie można bezpiecznie otworzyć tego folderu gry."
 
 msgid "OPENING GAME"
-msgstr ""
+msgstr "OTWIERANIE GRY"
 
 msgid "Checking this folder for a safe game image."
-msgstr ""
+msgstr "Sprawdzanie, czy w tym folderze znajduje się bezpieczny obraz gry."
 
 msgid "Your Library selection and source stay in place."
-msgstr ""
+msgstr "Wybrana Biblioteka i źródło pozostają bez zmian."
 
 msgid "CAN'T OPEN THIS GAME"
-msgstr ""
+msgstr "NIE MOŻNA OTWORZYĆ TEJ GRY"
 
 msgid "Nothing changed. Choose another title or repair the folder."
-msgstr ""
+msgstr "Nic się nie zmieniło. Wybierz inny tytuł lub napraw folder."
 
 msgid "A / B  RETURN TO LIBRARY"
-msgstr ""
+msgstr "A / B  WRÓĆ DO BIBLIOTEKI"
 
 msgid "X  Choose this folder"
-msgstr ""
+msgstr "X  Wybierz ten folder"
 
 msgid "Choose this folder"
-msgstr ""
+msgstr "Wybierz ten folder"
 
 msgid "Select a DOL    B  Boot normally"
-msgstr ""
+msgstr "Wybierz DOL    B  Uruchom normalnie"
 
 msgid "Boot normally"
-msgstr ""
+msgstr "Uruchom normalnie"
 
 msgid "Failed to read FST!"
-msgstr ""
+msgstr "Nie udało się odczytać FST!"
 
 msgid "Loading DOL\nDo not remove %s"
-msgstr ""
+msgstr "Wczytywanie DOL\nNie usuwaj %s"
 
 msgid "Failed to read patched file!"
-msgstr ""
+msgstr "Nie udało się odczytać poprawionego pliku!"
 
 msgid "Failed integrity check in patched file!\nPlease test %s for defects."
-msgstr ""
+msgstr "Nie powiodła się kontrola integralności poprawionego pliku!\nSprawdź, czy %s nie zawiera błędów."
 
 msgid "Failed to read DOL!"
-msgstr ""
+msgstr "Nie udało się odczytać DOL!"
 
 msgid "Failed integrity check!"
-msgstr ""
+msgstr "Nie powiodła się kontrola integralności!"
 
 msgid "Failed to decompress DOL!"
-msgstr ""
+msgstr "Nie udało się zdekompresować DOL!"
 
 msgid "Loading BS2\nDo not remove %s"
-msgstr ""
+msgstr "Wczytywanie BS2\nNie usuwaj %s"
 
 msgid "Failed to read BS2!"
-msgstr ""
+msgstr "Nie udało się odczytać BS2!"
 
 msgid "Unknown BS2"
-msgstr ""
+msgstr "Nieznany BS2"
 
 msgid "Exhausted reserved memory.\nAn SD Card Adapter is necessary in order\nfor patches to reserve additional memory."
-msgstr ""
+msgstr "Brak zarezerwowanej pamięci.\nAdapter kart SD jest niezbędny, aby poprawki mogły\nzarezerwować dodatkową pamięć."
 
 msgid "Something went wrong.\nPlease open an issue with your hardware\nconfiguration and Swiss settings."
-msgstr ""
+msgstr "Coś poszło nie tak.\nZgłoś problem i podaj konfigurację sprzętu\noraz ustawienia Swiss."
 
 msgid "Cheat engine safety check failed.\nNo code list was installed."
-msgstr ""
+msgstr "Kontrola bezpieczeństwa silnika kodów nie powiodła się.\nNie zainstalowano listy kodów."
 
 msgid "DOL is too big. Press A."
-msgstr ""
+msgstr "DOL jest za duży. Naciśnij A."
 
 msgid "Failed to read DOL. Press A."
-msgstr ""
+msgstr "Nie udało się odczytać DOL. Naciśnij A."
 
 msgid "DOL is corrupted. Press A."
-msgstr ""
+msgstr "DOL jest uszkodzony. Naciśnij A."
 
 msgid "Saving recent list\205"
-msgstr ""
+msgstr "Zapisywanie listy ostatnich\205"
 
 msgid "Manage %s:"
-msgstr ""
+msgstr "Zarządzaj %s:"
 
 msgid "Directory"
-msgstr ""
+msgstr "Katalog"
 
 msgid "X  Copy    "
-msgstr ""
+msgstr "X  Kopiuj    "
 
 msgid "Y  Move    "
-msgstr ""
+msgstr "Y  Przenieś    "
 
 msgid "Z  Delete    "
-msgstr ""
+msgstr "Z  Usuń    "
 
 msgid "R  Rename    "
-msgstr ""
+msgstr "R  Zmień nazwę    "
 
 msgid "L  Unhide"
-msgstr ""
+msgstr "L  Pokaż"
 
 msgid "L  Hide"
-msgstr ""
+msgstr "L  Ukryj"
 
 msgid "B  Return"
-msgstr ""
+msgstr "B  Wróć"
 
 msgid "Return"
-msgstr ""
+msgstr "Wróć"
 
 msgid "Move this file?\nIt is removed from here once copied.\nA  MOVE    B  CANCEL"
-msgstr ""
+msgstr "Przenieść ten plik?\nPo skopiowaniu zostanie usunięty z tego miejsca.\nA  PRZENIEŚ    B  ANULUJ"
 
 msgid "Hide this file?\nIt shows only with Show hidden files on.\nA  HIDE    B  CANCEL"
-msgstr ""
+msgstr "Ukryć ten plik?\nBędzie widoczny tylko po włączeniu opcji Pokaż ukryte pliki.\nA  UKRYJ    B  ANULUJ"
 
 msgid "Hide this folder?\nIt shows only with Show hidden files on.\nA  HIDE    B  CANCEL"
-msgstr ""
+msgstr "Ukryć ten folder?\nBędzie widoczny tylko po włączeniu opcji Pokaż ukryte pliki.\nA  UKRYJ    B  ANULUJ"
 
 msgid "Delete this file?\n \nPress L + A to continue, or B to cancel."
-msgstr ""
+msgstr "Usunąć ten plik?\n \nPress L + A to continue, or B to cancel."
 
 msgid "Delete this folder and all it holds?\n \nPress L + A to continue, or B to cancel."
-msgstr ""
+msgstr "Usunąć ten folder i całą jego zawartość?\n \nPress L + A to continue, or B to cancel."
 
 msgid "%s renamed!\nPress A to continue."
-msgstr ""
+msgstr "Zmieniono nazwę %s!\nPress A to continue."
 
 msgid "Move Failed! Press A to continue"
-msgstr ""
+msgstr "Nie udało się przenieść! Press A to continue"
 
 msgid "Couldn't rename it."
-msgstr ""
+msgstr "Nie udało się zmienić nazwy."
 
 msgid "Deleting\205"
-msgstr ""
+msgstr "Usuwanie\205"
 
 msgid "%s %s\nPress A to continue."
-msgstr ""
+msgstr "%s %s\nPress A to continue."
 
 msgid "deleted successfully"
-msgstr ""
+msgstr "usunięto pomyślnie"
 
 msgid "failed to delete!"
-msgstr ""
+msgstr "nie udało się usunąć!"
 
 msgid "Couldn't delete it."
-msgstr ""
+msgstr "Nie udało się usunąć."
 
 msgid "The file was deleted."
-msgstr ""
+msgstr "Plik został usunięty."
 
 msgid "The folder was deleted."
-msgstr ""
+msgstr "Folder został usunięty."
 
 msgid "Failed to init destination device! (%u)\nPress A to continue."
-msgstr ""
+msgstr "Nie udało się zainicjalizować urządzenia docelowego! (%u)\nPress A to continue."
 
 msgid "File exists:"
-msgstr ""
+msgstr "Plik istnieje:"
 
 msgid "A  Rename    Z  Overwrite"
 msgstr ""
