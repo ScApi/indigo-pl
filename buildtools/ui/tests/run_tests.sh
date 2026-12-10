@@ -212,6 +212,9 @@ run_contracts() {
 	echo "== Menu Language: uk.po against the code and the console's parser =="
 	python3 ./test_lang.py
 	python3 ./test_lang.py --sanitize
+	echo "== Menu Language: pl.po against the code and the console's parser =="
+	python3 ./test_lang.py --polish
+	python3 ./test_lang.py --polish --sanitize
 	echo "== Menu Color: Indigo's colors turn, meanings and neutrals stay =="
 	python3 ./test_ui_color.py
 	echo "== Clock: the time and its dial take the corner Settings names =="
