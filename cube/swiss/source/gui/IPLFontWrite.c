@@ -23,8 +23,7 @@
 static u8 fontData[SYS_FONTSIZE_ANSI] ATTRIBUTE_ALIGN (32);
 static sys_fontheader *font = (sys_fontheader *)fontData;
 static bool fontReady;
-/* The Cyrillic sheet stands in for an IPL sheet, so it needs the IPL's
- * layout: I4, as wide, and cells as tall. */
+/* The additional glyph sheets use the IPL's I4 texture format and cell layout. */
 static bool cyrillicReady;
 static bool polishReady;
 #if UI_EXPERIMENTAL_540P
@@ -128,9 +127,8 @@ void init_font(void)
 	}
 }
 
-/* The character at text, from the IPL's sheets or the Cyrillic one: its
- * sheet, its cell's corner and its width; how many bytes it takes. A
- * Cyrillic letter without its sheet is drawn as '?'. */
+/* The character at text, from the IPL or an additional glyph sheet: its
+ * sheet, cell coordinates and width, plus its UTF-8 byte length. */
 static int fontCharacter(const char *text, void **sheet, int *s0, int *t0,
 		int *width)
 {
